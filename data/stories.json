@@ -1,126 +1,5 @@
 [
  {
-  "id": "648669f8edfb",
-  "url": "https://www.dental-tribune.com/news/osstem-shares-implant-planning-and-guided-surgery-workflows-at-paris-seminar/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-10-30T10:41:48+00:00",
-  "added": "2026-10-30T10:59:47.973268+00:00",
-  "category": "events",
-  "headline": "Osstem shares digital implant workflows at Paris seminar for French dentists",
-  "summary": "A seminar in Paris, held to mark 140 years of diplomatic ties between France and South Korea, presented South Korean expertise in digital implant dentistry to French practitioners. The South Korean embassy organised the event with support from Osstem Implant's local subsidiary, and 40 local dental professionals attended. The stated aim was to strengthen clinical knowledge and professional links between the two countries.",
-  "why": ""
- },
- {
-  "id": "fd6a5dee6516",
-  "url": "https://www.dental-tribune.com/news/hall-technique-outperforms-silver-fluoride-in-primary-molar-caries-treatment/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-10-30T11:27:10+00:00",
-  "added": "2026-10-30T11:58:26.150625+00:00",
-  "category": "research",
-  "headline": "Hall Technique beats silver fluoride for treating caries in primary molars",
-  "summary": "An 18-month randomised split-mouth trial compared the Hall technique and silver fluoride with conventional restorations for dentine caries in primary molars. It assessed clinical and radiographic success, treatment time and patient experience. Silver fluoride's practical advantages come with doubts about how reliably it works as a longer-term treatment.",
-  "why": "For dentists treating decayed primary molars, the Hall technique appears more dependable over time than silver fluoride, which may be quicker and simpler but carries uncertainty about durability."
- },
- {
-  "id": "92f7ba24031b",
-  "url": "https://www.dentistrytoday.com/lanap-protocol-adoption-reaches-49-of-active-us-periodontists/",
-  "source": "Dentistry Today",
-  "published": "2026-10-30T14:44:18+00:00",
-  "added": "2026-10-30T15:10:41.141334+00:00",
-  "category": "products",
-  "headline": "LANAP Training Reaches 49% of Active US AAP Periodontists",
-  "summary": "Millennium Dental Technologies, developer of the LANAP laser protocol and maker of the PerioLase MVP-7 laser, announced at the AAP Annual Meeting in Seattle that 49% of active US AAP members are now LANAP-trained. The company ties the milestone to the 25th anniversary of the PerioLase MVP-7 and the 10th anniversary of the protocol's FDA clearance for periodontal regeneration. The announcement is promotional in tone and comes from the manufacturer.",
-  "why": "Dentists considering laser-assisted periodontal therapy as an alternative to traditional osseous surgery may see more LANAP-trained colleagues, but the claims about outcomes and regeneration come from the manufacturer and should be weighed accordingly."
- },
- {
-  "id": "53d5d5b95277",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42960616/",
-  "source": "J Periodontol",
-  "published": "2026-10-30T16:04:56.489390+00:00",
-  "added": "2026-10-30T16:04:56.489390+00:00",
-  "category": "research",
-  "headline": "Self-reported gum disease linked to weaker cognition and some Alzheimer's biomarkers",
-  "summary": "Using data from the nationally representative High School and Beyond (HS&B:80) cohort, researchers analyzed nearly 14,000 participants with a mean age of 58 and found 15.2% reported a history of periodontal disease. Periodontal disease was associated with lower general cognitive functioning, some domain-specific cognitive scores, and higher levels of pTau-181 and C-reactive protein. Most associations did not remain significant after correction for multiple comparisons, with only working memory meeting the false discovery rate threshold.",
-  "why": "This cross-sectional study suggests a possible link between gum disease and cognitive health, but its associations were largely not significant after statistical correction, so it does not establish that treating periodontitis affects dementia risk."
- },
- {
-  "id": "57838ccd5da4",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42960879/",
-  "source": "Int Endod J",
-  "published": "2026-10-30T16:04:56.489390+00:00",
-  "added": "2026-10-30T16:04:56.489390+00:00",
-  "category": "research",
-  "headline": "Few extensively restored teeth need root canal treatment, mostly within the first year",
-  "summary": "A Swedish register-based cohort followed 271,368 teeth restored with major direct or indirect restorations in the Public Dental Service between 2014 and 2019 for up to 10 years. About 5.7% of teeth went on to endodontic treatment, often within a year of restoration, and 6.6% were extracted. Direct restorations, younger age, and posterior teeth were linked to a higher hazard of endodontic treatment.",
-  "why": ""
- },
- {
-  "id": "1af5f65117a7",
-  "url": "https://www.dentistrytoday.com/the-overlooked-opportunity-predictable-anterior-restorations/",
-  "source": "Dentistry Today",
-  "published": "2026-10-30T14:53:42+00:00",
-  "added": "2026-10-30T16:04:56.489390+00:00",
-  "category": "clinical",
-  "headline": "Restoring Overlooked Anterior Enamel Fractures with Universal Shade Composites",
-  "summary": "The article argues that anterior enamel fractures, common traumatic injuries in general practice, are often missed or left undocumented even though they can be restored. It describes universal shade composites such as OMNICHROMA, which use light scattering rather than pigments to blend with adjacent tooth structure, reducing the need for multiple shades and layering.",
-  "why": "Many patients with Ellis Class I fractures may not know a minimally invasive, aesthetic restoration is available, so routine exams that document these defects could open a conservative treatment option."
- },
- {
-  "id": "f551c595025d",
-  "url": "https://www.dentistrytoday.com/aspen-dental-offers-veterans-free-dental-savings-plan-enrollment/",
-  "source": "Dentistry Today",
-  "published": "2026-10-30T11:11:20+00:00",
-  "added": "2026-10-30T16:04:56.489390+00:00",
-  "category": "business",
-  "headline": "Aspen Dental Offers Free Savings Plan Enrollment to Veterans in November",
-  "summary": "The Aspen Group announced new initiatives to make dental care more affordable for veterans, building on a five-year, $100 million commitment to underserved patients. Veterans can enroll in the Aspen Dental Savings Plan at no cost for the first year during November, with the $49 enrollment fee waived and renewals priced at $29 after that. Aspen Dental is also expanding benefits for Veterans of Foreign Wars members through its role as the VFW's official dental provider.",
-  "why": "Practices in Aspen Dental's network may see more veteran patients using the savings plan, and the plan's stated features (no waiting periods, annual maximums, or age- or preexisting-condition exclusions) describe what those patients will expect."
- },
- {
-  "id": "8886ac554852",
-  "url": "https://www.dentistrytoday.com/nysda-names-josh-poupore-as-new-executive-director-for-2027/",
-  "source": "Dentistry Today",
-  "published": "2026-10-30T16:11:58+00:00",
-  "added": "2026-10-30T17:01:31.085134+00:00",
-  "category": "people",
-  "headline": "Josh Poupore Named NYSDA Executive Director, Starting January 2027",
-  "summary": "The New York State Dental Association has appointed Josh Poupore as its next executive director, effective January 1, 2027, succeeding Michael Herrmann, who retires at the end of 2026. Poupore is a former NYSDA assistant executive director and marketing and communications director (2011 to 2015) and currently runs Corning Place Communications in Albany.",
-  "why": ""
- },
- {
-  "id": "a1e91b42462a",
-  "url": "https://decisionsindentistry.com/2026/10/not-again-another-dental-practice-fails-to-meet-infection-control-standards/",
-  "source": "Decisions in Dentistry",
-  "published": "2026-10-30T18:52:07+00:00",
-  "added": "2026-10-30T19:06:33.311393+00:00",
-  "category": "policy",
-  "headline": "Colorado pediatric practice placed on probation after infection control violations",
-  "summary": "The Colorado Dental Board found multiple violations at a pediatric dental practice in Pueblo, and its dentist was placed on one year of probation. An unplanned August visit found expired surface disinfection wipes, improper use of personal protective equipment, biohazard waste collection scheduled only once a year, and an expired fire extinguisher. The dentist must fix all problems within 30 days, pay for a follow-up inspection, and the team must complete OSHA compliance training; no patient harm has been reported.",
-  "why": "It shows regulators will act on basic infection control and safety lapses, such as expired disinfectants, PPE technique, and waste pickup schedules, and that a designated infection control coordinator can help keep a practice compliant."
- },
- {
-  "id": "01534bce53d7",
-  "url": "https://decisionsindentistry.com/2026/10/halloween-candys-sticky-situation/",
-  "source": "Decisions in Dentistry",
-  "published": "2026-10-30T18:43:44+00:00",
-  "added": "2026-10-30T19:06:33.311393+00:00",
-  "category": "clinical",
-  "headline": "Sticky Halloween candies may raise caries risk in states that favor them",
-  "summary": "Americans are still spending heavily on Halloween despite high candy prices, with the National Retail Federation projecting over $4 billion in spending. An Instacart study found the most popular candy varies by state, with many states favoring sugary, sticky sweets over chocolate. The article notes that sticky candies can lodge in pits and fissures, which may lead to tooth decay.",
-  "why": "Dentists in states where sticky candies are most popular may see more caries, so patients could benefit from oral hygiene advice after Halloween."
- },
- {
-  "id": "373d3db0e514",
-  "url": "https://decisionsindentistry.com/2026/10/when-substance-use-shows-up-in-the-dental-chair/",
-  "source": "Decisions in Dentistry",
-  "published": "2026-10-30T18:40:14+00:00",
-  "added": "2026-10-30T19:06:33.311393+00:00",
-  "category": "education",
-  "headline": "Quiz on Substance Use and Dental Care Covers Oral Effects and Drug Interactions",
-  "summary": "A Decisions in Dentistry quiz tests readers on dental considerations linked to substance use. It covers cannabis and dry mouth, caution with epinephrine-containing anesthetics during stimulant intoxication, and the risks of combining benzodiazepines with opioids.",
-  "why": "Dentists treating patients who use cannabis, stimulants, or sedating medications may need to watch for caries and periodontal risk, cardiovascular complications with epinephrine, and sedation or overdose risk, and review medications before treatment."
- },
- {
   "id": "b11e7d86a556",
   "url": "https://decisionsindentistry.com/2026/10/practicing-in-the-sticks-has-many-benefits/",
   "source": "Decisions in Dentistry",
@@ -5552,5 +5431,16 @@
   "headline": "Pre-dental students show stronger commitment to underserved care than first- and second-year dental students",
   "summary": "A Journal of Dental Education study surveyed 118 pre-dental, 114 first-year, and 65 second-year dental students between October 2024 and June 2025 about their comfort and willingness to treat nine underserved groups. Pre-dental students reported more volunteering in free clinics and more prior exposure to several underserved populations, and they expressed higher anticipated comfort and willingness to treat, with first-year students rating lowest. Social responsibility scores did not differ among the groups, and the results held after adjusting for age and gender.",
   "why": "The findings suggest that early exposure to underserved patients may shape dentists' long-term willingness to treat these groups, which is relevant for practices considering community or safety-net care and for dental education programs."
+ },
+ {
+  "id": "6e4717be2244",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107463/",
+  "source": "J Clin Periodontol",
+  "published": "2026-11-29T19:24:04.073864+00:00",
+  "added": "2026-11-29T19:24:04.073864+00:00",
+  "category": "research",
+  "headline": "Systematic review finds no eligible studies on surgical grafts for RT3 gum recession",
+  "summary": "A systematic review searched major databases and grey literature through June 2026 for trials of surgical soft-tissue augmentation in RT3/Miller Class IV gingival recession defects in patients with reduced healthy periodontium. None of the studies met the eligibility criteria, and the 20 full-text reports assessed were all excluded. As a result, no data synthesis or certainty-of-evidence grading was possible.",
+  "why": ""
  }
 ]
