@@ -1,93 +1,5 @@
 [
  {
-  "id": "343773729ddd",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42963172/",
-  "source": "Br J Oral Maxillofac Surg",
-  "published": "2026-10-31T04:00:35.283593+00:00",
-  "added": "2026-10-31T04:00:35.283593+00:00",
-  "category": "research",
-  "headline": "Contralateral lymph node drainage found in 40% of early lateralised oral cancers",
-  "summary": "A single-centre retrospective study of 64 patients with early lateralised oral cavity squamous cell carcinoma who had sentinel node biopsy and wide local excision between 2016 and 2022. Contralateral or bilateral drainage occurred in 40.6% of cases, but contralateral metastases were found in only three patients (4.7%). The authors suggest sentinel node biopsy may refine staging by identifying contralateral drainage that ipsilateral elective neck dissection would miss.",
-  "why": "Contralateral drainage is common in early tongue and oral cancers, so sentinel node biopsy may help clinicians decide on neck management that a standard ipsilateral dissection would not cover, though the authors call for prospective multicentre studies first."
- },
- {
-  "id": "d25accc20e7e",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42962853/",
-  "source": "J Endod",
-  "published": "2026-10-31T04:00:35.283593+00:00",
-  "added": "2026-10-31T04:00:35.283593+00:00",
-  "category": "research",
-  "headline": "Review weighs management options for separated endodontic instruments",
-  "summary": "This narrative review compared nonsurgical retrieval, bypass, retention, and surgical management of separated endodontic instruments, focusing on residual dentin, fracture resistance, healing, and tooth retention. It found that aggressive retrieval can remove substantial dentin, and that clinical evidence is mostly observational. No strategy was shown to be superior for long-term tooth survival in controlled comparative studies.",
-  "why": ""
- },
- {
-  "id": "444b3e4705b8",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42962964/",
-  "source": "J Dent",
-  "published": "2026-10-31T04:00:35.283593+00:00",
-  "added": "2026-10-31T04:00:35.283593+00:00",
-  "category": "research",
-  "headline": "Arginine added to restorative dental materials shows antimicrobial promise in lab studies",
-  "summary": "A scoping review of 17 in vitro studies mapped how arginine has been incorporated into restorative materials, mainly orthodontic cements, adhesive systems, and resin-modified glass ionomers. Direct mixing of L-arginine powder was the most common method, and studies that tested antimicrobial effects reported favorable results, including on bacterial growth, adhesion, biofilm behavior, and pH. Mechanical effects depended on concentration, with some improvements and some reductions, though several studies found a concentration that kept properties close to the unmodified control.",
-  "why": "Arginine may eventually give restorative materials added antibiofilm function without clearly compromising mechanical performance, but the evidence is laboratory-only and heterogeneous, so it has no direct clinical application yet."
- },
- {
-  "id": "fb5be10eef10",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42962963/",
-  "source": "J Dent",
-  "published": "2026-10-31T04:00:35.283593+00:00",
-  "added": "2026-10-31T04:00:35.283593+00:00",
-  "category": "research",
-  "headline": "Income gaps in childhood caries persist across levels of municipal oral care coverage",
-  "summary": "This cross-sectional Brazilian study analyzed 7,185 five-year-olds from the 2023 National Oral Health Survey, linked to monthly municipal oral healthcare coverage from 2019 to 2021. Coverage was grouped into four trajectories, and income-related inequalities in dmft and pufa scores were measured. Income gaps in dmft did not vary by trajectory, while pufa gaps were larger in medium-high coverage municipalities than in always-low ones.",
-  "why": "Expanding dental service coverage alone may not close socioeconomic gaps in young children's caries, so practices and policymakers may need to address broader social factors as well."
- },
- {
-  "id": "2bbf4ac2e0f0",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42963993/",
-  "source": "J Prosthodont",
-  "published": "2026-10-31T09:56:19.226589+00:00",
-  "added": "2026-10-31T09:56:19.226589+00:00",
-  "category": "research",
-  "headline": "Low-profile EMI attachments lose retention faster than Locator in implant overdentures",
-  "summary": "A crossover clinical trial with 20 edentulous participants compared an EMI low-profile attachment system with a conventional Locator system in conventional and 3D-printed implant-retained mandibular overdentures over 9 months. Both systems lost retention over time, but the EMI attachments started with higher retention, declined sharply, and showed more component wear and more frequent replacement needs. Locator retention remained more stable, and its patient satisfaction scores did not change significantly over time.",
-  "why": "When choosing attachments for implant overdentures, the EMI system may require more frequent component checks or replacements than Locator, which bears on maintenance planning and long-term patient satisfaction."
- },
- {
-  "id": "d8ead41ba347",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42963280/",
-  "source": "J Prosthet Dent",
-  "published": "2026-10-31T09:56:19.226589+00:00",
-  "added": "2026-10-31T09:56:19.226589+00:00",
-  "category": "research",
-  "headline": "Digitally guided workflow preserves occlusal plane in Jaw-in-a-Day maxillary reconstruction",
-  "summary": "This clinical report describes a digitally guided, prosthesis-centered approach to immediate implant-supported rehabilitation after subtotal maxillectomy. A 69-year-old woman with adenoid cystic carcinoma and failing implant prostheses received a fibula free flap using a Jaw-in-a-Day approach, with virtual planning used to orient the reconstructed maxilla relative to stable craniofacial landmarks. An interim prosthesis was used to set the occlusal scheme, verify vertical dimension, and guide graft positioning, and occlusion was reported as stable at 24 months.",
-  "why": "It shows how a prosthesis-first, landmark-based occlusal plan may help dentists and prosthodontists restore function when no natural dentoalveolar references remain, though this is a single case report."
- },
- {
-  "id": "8209b2d68c10",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42963306/",
-  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
-  "published": "2026-10-31T09:56:19.226589+00:00",
-  "added": "2026-10-31T09:56:19.226589+00:00",
-  "category": "research",
-  "headline": "Bone collagen aids bone regeneration after jaw cyst enucleation",
-  "summary": "A prospective nonrandomized controlled study of 50 patients with jaw cysts compared bone collagen implantation with an absorbable gelatin sponge after cyst enucleation. Cone-beam CT at 3 and 6 months showed higher bone density and greater cyst volume reduction in the bone collagen group. That group also had fewer postoperative complications.",
-  "why": ""
- },
- {
-  "id": "33d163e347c0",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42963307/",
-  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
-  "published": "2026-10-31T09:56:19.226589+00:00",
-  "added": "2026-10-31T09:56:19.226589+00:00",
-  "category": "research",
-  "headline": "Qualitative study examines how clinicians decide on temporomandibular disorder management",
-  "summary": "Researchers interviewed 12 oral medicine or oral and maxillofacial surgery providers about how they manage temporomandibular disorders (TMD). Thematic analysis of the transcripts produced five themes, covering perceptions, TMD-specific challenges, general management approach, factors shaping decisions, and barriers and facilitators of good outcomes. The authors describe TMD care as complex, with limited strong evidence on management strategies, and note that education and conservative care remain central.",
-  "why": "It highlights that patient preferences, circumstances, and each clinician's own specialty and experience shape TMD treatment choices, and that the evidence base for those choices is thin."
- },
- {
   "id": "b87b550874b6",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42965484/",
   "source": "Clin Oral Implants Res",
@@ -5331,6 +5243,61 @@
   "category": "research",
   "headline": "Systematic review finds no eligible studies on surgical grafts for RT3 gum recession",
   "summary": "A systematic review searched major databases and grey literature through June 2026 for trials of surgical soft-tissue augmentation in RT3/Miller Class IV gingival recession defects in patients with reduced healthy periodontium. None of the studies met the eligibility criteria, and the 20 full-text reports assessed were all excluded. As a result, no data synthesis or certainty-of-evidence grading was possible.",
+  "why": ""
+ },
+ {
+  "id": "a63a7578aa2d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107866/",
+  "source": "Clin Oral Implants Res",
+  "published": "2026-11-30T11:50:04.893490+00:00",
+  "added": "2026-11-30T11:50:04.893490+00:00",
+  "category": "research",
+  "headline": "3D-printed custom titanium mesh supports bone augmentation in anterior maxilla",
+  "summary": "A retrospective case series of 20 patients (25 sites) assessed guided bone regeneration using a customized 3D-printed titanium mesh in the front upper jaw. By final restoration, the mean vertical bone gain was 5.13 mm and horizontal gain was about 6.3 to 6.65 mm, with some resorption measured over time. Mesh exposure occurred at 4 of 25 sites, and all implants survived.",
+  "why": ""
+ },
+ {
+  "id": "4c9d5c4933c7",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107816/",
+  "source": "J Clin Periodontol",
+  "published": "2026-11-30T11:50:04.893490+00:00",
+  "added": "2026-11-30T11:50:04.893490+00:00",
+  "category": "research",
+  "headline": "Salivary vesicle cytokines shift with periodontal disease and non-surgical treatment",
+  "summary": "Researchers studied cytokines carried in salivary extracellular vesicles, collected by low-speed centrifugation, in 60 people with healthy gums, gingivitis, or Stage III/IV periodontitis. Periodontitis patients had higher GM-CSF and TNF-α and lower IL-10 than healthy controls at baseline. After non-surgical periodontal therapy, several cytokines (IFN-α, IL-2, IL-9, TNF-α) dropped at 3 months while GM-CSF rose, and by 6 months only IL-2 remained elevated compared with baseline.",
+  "why": ""
+ },
+ {
+  "id": "67cb388c6da9",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107880/",
+  "source": "Int J Paediatr Dent",
+  "published": "2026-11-30T11:50:04.893490+00:00",
+  "added": "2026-11-30T11:50:04.893490+00:00",
+  "category": "research",
+  "headline": "Parent-captured photos detect cavitated caries well but miss early lesions",
+  "summary": "A study of 135 parent or caregiver and child pairs (children aged 1 to 6) tested how accurately images taken by parents detect caries and plaque. Parents were shown an instructional video before photographing five views of each child's teeth, and a paediatric dentist's examination served as the reference. Accuracy for cavitated lesions was better than for early lesions, but most images were of unacceptable or poor quality, and including unassessable teeth lowered accuracy substantially; plaque detection was poor.",
+  "why": ""
+ },
+ {
+  "id": "4cb6f0bd4622",
+  "url": "https://www.dental-tribune.com/news/dental-manufacturers-report-diverse-results/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-11-30T09:37:15+00:00",
+  "added": "2026-11-30T11:50:04.893490+00:00",
+  "category": "business",
+  "headline": "Results from the four largest dental manufacturers diverge in third quarter",
+  "summary": "Global dental market conditions were roughly unchanged in the third quarter compared with the first half of the year, but the four largest manufacturers performed very differently. Some posted notable sales gains despite macroeconomic uncertainty and weak US consumer confidence. In China, steadier patient flow and clearer plans for upcoming government-led procurement rounds gave cautious grounds for optimism, and manufacturers continued adjusting strategies, including flexible equipment acquisition models.",
+  "why": "Uneven manufacturer results and new equipment financing models suggest practices may see shifts in supplier pricing, product availability and purchasing options, while China's procurement outlook may affect future product costs."
+ },
+ {
+  "id": "bc84ac49df38",
+  "url": "https://www.dental-tribune.com/news/shining-3d-and-saremco-bring-restoration-production-chairside/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-11-30T08:44:36+00:00",
+  "added": "2026-11-30T11:50:04.893490+00:00",
+  "category": "products",
+  "headline": "SHINING 3D and SAREMCO partner on chairside restoration printing",
+  "summary": "SHINING 3D Dental and SAREMCO Dental have teamed up to make producing dental restorations easier inside the practice. Their offering pairs SHINING 3D's Ceramix-Nano capsule 3D printer with SAREMCO's CROWNTEC restorative material. The products are presented as supporting a digital workflow from intra-oral scanning through clinical evaluation of the finished restoration.",
   "why": ""
  }
 ]
