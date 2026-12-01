@@ -1,27 +1,5 @@
 [
  {
-  "id": "b87b550874b6",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42965484/",
-  "source": "Clin Oral Implants Res",
-  "published": "2026-11-01T04:10:20.123250+00:00",
-  "added": "2026-11-01T04:10:20.123250+00:00",
-  "category": "research",
-  "headline": "Graft voids after sinus lift linked to more implant failures in retrospective study",
-  "summary": "In a retrospective review of 307 patients who had lateral sinus floor elevation between 2018 and 2023, voids in the graft were seen on 6-month CBCT scans in 31.3% of cases. Specific graft material, greater graft volume, and a smaller sinus mucosa tension angle were independently associated with voids. Over a mean follow-up of about 46.6 months, implants in sites with voids failed more often (7.3% vs. 1.9%) and had lower cumulative survival.",
-  "why": "Radiographic voids in grafted sinuses may signal a higher risk of implant failure, so graft material choice, graft volume, and post-op CBCT review deserve attention when planning sinus augmentation."
- },
- {
-  "id": "5683abaaa646",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42966425/",
-  "source": "J Dent",
-  "published": "2026-11-01T04:10:20.123250+00:00",
-  "added": "2026-11-01T04:10:20.123250+00:00",
-  "category": "research",
-  "headline": "Systematic review finds no proven way to preserve resin bonds to eroded dentin",
-  "summary": "This systematic review and meta-analysis pooled preclinical studies on resin bonding to dentin damaged by erosion, searched through August 2026, and kept 58 primary reports from 1,163 records. Chlorhexidine applied at the interface showed numerically lower bond strength than controls at 12-18 months, though not significantly so. Favorable long-term results for DMSO, hydrophobic coatings, and some collagen biomodifiers came mainly from single studies or one shared cohort.",
-  "why": ""
- },
- {
   "id": "7d0db2f620c0",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42967672/",
   "source": "J Oral Maxillofac Surg",
@@ -5464,5 +5442,142 @@
   "headline": "Henry Schein Adds More Non-Clinical Products to HenrySchein.com",
   "summary": "Henry Schein announced an expanded selection of everyday non-clinical items on HenrySchein.com in the United States, unveiled at the Greater New York Dental Meeting. The range now includes office and breakroom supplies, cleaning products, printer ink, snacks and furniture, sold alongside existing products. Third-party sellers approved by Henry Schein are integrated into the site through a marketplace model powered by Mirakl.",
   "why": ""
+ },
+ {
+  "id": "ca8fe09162ed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43112608/",
+  "source": "J Clin Periodontol",
+  "published": "2026-12-01T21:28:59.771489+00:00",
+  "added": "2026-12-01T21:28:59.771489+00:00",
+  "category": "research",
+  "headline": "Diabetes linked to age-dependent shift from caries to periodontal tooth extractions",
+  "summary": "A retrospective study of 8,418 patients in an integrated health system examined recorded reasons for permanent non-third-molar extractions from 2021 to 2026. Among patients with documented diabetes, the relative share of periodontal versus carious extraction indications varied by age, with the strongest association in younger adults. The link held after sex adjustment and when diabetes was timed to match extractions, though the findings describe recorded causes rather than tooth-loss incidence or causation.",
+  "why": "For clinicians, it suggests that diabetic patients, particularly younger ones, may more often lose teeth to periodontal disease than to caries, which supports prioritising periodontal assessment in this group."
+ },
+ {
+  "id": "5fa4dde0777e",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113430/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-01T21:28:59.771489+00:00",
+  "added": "2026-12-01T21:28:59.771489+00:00",
+  "category": "research",
+  "headline": "Endodontic treatment and MRONJ risk in patients on antiresorptive drugs",
+  "summary": "This preliminary retrospective study of 70 patients, mostly women with a mean age of 65, examined links between endodontic treatment in patients on bone-modifying agents and medication-related osteonecrosis of the jaw (MRONJ). MRONJ was seen in 11.1% of patients before endodontic treatment and 4.9% after, with the highest rate in patients receiving intravenous agents for malignancy. All MRONJ cases after treatment involved mandibular molars with a preoperative apical radiolucency, and pulp canal obliteration was found in 57.4% of teeth.",
+  "why": "Dentists treating patients on bone-modifying agents may need to examine periapical lesions in mandibular molars carefully, since the authors report that a periapical lesion increases the risk of MRONJ after root canal treatment."
+ },
+ {
+  "id": "5a4779b71361",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113341/",
+  "source": "J Dent Hyg",
+  "published": "2026-12-01T21:28:59.771489+00:00",
+  "added": "2026-12-01T21:28:59.771489+00:00",
+  "category": "research",
+  "headline": "Case Made for Self-Regulation of Dental Hygiene in the United States",
+  "summary": "An executive summary in the Journal of Dental Hygiene argues that dental hygiene in the U.S. should be self-regulated. It notes that most states currently place hygienists under boards dominated by dentists, which the authors say can create conflicts of interest and limit the profession's growth.",
+  "why": "If adopted, hygienist-led regulation could change how state dental boards are composed and how hygienists are licensed and allowed to expand services, including in underserved communities where a dental practice may partner with hygienists."
+ },
+ {
+  "id": "c8c7b7f5956d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113340/",
+  "source": "J Dent Hyg",
+  "published": "2026-12-01T21:28:59.771489+00:00",
+  "added": "2026-12-01T21:28:59.771489+00:00",
+  "category": "research",
+  "headline": "Paper argues dental hygiene should have self-governance over its scope and standards",
+  "summary": "A Journal of Dental Hygiene paper contends that dental hygienists should hold inherent authority to define their own scope, standards, and education, rather than operating under rules controlled outside the profession. It distinguishes self-governance from self-regulation, which it describes as oversight delegated within an existing framework. The authors frame this reform as being in the public interest and recommend independent hygiene boards, separate dental and hygiene practice acts, and expanded direct reimbursement.",
+  "why": "If adopted, these proposals could change how hygienists are supervised, paid, and allowed to practice in various settings, which may affect how practices staff and bill for preventive care."
+ },
+ {
+  "id": "ff7b750cdf34",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113339/",
+  "source": "J Dent Hyg",
+  "published": "2026-12-01T21:28:59.771489+00:00",
+  "added": "2026-12-01T21:28:59.771489+00:00",
+  "category": "research",
+  "headline": "Review finds Lyme disease can first show up as oral and orofacial symptoms",
+  "summary": "A narrative review of 15 adult-focused studies examined how Lyme disease appears in the mouth and face, including facial palsy, headache, jaw joint (TMJ) pain, and altered taste. The authors found Lyme disease can mimic temporomandibular disorder and odontogenic pain, making it easy to misdiagnose.",
+  "why": ""
+ },
+ {
+  "id": "2b7a2a054d6e",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113338/",
+  "source": "J Dent Hyg",
+  "published": "2026-12-01T21:28:59.771489+00:00",
+  "added": "2026-12-01T21:28:59.771489+00:00",
+  "category": "research",
+  "headline": "Regional differences, not long-term partisanship, track dental hygiene scope of practice",
+  "summary": "A cross-sectional study of all 50 states compared dental hygiene scope of practice autonomy with political context and geography, using ADHA scope data from 1984 to 2025. Long-term partisan intensity showed no significant link to autonomy, while contemporary political intensity (2010-2025) had a moderate positive association. Western states had the highest autonomy and southern states the lowest, a pattern that held across Census divisions.",
+  "why": ""
+ },
+ {
+  "id": "ad021f523e79",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113337/",
+  "source": "J Dent Hyg",
+  "published": "2026-12-01T21:28:59.771489+00:00",
+  "added": "2026-12-01T21:28:59.771489+00:00",
+  "category": "research",
+  "headline": "Dental hygiene educators weigh in on dental therapists as a route to better access",
+  "summary": "An exploratory qualitative study interviewed 24 dental hygiene educators across the U.S., half from states that have passed dental therapy licensure laws and half from states that have not. Interviews were semi-structured and analyzed thematically, producing five themes for each group. Educators saw dental therapists as valuable mid-level providers for underserved communities, but flagged professional resistance and inconsistent educational standards as barriers.",
+  "why": "For practicing dentists, this suggests that dental therapy could expand access in underserved areas, but that workforce growth may depend on advocacy, standardized training, and collaboration across professions."
+ },
+ {
+  "id": "f69c8b6e9bb8",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113333/",
+  "source": "J Dent Hyg",
+  "published": "2026-12-01T21:28:59.771489+00:00",
+  "added": "2026-12-01T21:28:59.771489+00:00",
+  "category": "research",
+  "headline": "Literature Review Assignment Aims to Build Nutrition Literacy in Hygiene Students",
+  "summary": "A graded literature review was added to a third-year dental hygiene course, Oral Biology II, to introduce students to recent nutrition research, including nutritional genomics. A follow-up survey gathered students' views on the assignment, and they responded to it positively and recognized its benefits. The authors suggest this kind of self-directed task can help improve nutritional literacy.",
+  "why": "Dental hygienists often feel unprepared to give dietary counseling, so this approach offers a possible model for schools to strengthen nutrition knowledge that hygienists can later use with patients."
+ },
+ {
+  "id": "f57c5b40370c",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113332/",
+  "source": "J Dent Hyg",
+  "published": "2026-12-01T21:28:59.771489+00:00",
+  "added": "2026-12-01T21:28:59.771489+00:00",
+  "category": "research",
+  "headline": "Case study describes Eagle syndrome found during a dental hygiene visit",
+  "summary": "A case report describes a 22-year-old patient who attended a dental hygiene clinic for routine care and was found on radiographs to have elongated styloid processes on both sides. The patient had mild symptoms, including temporomandibular joint pain and crepitus, and a history of two prior neck fractures that may have contributed to ossification of the stylohyoid ligament.",
+  "why": "It shows why careful review of radiographs and thorough histories matter, since an incidental finding like this can lead to referral, monitoring, and patient education rather than unnecessary treatment."
+ },
+ {
+  "id": "b338455f2d39",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113331/",
+  "source": "J Dent Hyg",
+  "published": "2026-12-01T21:28:59.771489+00:00",
+  "added": "2026-12-01T21:28:59.771489+00:00",
+  "category": "research",
+  "headline": "Dental hygienists show lower stigma toward substance use disorder patients",
+  "summary": "A survey of 201 clinical dental hygienists measured their emotions, beliefs, and behavior toward people with substance use disorder using a modified Attribution Questionnaire. Hygienists showed lower stigma on three of four subscales: negative emotions, assessment of responsibility, and lack of empathy. Personal connections to people with the disorder and viewing it as a medical condition were significant predictors of lower stigma.",
+  "why": "Dentists and their teams who see SUD as a medical condition and have personal connections with affected people may hold less stigma, which may support better access to oral care for these patients."
+ },
+ {
+  "id": "98a4021c74f7",
+  "url": "https://www.dental-tribune.com/news/new-study-compares-digital-and-analogue-techniques-for-full-arch-implant-impressions/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-01T14:41:04+00:00",
+  "added": "2026-12-01T21:28:59.771489+00:00",
+  "category": "research",
+  "headline": "In vitro study compares five methods for recording full-arch implant positions",
+  "summary": "Researchers at the University of Michigan School of Dentistry ran an in vitro study comparing five techniques for recording implant positions across an edentulous arch. The study addresses intra-oral photogrammetry, which is practical for full-arch capture but whose accuracy has not been firmly established. The authors found that judging an impression by its overall match to the whole arch can miss a discrepancy that affects prosthetic fit.",
+  "why": ""
+ },
+ {
+  "id": "54d8f65ac5b7",
+  "hidden": true,
+  "added": "2026-12-01T21:28:59.771489+00:00"
+ },
+ {
+  "id": "a2f8b71f913a",
+  "url": "https://www.dental-tribune.com/news/oral-manifestations-of-hiv-the-importance-of-dentistry-in-detection/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-01T08:18:29+00:00",
+  "added": "2026-12-01T21:28:59.771489+00:00",
+  "category": "research",
+  "headline": "Oral signs can reveal undiagnosed HIV, a case report shows",
+  "summary": "A case report from Hiroshima University Hospital describes a young adult whose persistent oral candidiasis and severe periodontal disease led to a previously undiagnosed HIV infection being identified. The authors note that oral manifestations can appear before other recognizable symptoms. The report was published around World AIDS Day, which the article ties to equitable access to care and the role of oral healthcare in the HIV response.",
+  "why": "Dentists may be among the first clinicians to see signs of HIV, such as persistent oral candidiasis or severe periodontal disease, so unexplained lesions may warrant consideration of systemic testing or referral."
  }
 ]
