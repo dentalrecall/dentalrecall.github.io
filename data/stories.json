@@ -1,137 +1,5 @@
 [
  {
-  "id": "b8eff1f2ca22",
-  "url": "https://orthodonticproductsonline.com/industry-news/company-news/align-technology-opens-2027-annual-research-award-program/",
-  "source": "Orthodontic Products",
-  "published": "2026-11-03T22:01:28+00:00",
-  "added": "2026-11-03T22:02:15.592242+00:00",
-  "category": "education",
-  "headline": "Align Technology Opens Applications for 2027 Research Award Program",
-  "summary": "Align Technology has opened its 2027 Annual Research Award Program, offering up to $300,000 to university faculty for orthodontic and dental research. Awards of up to US$25,000 each, four per region for one year, are available in the Americas, EMEA and APAC, open to faculty at universities where Invisalign or the iTero scanner is available. Applications are due by 5:00 pm Pacific Time on March 5, 2027, and an independent academic committee reviews them before Align makes final selections.",
-  "why": "Dental faculty at eligible universities can apply for funding to pursue clinical research, which may strengthen the evidence base for orthodontic and general dental care."
- },
- {
-  "id": "2666b74c1300",
-  "url": "https://orthodonticproductsonline.com/industry-news/company-news/henry-schein-reports-q3-2026-growth-and-raises-full-year-guidance/",
-  "source": "Orthodontic Products",
-  "published": "2026-11-03T21:06:00+00:00",
-  "added": "2026-11-03T23:00:33.685063+00:00",
-  "category": "business",
-  "headline": "Henry Schein posts Q3 2026 sales growth and raises full-year EPS guidance",
-  "summary": "Henry Schein reported $3.5 billion in third-quarter 2026 sales, up 4.0% overall and 3.1% on an internal basis in local currencies. US dental merchandise sales rose 8.6%, which the company attributed mainly to volume from market share gains, and it raised its 2026 non-GAAP diluted EPS guidance to $5.50 to $5.56. The company also repurchased about 1.4 million shares for $125 million during the quarter.",
-  "why": "Strong US dental distribution demand and a higher earnings outlook from a major supplier suggest healthy purchasing conditions in the dental supply market, though part of the guidance lift reflects one-time tariff refund benefits."
- },
- {
-  "id": "aec80acba0bb",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42977643/",
-  "source": "Int J Oral Maxillofac Surg",
-  "published": "2026-11-04T05:19:43.583138+00:00",
-  "added": "2026-11-04T05:19:43.583138+00:00",
-  "category": "research",
-  "headline": "Robotics in orthognathic surgery: scoping review finds mostly preclinical evidence",
-  "summary": "A scoping review of 35 publications mapped robotic applications in orthognathic surgery, searching Embase, Web of Science, MEDLINE, and the Cochrane Library through 28 May 2026. Most studies used phantom, cadaver, or animal models, and clinical work was limited to early feasibility evaluations. Robots have moved from passive measurement and positioning toward systems that support navigation, bone repositioning, and controlled osteotomies, with the most consistent gains in geometric accuracy for maxillary positioning and linear cuts under surgeon supervision.",
-  "why": "Robotic systems may offer a task-specific aid for accuracy in orthognathic cases, but the authors found no evidence yet that they should replace established digital workflows, and small cohorts and missing long-term data limit clinical use."
- },
- {
-  "id": "7baaec447b0f",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42976941/",
-  "source": "J Oral Maxillofac Surg",
-  "published": "2026-11-04T05:19:43.583138+00:00",
-  "added": "2026-11-04T05:19:43.583138+00:00",
-  "category": "research",
-  "headline": "CT-guided pathway for high-risk lower third molars shows low nerve injury rates",
-  "summary": "A prospective cohort study from Amstelland Hospital in the Netherlands (2019-2025) compared coronectomy with complete removal of high-risk mandibular third molars, using CT assessment to guide treatment. Among 2,450 molars in 1,727 patients, inferior alveolar nerve hypoesthesia occurred in 1.2%, and most cases resolved. Molars where coronectomy was converted to complete removal during surgery had a much higher rate of nerve injury than planned removals.",
-  "why": "It supports CT-based risk stratification before third molar surgery and suggests that intraoperative conversion of a planned coronectomy may signal higher nerve injury risk that clinicians should anticipate."
- },
- {
-  "id": "f7d7127f31f3",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42976940/",
-  "source": "J Oral Maxillofac Surg",
-  "published": "2026-11-04T05:19:43.583138+00:00",
-  "added": "2026-11-04T05:19:43.583138+00:00",
-  "category": "research",
-  "headline": "Pentoxifylline-tocopherol-clodronate for jaw osteoradionecrosis: pooled healing data, no controls",
-  "summary": "A systematic review and meta-analysis of six observational studies (303 total subjects, 192 treated with PENTOCLO) pooled time-to-event data to estimate mucosal healing in head and neck cancer-related osteoradionecrosis. The pooled median time to complete mucosal healing was 9.0 months, and the unhealed proportion fell from 70.7% at 6 months to 6.3% at 36 months. The reviewers rated risk of bias as serious to critical and found no untreated control groups.",
-  "why": ""
- },
- {
-  "id": "11ab5ed40e92",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42977247/",
-  "source": "J Endod",
-  "published": "2026-11-04T05:19:43.583138+00:00",
-  "added": "2026-11-04T05:19:43.583138+00:00",
-  "category": "research",
-  "headline": "Scoping review maps large language model use in endodontics and its limits",
-  "summary": "A scoping review of 50 studies from January 2023 to November 2025 mapped how large language model-based generative AI is used in endodontics across education, diagnosis and clinical support, and patient communication. GPT-series models accessed through ChatGPT were the most often evaluated. Performance was strong on structured multiple-choice questions but weaker on open-ended and case-based tasks, and diagnostic results were inconsistent and still below expert level.",
-  "why": "Dentists considering AI tools for endodontic decision support or patient education should know that accuracy varies by task, and the authors call for standardized, prospectively validated evaluation before clinical use."
- },
- {
-  "id": "e2a5a819b5d8",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42977669/",
-  "source": "J Prosthet Dent",
-  "published": "2026-11-04T05:19:43.583138+00:00",
-  "added": "2026-11-04T05:19:43.583138+00:00",
-  "category": "research",
-  "headline": "Single RMS values may miss complex distortion in intraoral scans of edentulous implant arches",
-  "summary": "This in vitro study compared three intraoral scanners and their recommended scan patterns on a five-implant edentulous mandible model, using a reference laboratory scan. It used an enhanced metrology method measuring linear, angular, and distance distortions, alongside the conventional best-fit alignment and RMS error approach. The authors argue that reporting one RMS value alone cannot capture the complex three-dimensional distortions that occur.",
-  "why": "Dentists relying on a single accuracy figure for scanners may overlook arch-level distortions that matter for implant-supported prostheses, so scanner choice and scan technique deserve closer evaluation."
- },
- {
-  "id": "eceb40e57ad4",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42977596/",
-  "source": "Dent Mater",
-  "published": "2026-11-04T05:19:43.583138+00:00",
-  "added": "2026-11-04T05:19:43.583138+00:00",
-  "category": "research",
-  "headline": "Zirconia-resin interpenetrating composites: ceramic content tunes strength and antibacterial effect",
-  "summary": "Researchers built zirconia scaffolds with 50% to 80% ceramic volume fractions using nanoparticle jetting, then infiltrated them with a UDMA/TEGDMA resin containing silver-loaded sodium zirconium phosphate. Stiffness and flexural strength rose with more ceramic, fracture toughness peaked at 70%, and antibacterial activity fell as ceramic content increased. Wear behavior stayed relatively stable across all four compositions, with low material wear and limited enamel wear on the opposing tooth.",
-  "why": "This suggests the ceramic-to-resin ratio could be adjusted to balance strength, enamel compatibility, and antibacterial function in future restorative materials, though the findings are from laboratory testing only."
- },
- {
-  "id": "3179948d856a",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42977595/",
-  "source": "Dent Mater",
-  "published": "2026-11-04T05:19:43.583138+00:00",
-  "added": "2026-11-04T05:19:43.583138+00:00",
-  "category": "research",
-  "headline": "Review finds restorative materials affect gum soft-tissue attachment, with inconsistent in-vitro methods",
-  "summary": "This narrative review pooled 20 in-vitro studies examining how restorative materials placed near gum tissue influence cells involved in soft-tissue attachment. Fibroblasts were studied most often, and the studies varied widely in specimen design, surface treatment, cell type, and assays, which makes direct comparison difficult. Surface polishing, preventing the oxygen-inhibited layer, and coating with bioactive resin were linked to better cell attachment, while changes to filler, degree of conversion, or alumina blasting were not consistently helpful; some materials were limited by cytotoxicity.",
-  "why": "For subgingival restorations, surface finish and resin handling may influence how well gum tissue attaches, but the evidence is too inconsistent to pick a best material yet."
- },
- {
-  "id": "23a1c709e0cd",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42977115/",
-  "source": "J Dent",
-  "published": "2026-11-04T05:19:43.583138+00:00",
-  "added": "2026-11-04T05:19:43.583138+00:00",
-  "category": "research",
-  "headline": "Review maps salivary biosensors for oral disease peptide and protein markers",
-  "summary": "This narrative review surveys salivary biosensors that detect peptide and protein biomarkers linked to oral diseases, sorting the work into four domains by what each approach physically measures. It proposes an analytical framework explaining why these strategies face different hurdles on the way to clinical use. The authors conclude that protein-targeted platforms are the most mature, with detection limits already below clinically relevant levels, but that reference standards and diagnostic metrics are often unreported.",
-  "why": "For dentists, salivary chairside tests are moving closer to practice, but their readiness depends on fixed case definitions, testing in unprocessed patient saliva, and comparison with existing point-of-care tests rather than sensitivity alone."
- },
- {
-  "id": "22f4d644d5e3",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42977114/",
-  "source": "J Dent",
-  "published": "2026-11-04T05:19:43.583138+00:00",
-  "added": "2026-11-04T05:19:43.583138+00:00",
-  "category": "research",
-  "headline": "Thiourethane oligomers and silanized TiO2 nanostructures tested in experimental composites",
-  "summary": "Researchers tested experimental resin composites combining thiourethane oligomers (TU-Oli) with silanized titanium dioxide nanotubes or nanoparticles at low concentrations. TU-Oli increased degree of conversion and slowed polymerization rate, while 0.3 wt% TiO2 gave better depth of cure and light transmission than 0.9 wt%. Nanotube-containing composites had lower glass transition temperature, while flexural strength and polymerization stress were similar across groups.",
-  "why": ""
- },
- {
-  "id": "4e48332141b8",
-  "url": "https://www.dental-tribune.com/news/which-crown-wins-comparing-bioflx-with-stainless-steel-and-zirconia/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-04T08:27:54+00:00",
-  "added": "2026-11-04T09:15:04.508160+00:00",
-  "category": "research",
-  "headline": "Randomised trial compares BioFlx resin crowns with stainless steel and zirconia",
-  "summary": "An Indian randomised controlled trial compared stainless steel, zirconia and BioFlx crowns on primary molars, assessing clinical performance and parental satisfaction. BioFlx is marketed as a tooth-coloured option that needs less tooth preparation than zirconia, but its clinical record is less established. The authors suggest that the choice of material involves different clinical trade-offs.",
-  "why": "For pediatric crown decisions, parents may favour tooth-coloured options like BioFlx, but this study indicates clinicians need to weigh performance differences against aesthetics and preparation needs."
- },
- {
   "id": "932018c6df17",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42978339/",
   "source": "J Dent Res",
@@ -5761,5 +5629,164 @@
   "headline": "Dr. Paul Homoly releases book on guiding patient treatment decisions",
   "summary": "Dr. Paul Homoly, a retired clinician and practice coach, has published Making Dentistry Easier, a book on helping patients make sound decisions about their care. It presents his Conversational Workflow, a series of five purposeful conversations that move patients from initial concerns through treatment recommendations, financial considerations, and informed consent, with Advocacy Conversations central to the approach.",
   "why": "The book offers a structured communication framework that could help dentists and their teams improve treatment acceptance, team coordination, and the overall ease of the new-patient experience."
+ },
+ {
+  "id": "3390f0894752",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43131419/",
+  "source": "Int J Oral Maxillofac Implants",
+  "published": "2026-12-04T10:19:21.287048+00:00",
+  "added": "2026-12-04T10:19:21.287048+00:00",
+  "category": "research",
+  "headline": "Preformed titanium mesh with concentrated growth factor shows mixed results in bone regeneration",
+  "summary": "A retrospective case series of 156 implant sites in 138 patients, treated at one practice from 2015 to 2023, evaluated guided bone regeneration using a preformed titanium mesh and autologous concentrated growth factor without particulate bone substitutes or collagen membranes. No infections were documented during clinical follow-up, mesh exposure occurred in 6.4% of sites, and implant survival was 96.8% at a mean of about 4 years. Mesh exposure was much more frequent in vertical defects (7 of 18) than in socket-type (1 of 58) or horizontal (2 of 80) defects.",
+  "why": ""
+ },
+ {
+  "id": "6bc30de7cb16",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43131418/",
+  "source": "Int J Oral Maxillofac Implants",
+  "published": "2026-12-04T10:19:21.287048+00:00",
+  "added": "2026-12-04T10:19:21.287048+00:00",
+  "category": "research",
+  "headline": "New socket scoring method uses interproximal bone area to predict labial bone after immediate implants",
+  "summary": "A retrospective CBCT study of 50 immediate implants in 42 patients introduced a new socket evaluation system and examined how interproximal bone in the alveolar socket affects new labial bone formation. Implant site, labio-palatal socket dimension, implant diameter, and the socket's interproximal area were significantly related to the amount of labial bone formed. The initial average interproximal area also predicted whether at least 1.5 mm of labial bone was present at 3 years.",
+  "why": "It suggests that assessing anterior sockets by interproximal bony area, rather than only the linear labial gap, may give extra anatomical information when planning immediate implants."
+ },
+ {
+  "id": "e7b802be05d6",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43131417/",
+  "source": "Int J Oral Maxillofac Implants",
+  "published": "2026-12-04T10:19:21.287048+00:00",
+  "added": "2026-12-04T10:19:21.287048+00:00",
+  "category": "research",
+  "headline": "Adding enamel matrix derivative and PRF may shorten bone graft healing before implants in GBR",
+  "summary": "A multicenter retrospective pilot study of 30 patients in European centers compared guided bone regeneration alone with versions that added enamel matrix derivative (Emdogain) and, in one group, platelet-rich fibrin. Mean time to acceptable graft reentry fell from 6.0 months with standard GBR to 3.5 months with EMD and 2.8 months with EMD plus PRF, and overall implant survival was 93.3% with mean marginal bone loss of 0.32 mm. The authors note the design cannot establish an independent treatment effect or equivalent complication rates between groups.",
+  "why": ""
+ },
+ {
+  "id": "1984dd771ead",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43131416/",
+  "source": "Int J Oral Maxillofac Implants",
+  "published": "2026-12-04T10:19:21.287048+00:00",
+  "added": "2026-12-04T10:19:21.287048+00:00",
+  "category": "research",
+  "headline": "Bone graft type and implant timing affect early osseointegration in rabbit study",
+  "summary": "Researchers in a rabbit tibial defect study compared two bone substitutes, deproteinized bovine bone and a biphasic synthetic material, alongside immediate versus delayed placement of hydrophilic implants. Primary stability did not differ between groups, but delayed placement (grafting 60 days before implant placement) produced higher bone-to-implant contact at 15 days, with values converging by 30 days. Bovine bone with delayed placement also showed greater bone between threads at 30 days than the immediate bovine group and the delayed synthetic group.",
+  "why": ""
+ },
+ {
+  "id": "118be10f6d67",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43132213/",
+  "source": "J Dent",
+  "published": "2026-12-04T10:19:21.287048+00:00",
+  "added": "2026-12-04T10:19:21.287048+00:00",
+  "category": "research",
+  "headline": "Delaying cementation of zirconia after airborne-particle abrasion does not change bond strength in vitro",
+  "summary": "An in vitro study tested how long zirconia can wait between airborne-particle abrasion and cementation with a universal resin cement used in self-adhesive mode. Bond strength did not differ significantly across waiting times of 15 minutes, 1 hour, 1 week, or 2 weeks, either before or after thermocycling. Aging reduced bond strength in all groups, failure patterns shifted toward adhesive failures after aging, and surface free energy decreased as the waiting time increased.",
+  "why": "For zirconia restorations, cementation may be delayed by up to two weeks after abrasion without a measurable loss of bond strength in this lab setting, though aging still weakens the bond and the findings come from in vitro testing only."
+ },
+ {
+  "id": "b8f1f02bd833",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43132212/",
+  "source": "J Dent",
+  "published": "2026-12-04T10:19:21.287048+00:00",
+  "added": "2026-12-04T10:19:21.287048+00:00",
+  "category": "research",
+  "headline": "3D-printed patient-specific β-TCP graft vs autogenous bone for ridge augmentation",
+  "summary": "A split-mouth randomized trial in 20 patients compared a 3D-printed, patient-specific synthetic β-TCP bone graft with autogenous bone grafts for horizontal maxillary anterior defects. After 8 months, the 3D-printed graft lost significantly less volume (about 4.12% versus 12.93%), needed less surgical time, and gave implant stability similar to the autogenous graft. Four of the 19 grafted patients had graft failures (three in each group) and were excluded from the analysis.",
+  "why": ""
+ },
+ {
+  "id": "37bee89ca736",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43132211/",
+  "source": "J Dent",
+  "published": "2026-12-04T10:19:21.287048+00:00",
+  "added": "2026-12-04T10:19:21.287048+00:00",
+  "category": "research",
+  "headline": "Blood-clot regenerative retreatment vs. conventional retreatment for failed incisor root canals: 4-year RCT",
+  "summary": "A randomized trial of 60 adolescents compared induced blood-clot regenerative retreatment with non-surgical root canal retreatment for mature maxillary incisors with post-treatment apical periodontitis. Over 48 months, clinical-radiographic success, tooth survival and quality of life did not differ significantly between the two approaches. The authors noted the trial was not designed to prove equivalence or non-inferiority, and called for larger multicenter studies.",
+  "why": "For dentists weighing retreatment options in mature teeth, the regenerative approach performed similarly to conventional retreatment over four years in this small trial, but the uncertainty is wide, so it should not yet be considered a proven substitute."
+ },
+ {
+  "id": "9b19b7b896f8",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43132210/",
+  "source": "J Dent",
+  "published": "2026-12-04T10:19:21.287048+00:00",
+  "added": "2026-12-04T10:19:21.287048+00:00",
+  "category": "research",
+  "headline": "Customized vs conventional titanium meshes for vertical ridge augmentation: systematic review",
+  "summary": "A systematic review and meta-analysis of 54 cohorts (1,449 mesh-treated patients) compared customized and conventional titanium meshes for vertical alveolar ridge augmentation. Customized meshes showed greater vertical bone gain in pooled RCT-plus-prospective analyses, but the randomized-only comparison was inconclusive and the difference was not significant after excluding site-based records. Healing complications, exposure, infection and implant survival (about 99.5% in both groups) did not clearly differ, and the authors judged superiority unproven due to high heterogeneity.",
+  "why": ""
+ },
+ {
+  "id": "d6083005c643",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43132629/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-04T10:19:21.287048+00:00",
+  "added": "2026-12-04T10:19:21.287048+00:00",
+  "category": "research",
+  "headline": "Systematic review maps clinical and microscopic features of idiopathic gingival papillokeratosis",
+  "summary": "A systematic review of nine publications covering 24 patients characterized idiopathic gingival papillokeratosis with crypt formation, a rare benign gingival epithelial disorder. Most patients were young, lesions were usually painless, bilateral and symmetric, and mainly appeared on the maxillary anterior labial attached gingiva. Lesions persisted or recurred in about two-thirds of patients, and resolution was reported after several surgical and cryotherapy approaches, though the evidence was too limited to establish cause, course, or best treatment.",
+  "why": ""
+ },
+ {
+  "id": "023f4c1f84df",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43132630/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-04T10:19:21.287048+00:00",
+  "added": "2026-12-04T10:19:21.287048+00:00",
+  "category": "research",
+  "headline": "Scoping review finds uneven global teaching of oral medicine to dental students",
+  "summary": "A scoping review of 77 studies from 24 countries or regions, published between 2000 and 2024, examined predoctoral oral medicine education worldwide. It found wide variation in how the subject is delivered, with most content concentrated in the final years of the curriculum. Gaps were noted in teaching on oral cancer, oral potentially malignant disorders, and comprehensive clinical assessment, including biopsy exposure.",
+  "why": "It suggests graduates may enter practice with uneven preparation in detecting oral disease, and points toward earlier integration of oral medicine, more simulated and standardized-patient training, and shared core competencies."
+ },
+ {
+  "id": "8a1d3f4a8190",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43132631/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-04T10:19:21.287048+00:00",
+  "added": "2026-12-04T10:19:21.287048+00:00",
+  "category": "research",
+  "headline": "Grafting after third molar removal reduces probing depth and bone loss but not attachment gain",
+  "summary": "A systematic review and meta-analysis of 10 randomized controlled trials (210 patients, mostly split-mouth designs) compared grafting with no grafting at sites left after surgical removal of impacted mandibular third molars. Grafted sites showed significantly lower probing depth at 2-3 months and significantly less alveolar bone loss at 6-12 months, while the difference in clinical attachment level was not statistically significant.",
+  "why": "For clinicians managing distal defects after mandibular third molar extraction, grafting may help limit pocket depth and bone loss, but the evidence does not show lasting gains in attachment, so grafting should not be presented to patients as a guaranteed periodontal fix."
+ },
+ {
+  "id": "374d184e68f8",
+  "url": "https://www.dental-tribune.com/news/gdc-commissioned-report-calls-for-responsible-ai-integration-in-dental-education/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-04T07:52:36+00:00",
+  "added": "2026-12-04T10:19:21.287048+00:00",
+  "category": "education",
+  "headline": "GDC-commissioned review urges responsible AI use in dental education",
+  "summary": "An independent review by researchers at Queen Mary University of London, commissioned by the UK's General Dental Council, examined how artificial intelligence fits into dental training. It found AI may help students grasp course content and build clinical skills, but raised concerns about effects on critical thinking, clinical judgement and readiness for practice. The authors stressed implications for patient safety and proposed a framework for responsible AI use in dental education.",
+  "why": "Dental educators and practices that take on trainees should consider how AI tools affect students' judgement and patient safety, and may want to watch for the framework's guidance."
+ },
+ {
+  "id": "4bbefd2a0210",
+  "hidden": true,
+  "added": "2026-12-04T10:19:21.287048+00:00"
+ },
+ {
+  "id": "6098282e7c31",
+  "url": "https://orthodonticproductsonline.com/resource-center/podcasts/from-damon-forum-to-forum27-two-decades-of-orthodontic-education-evolution/",
+  "source": "Orthodontic Products",
+  "published": "2026-12-03T20:12:40+00:00",
+  "added": "2026-12-04T10:19:21.287048+00:00",
+  "category": "events",
+  "headline": "Forum27 Orthodontic Conference Set for February 2027 in Orlando",
+  "summary": "Ormco's flagship orthodontic education event, Forum27, will run February 3-6, 2027, in Orlando, Florida. It has grown from the Damon Forum, which began as a focus on passive self-ligation brackets, into a broader program covering clinical and practice management tracks such as clear aligners, TADs, and airway-centric orthodontics. A podcast episode sponsored by Ormco previews the program with two speakers.",
+  "why": "Orthodontically trained or interested dentists can plan ahead for a multi-track meeting that includes hands-on workshops and practice management sessions, with speakers from several countries."
+ },
+ {
+  "id": "192b5b87f90a",
+  "url": "https://orthodonticproductsonline.com/treatment-products/aligners/orthofx-launches-integrated-buttons-for-clear-aligners-nationwide/",
+  "source": "Orthodontic Products",
+  "published": "2026-12-03T19:56:00+00:00",
+  "added": "2026-12-04T10:19:21.287048+00:00",
+  "category": "products",
+  "headline": "OrthoFX Makes Integrated Buttons for Clear Aligners Available Nationwide",
+  "summary": "OrthoFX has released its FXIntegrated Buttons nationwide for clear aligner treatment, with the buttons formed into the aligner as prescribed by clinicians rather than bonded to the teeth. The buttons are made as one continuous piece from the aligner's proprietary polymer, including AirFlex and FXClear materials. The company says the design is meant to cut bonding steps, reduce chair time, and lower button failure and separation.",
+  "why": "If you use OrthoFX aligners, this could mean fewer in-office bonding and debonding visits and fewer emergency appointments for button failures, though the excerpt relies on company claims rather than independent clinical data."
  }
 ]
