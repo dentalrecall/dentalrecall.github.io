@@ -1,192 +1,5 @@
 [
  {
-  "id": "932018c6df17",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42978339/",
-  "source": "J Dent Res",
-  "published": "2026-11-04T12:06:21.522333+00:00",
-  "added": "2026-11-04T12:06:21.522333+00:00",
-  "category": "research",
-  "headline": "AI in Dental Research: Weighing Productivity Gains Against Research Integrity",
-  "summary": "A Journal of Dental Research article examines how AI, including large language models and agentic pipelines, is changing knowledge production in oral health research. It weighs faster literature synthesis, data analysis and manuscript drafting against risks such as fabricated findings and citations, overconfident inference and narrowing of research focus. The authors identify three structural asymmetries and call for enforceable governance, including mandatory AI disclosure, provenance tracking, adversarial testing of tools and institutional reform.",
-  "why": "Dentists who read or rely on published research should expect more AI-assisted papers, so critical appraisal and attention to disclosure and verification of citations will matter more."
- },
- {
-  "id": "1a3b97fa1061",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42978331/",
-  "source": "J Dent Res",
-  "published": "2026-11-04T12:06:21.522333+00:00",
-  "added": "2026-11-04T12:06:21.522333+00:00",
-  "category": "research",
-  "headline": "Proanthocyanidin acidic primers improve dentin-resin bond strength and durability in lab study",
-  "summary": "Researchers tested four proanthocyanidin (PAC) preparations formulated as glycolic acid-based primers in a simplified 2-step prime-and-rinse adhesive protocol. Across timepoints up to one year, PAC-treated groups showed significantly higher microtensile bond strength than the control, and reduced dye infiltration at the hybrid layer and underlying dentin. The trimeric C. verum-AA formulation produced the highest and most stable viscoelastic effects on the hybrid layer and underlying dentin.",
-  "why": ""
- },
- {
-  "id": "2a1e8502ce5e",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42978330/",
-  "source": "J Dent Res",
-  "published": "2026-11-04T12:06:21.522333+00:00",
-  "added": "2026-11-04T12:06:21.522333+00:00",
-  "category": "research",
-  "headline": "Maternal periodontitis in mice linked to offspring gut and brain changes",
-  "summary": "In a mouse study, periodontitis was induced in parous females by ligatures around the maxillary second molars for four weeks before breeding. Maternal periodontitis reduced oral microbial diversity and altered the maternal gut microbiome, and offspring showed reduced gut microbial diversity, impaired social interaction, reduced spontaneous locomotion, astrocyte increases in the cerebellum and frontal cortex, and disrupted Purkinje cell synchrony.",
-  "why": ""
- },
- {
-  "id": "589e7f0f365d",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42978299/",
-  "source": "J Dent Res",
-  "published": "2026-11-04T12:06:21.522333+00:00",
-  "added": "2026-11-04T12:06:21.522333+00:00",
-  "category": "research",
-  "headline": "Periodontitis linked to more non-VGS bloodstream infections after stem cell transplant",
-  "summary": "A retrospective and prospective cohort study from Princess Margaret Cancer Centre examined how periodontitis affects bloodstream infections in allogeneic stem cell transplant recipients. Patients with periodontitis had a higher share of non-viridans group streptococci infections in the retrospective cohort, a similar but nonsignificant trend in the prospective cohort, and a higher mortality risk, with elevated VGS-specific antibody levels also observed.",
-  "why": ""
- },
- {
-  "id": "3be548ce8376",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42978267/",
-  "source": "J Dent Res",
-  "published": "2026-11-04T12:06:21.522333+00:00",
-  "added": "2026-11-04T12:06:21.522333+00:00",
-  "category": "research",
-  "headline": "New framework models oral pH dynamics and introduces GatorpH web tool for caries parameters",
-  "summary": "Researchers describe a quantitative framework using nonlinear mixed effects and fixed effects modeling to estimate caries-related plaque pH parameters from sparse sampling data. They report that sparse datasets, common in clinical studies using the indirect or strip method, can underestimate parameters tied to caries risk. The team also released a publicly available web interface, GatorpH, that applies these models to plaque and saliva pH profiles.",
-  "why": "Dentists and researchers evaluating the cariogenicity of foods, cariostatic agents, or biomaterials may need to consider that sparse pH sampling can understate caries risk, and GatorpH offers a free way to analyze such data."
- },
- {
-  "id": "c31138766d40",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42978263/",
-  "source": "J Dent Res",
-  "published": "2026-11-04T12:06:21.522333+00:00",
-  "added": "2026-11-04T12:06:21.522333+00:00",
-  "category": "research",
-  "headline": "Metabolic memory may keep oral inflammation going after blood sugar and lipids are corrected",
-  "summary": "A review in the Journal of Dental Research describes how metabolic memory can sustain oral inflammation even after hyperglycemia or hyperlipidemia has been controlled. It is most evident in periodontitis and impaired wound healing, and the authors link it to epigenetic changes such as DNA methylation, histone modifications, and noncoding RNAs. The review also outlines possible preventive and therapeutic approaches.",
-  "why": "Patients whose metabolic disease is under control may still have persistent periodontal inflammation and slower healing, which could affect how clinicians plan periodontal treatment and follow-up for these patients."
- },
- {
-  "id": "a45a4a655a30",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42978328/",
-  "source": "J Prosthodont",
-  "published": "2026-11-04T12:06:21.522333+00:00",
-  "added": "2026-11-04T12:06:21.522333+00:00",
-  "category": "research",
-  "headline": "Dental radiotherapy spacers: material and thickness modestly reduce transmitted dose",
-  "summary": "An in vitro study compared three 3D-printed resins and three elastomeric impression materials, each at 5 mm and 10 mm thickness, for how much they reduced radiation transmitted through them in a solid-water phantom. Putty-type polyvinyl siloxane produced the largest reduction at both thicknesses, and thicker specimens reduced dose more than thinner ones. Among the printed resins, the Saremco Print CROWNTEC resin gave a greater reduction than the other two at 10 mm, while no difference was seen at 5 mm.",
-  "why": "The reductions were small and tied to this specific setup, and the authors state they do not show intrinsic material attenuation or clinical tissue protection, so these results should not be used to judge how well a spacer protects patient tissue."
- },
- {
-  "id": "983028b2e2a0",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42978313/",
-  "source": "J Prosthodont",
-  "published": "2026-11-04T12:06:21.522333+00:00",
-  "added": "2026-11-04T12:06:21.522333+00:00",
-  "category": "research",
-  "headline": "Intraoral scans can track alveolar ridge gap in infants with cleft lip and palate",
-  "summary": "A retrospective pilot study tested a standardized digital workflow that measures the distance between alveolar segments in six infants with unilateral cleft lip and palate. Serial intraoral scans were taken at birth, during presurgical treatment, and after primary lip repair, and the workflow was applied successfully at every time point. The measurements showed changes in segment distance over the treatment timeline.",
-  "why": "This suggests intraoral scanning could give clinicians an objective, repeatable way to monitor presurgical infant orthopedic treatment, though the study is small and only demonstrates feasibility."
- },
- {
-  "id": "8f545f4e9a90",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42978304/",
-  "source": "J Prosthodont",
-  "published": "2026-11-04T12:06:21.522333+00:00",
-  "added": "2026-11-04T12:06:21.522333+00:00",
-  "category": "research",
-  "headline": "Rotational path concept applied to maxillofacial prosthetics in a clinical case",
-  "summary": "A Journal of Prosthodontics article describes extending the rotational path placement concept, usually used for removable partial dentures, to maxillofacial prostheses. The authors say these prostheses can restore oral continuity, esthetics and phonetics, and may also improve chewing, speech and swallowing. The report presents a clinical case to illustrate the approach.",
-  "why": "It offers a possible prosthetic option for patients with maxillofacial defects, though the excerpt is based on a single case presentation and does not establish broader outcomes."
- },
- {
-  "id": "f02440dc5c41",
-  "url": "https://www.dental-tribune.com/news/asia-pacific-symposium-advances-dental-laser-education/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-04T13:31:14+00:00",
-  "added": "2026-11-04T15:09:43.357555+00:00",
-  "category": "events",
-  "headline": "WCLI Asia-Pacific symposium in Taipei draws 224 dental professionals",
-  "summary": "The World Clinical Laser Institute held its 2026 Asia-Pacific Symposium in Taipei in October, with 224 dental professionals attending. The event aimed to widen access to clinical laser training and included lectures and a panel on laser use across implantology, periodontics, prosthodontics, aesthetic dentistry and paediatric dentistry.",
-  "why": "It shows continued interest among dentists in the region in learning laser applications across several specialties, which may matter for those considering laser training for their practice."
- },
- {
-  "id": "d8f00ce245c3",
-  "url": "https://www.dentistrytoday.com/free-ce-webinar-tonight-register-now/",
-  "source": "Dentistry Today",
-  "published": "2026-11-04T15:55:28+00:00",
-  "added": "2026-11-04T16:22:05.464850+00:00",
-  "category": "events",
-  "headline": "Free 1-hour CE webinar on doing analog implant impressions correctly",
-  "summary": "Dentistry Today is promoting a free one-credit CE webinar, airing tonight at 8 PM Eastern, on analog implant impressions. Presenter Jimmy Stegall, CDT, a dental lab veteran and 2024 NADL Educator of the Year, will cover the full open-tray protocol, including coping management, tray selection, material flow, and chairside quality checks. The session also looks at how the Mira Tray system from Hager Worldwide addresses common failure points.",
-  "why": "Dentists who still take analog implant impressions, and the lab technicians who receive them, may find practical steps to improve accuracy and communication between office and lab."
- },
- {
-  "id": "7e93154d74a7",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42980631/",
-  "source": "Am J Orthod Dentofacial Orthop",
-  "published": "2026-11-04T17:13:43.261372+00:00",
-  "added": "2026-11-04T17:13:43.261372+00:00",
-  "category": "research",
-  "headline": "Aligner distalization moves maxillary molars mainly by crown tipping and rotation",
-  "summary": "A retrospective study of 30 adults treated with Invisalign sequential distalization plus Class II elastics used fused CBCT and intraoral scan models to measure maxillary first molar movement in three planes. The mesiobuccal cusp tip moved distally by a mean of 1.75 mm, about 69.7% of the planned movement, while the root apex moved only 0.35 mm, about 27.6% of the planned movement. Distal crown tipping exceeded the planned value, and mesial-out rotation was only slightly greater than planned.",
-  "why": "For clinicians using clear aligners for Class II correction, the molar movement is largely crown tipping and rotation rather than true bodily distalization, which may matter when planning anchorage and expectations."
- },
- {
-  "id": "d8f2d756e174",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42980167/",
-  "source": "J Dent Educ",
-  "published": "2026-11-04T17:13:43.261372+00:00",
-  "added": "2026-11-04T17:13:43.261372+00:00",
-  "category": "research",
-  "headline": "Structured explanations by dental interns boost patient knowledge but not roles",
-  "summary": "This randomized controlled trial tested a structured communication protocol used by dental interns in endodontics and periodontics clinics. Patients who received the structured explanations scored significantly higher on knowledge measures than controls (84 experimental, 52 control after excluding incomplete surveys). Overall communication and paternalism scores did not differ significantly, though the experimental group perceived more communicative effort and greater trust in clinical authority.",
-  "why": "A single structured explanation session can improve patient understanding, but it did not shift traditional practitioner-patient roles, suggesting communication skills should be explicitly taught and assessed in dental curricula rather than assumed from student empathy."
- },
- {
-  "id": "36d14b49cce0",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42980165/",
-  "source": "J Dent Educ",
-  "published": "2026-11-04T17:13:43.261372+00:00",
-  "added": "2026-11-04T17:13:43.261372+00:00",
-  "category": "research",
-  "headline": "Pediatric dentistry program directors reach consensus on EPA timing for unsupervised practice",
-  "summary": "A survey of pediatric dentistry residency program directors in the United States and Canada aimed to set expected timelines for when residents can perform each pediatric entrustable professional activity (EPA) without supervision. Of 108 directors contacted, 41 responded, and consensus, defined as 80% agreement, was reached for every EPA presented, with independence increasing over the course of residency. More than 90% of respondents (37 of 41) said they were likely or very likely to use national EPA benchmarks to assess resident progress.",
-  "why": "A shared national timeline gives residency programs clearer, more transparent standards for when residents can practice independently, which supports safe care from new graduates."
- },
- {
-  "id": "109fe943f5ae",
-  "url": "https://www.dentistrytoday.com/desiccation-technology-offers-new-approach-to-periodontal-therapy/",
-  "source": "Dentistry Today",
-  "published": "2026-11-04T16:44:52+00:00",
-  "added": "2026-11-04T17:13:43.261372+00:00",
-  "category": "clinical",
-  "headline": "Desiccation Technology Emerges as Nonsurgical Adjunct for Periodontal Therapy",
-  "summary": "An article describes desiccation technology, a nonsurgical adjunct that uses a liquid or gel medicament to pull moisture from biofilm and necrotic tissue so it can be removed more easily alongside mechanical periodontal treatment. The product YOUNG PerioDT is named as an example, with a manufacturer-recommended application time of 10 to 30 seconds followed by rinsing. The piece also cites a 2018 split-mouth clinical trial comparing scaling and root planing alone with scaling and root planing plus a desiccant, though the excerpt cuts off before its findings.",
-  "why": "Dentists treating periodontal disease may find this an additional nonsurgical option to pair with debridement, though the excerpt does not report the trial results, so its clinical benefit remains unconfirmed here."
- },
- {
-  "id": "140cbb50c129",
-  "url": "https://www.dentistrytoday.com/phoenix-dental-agency-launches-social-studio-for-dentists/",
-  "source": "Dentistry Today",
-  "published": "2026-11-04T16:42:00+00:00",
-  "added": "2026-11-04T17:13:43.261372+00:00",
-  "category": "products",
-  "headline": "Phoenix Dental Agency Launches Social Studio Social Media Service for Practices",
-  "summary": "Phoenix Dental Agency has launched Social Studio, a service that turns in-office photos of dental teams into personality-driven social media content. It starts with a full-day photoshoot and is followed by a 12-month content plan with two custom posts per week, creative editing, ongoing support, and monthly paid boosts for top-performing posts.",
-  "why": "Practices struggling to stand out on social media could outsource photography, content creation, and posting, letting staff focus on patient care while building familiarity with patients between visits."
- },
- {
-  "id": "3cbf2e802d68",
-  "url": "https://www.dentistrytoday.com/dr-cesar-tapia-awarded-american-college-of-dentists-fellowship/",
-  "source": "Dentistry Today",
-  "published": "2026-11-04T16:32:49+00:00",
-  "added": "2026-11-04T17:13:43.261372+00:00",
-  "category": "people",
-  "headline": "Dr. Cesar Tapia Named Fellow of the American College of Dentists",
-  "summary": "Dr. Cesar Tapia, founder of ConfiDENT in Alpharetta and Cumming, Georgia, was awarded Fellowship in the American College of Dentists on October 24, 2026, at the College's Annual Meeting and Convocation in Santa Barbara, California. Fellowship is by invitation and recognizes demonstrated leadership and contributions to the dental profession and society. Dr. Tapia, who is originally from Lima, Peru, also holds two master's credentials in implantology and was named an Associate Fellow of the American Academy of Implant Dentistry in 2025.",
-  "why": ""
- },
- {
   "id": "f34e97aa6d43",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42981157/",
   "source": "J Prosthodont",
@@ -5788,5 +5601,115 @@
   "headline": "OrthoFX Makes Integrated Buttons for Clear Aligners Available Nationwide",
   "summary": "OrthoFX has released its FXIntegrated Buttons nationwide for clear aligner treatment, with the buttons formed into the aligner as prescribed by clinicians rather than bonded to the teeth. The buttons are made as one continuous piece from the aligner's proprietary polymer, including AirFlex and FXClear materials. The company says the design is meant to cut bonding steps, reduce chair time, and lower button failure and separation.",
   "why": "If you use OrthoFX aligners, this could mean fewer in-office bonding and debonding visits and fewer emergency appointments for button failures, though the excerpt relies on company claims rather than independent clinical data."
+ },
+ {
+  "id": "8f1cb7bb3b93",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43137515/",
+  "source": "J Am Dent Assoc",
+  "published": "2026-12-04T19:46:25.994148+00:00",
+  "added": "2026-12-04T19:46:25.994148+00:00",
+  "category": "research",
+  "headline": "Study finds uneven online documentation of state prison dental care policies",
+  "summary": "Researchers reviewed publicly posted information on oral health care for incarcerated adults across 51 US jurisdictions. Thirty provided comprehensive documentation, 8 moderate and 13 limited, and documentation was weaker in Republican-led and more rural states. The authors call for more consistent public reporting to improve transparency and future study of service delivery and outcomes.",
+  "why": "For dentists, it shows that public information about correctional dental services is inconsistent, which limits oversight of care for a population with high oral disease rates."
+ },
+ {
+  "id": "fec3f47eb628",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43136152/",
+  "source": "J Clin Periodontol",
+  "published": "2026-12-04T19:46:25.994148+00:00",
+  "added": "2026-12-04T19:46:25.994148+00:00",
+  "category": "research",
+  "headline": "Gingival immune response in HIV-positive and HIV-negative periodontitis patients before and after therapy",
+  "summary": "Researchers compared gingival biopsies from nine people per group, with HIV-positive patients on combination antiretroviral therapy and HIV-negative controls, all with periodontitis. Samples were taken at baseline and 90 days after non-surgical periodontal therapy and stained for six immune markers. Non-surgical therapy improved probing depth and bleeding-related measures in both groups and attachment loss in the HIV-negative group, while chronic inflammation persisted and most immune markers did not change significantly over time.",
+  "why": ""
+ },
+ {
+  "id": "d55c3208b20a",
+  "url": "https://www.dentistrytoday.com/ids-set-to-return-to-cologne-in-march-2027/",
+  "source": "Dentistry Today",
+  "published": "2026-12-04T17:53:38+00:00",
+  "added": "2026-12-04T19:46:25.994148+00:00",
+  "category": "events",
+  "headline": "42nd International Dental Show set for Cologne in March 2027",
+  "summary": "Organizers of the International Dental Show (IDS) briefed media at the Greater New York Dental Meeting on the 42nd edition, which returns to Cologne, Germany, March 16-20, 2027. The show is held every other year, and the 2025 edition drew 135,000 visitors, with organizers expecting more in 2027. Topics such as AI, digital workflows, and innovative diagnostics are expected to draw strong interest.",
+  "why": "Dentists considering trade show attendance or tracking new technology can note the 2027 dates and the focus areas of AI, digital workflows, and diagnostics."
+ },
+ {
+  "id": "dbc7daa25541",
+  "url": "https://www.dentistrytoday.com/dt-flossin-inside-the-practice-dr-todd-snyder/",
+  "source": "Dentistry Today",
+  "published": "2026-12-04T15:34:07+00:00",
+  "added": "2026-12-04T19:46:25.994148+00:00",
+  "category": "events",
+  "headline": "DT Flossin' premiere episode tours Dr. Todd Snyder's Las Vegas practice",
+  "summary": "Dentistry Today has launched a video series, DT Flossin': Inside the Practice, with a premiere episode featuring Dr. Todd Snyder's practice in Las Vegas. The episode offers a behind-the-scenes look at the practice's setup, technology, and equipment. The episode is sponsored by Weave.",
+  "why": ""
+ },
+ {
+  "id": "a642efadb37e",
+  "url": "https://www.dentistrytoday.com/first-do-no-harm-what-dentists-owe-survivors-of-sexual-assault/",
+  "source": "Dentistry Today",
+  "published": "2026-12-04T12:58:00+00:00",
+  "added": "2026-12-04T19:46:25.994148+00:00",
+  "category": "clinical",
+  "headline": "Dentists' Responsibilities Toward Patients Who Are Sexual Assault Survivors",
+  "summary": "An opinion piece by Dr. Maggie Augustyn argues that dental providers should focus on how they can serve sexual assault survivors and avoid causing harm, setting aside debate over a specific high-profile case. The author notes she co-wrote an article on treating survivors in the October 2026 issue of AGD Impact with a trauma-informed therapist. The excerpt opens a clinical vignette about an anxious patient, Daria, who needed root canal treatment on an upper bicuspid and whose body signaled distress during the visit.",
+  "why": "Dentists may encounter patients who carry unseen trauma, so noticing fear and communicating with care can shape how they approach anxious patients in the operatory."
+ },
+ {
+  "id": "17bc69a099a7",
+  "url": "https://www.dentistrytoday.com/pac-dent-completes-acquisition-of-deltamed-gmbh/",
+  "source": "Dentistry Today",
+  "published": "2026-12-04T12:52:48+00:00",
+  "added": "2026-12-04T19:46:25.994148+00:00",
+  "category": "business",
+  "headline": "Pac-Dent Completes Acquisition of German Materials Maker DeltaMed GmbH",
+  "summary": "Pac-Dent, Inc. has finished buying all of DeltaMed GmbH from Prodways Group. DeltaMed is a German company founded in 1996 that develops and makes light-curing dental materials and supplies manufacturers, distributors, and laboratories, including through its 3Delta line and OEM production. The deal is meant to strengthen Pac-Dent's restorative materials business and its digital dentistry offerings, including its Rodin materials and the RodinWorks digital workflow platform.",
+  "why": "For practices, the deal signals consolidation among restorative material suppliers and continued investment in digital workflows, which may affect which materials and digital tools are available from these manufacturers over time."
+ },
+ {
+  "id": "f281b35d3e9f",
+  "url": "https://www.dentistrytoday.com/synergy-dental-partners-acquires-unified-smiles/",
+  "source": "Dentistry Today",
+  "published": "2026-12-04T12:50:46+00:00",
+  "added": "2026-12-04T19:46:25.994148+00:00",
+  "category": "business",
+  "headline": "Synergy Dental Partners Acquires Unified Smiles, Combining Two GPOs",
+  "summary": "Synergy Dental Partners has acquired Unified Smiles, and the two dental group purchasing organizations are joining forces. The combined group will serve more than 6,500 independent practices nationwide, with both brands and teams kept under a shared umbrella. Unified Smiles members will see a cut in monthly fees to match Synergy's rates and gain access to Method Essentials procurement software.",
+  "why": "Independent practices may gain greater purchasing leverage and lower membership costs through the larger GPO, though the excerpt does not detail specific savings beyond the fee alignment."
+ },
+ {
+  "id": "7c38defa978b",
+  "url": "https://www.dentistrytoday.com/peak-dental-services-names-first-chief-medical-officer/",
+  "source": "Dentistry Today",
+  "published": "2026-12-04T07:11:41+00:00",
+  "added": "2026-12-04T19:46:25.994148+00:00",
+  "category": "people",
+  "headline": "Peak Dental Services Names Its First Chief Medical Officer",
+  "summary": "Peak Dental Services, a dental services organization, has appointed oral and maxillofacial surgeon Michael Woodbeck, DMD, MD, as its first chief medical officer. He began the role in October and will support the company's clinical strategy of linking oral health to overall health. Woodbeck has been with Peak since 2021 and sees patients at Mile High Dental Implant Centers in Englewood, Colo.",
+  "why": "It signals that a large dental service organization is putting an emphasis on integrating oral and medical care and on simplifying administrative processes for its clinical teams."
+ },
+ {
+  "id": "6c6fdd7012c5",
+  "url": "https://www.dentistrytoday.com/sadler-dental-care-sold-to-new-owners-in-glasgow/",
+  "source": "Dentistry Today",
+  "published": "2026-12-04T06:09:00+00:00",
+  "added": "2026-12-04T19:46:25.994148+00:00",
+  "category": "business",
+  "headline": "Sadler Dental Care in Glasgow Sold to First-Time Buyers",
+  "summary": "Christie & Co has arranged the sale of Sadler Dental Care, a three-surgery private practice in Glasgow's Strathbungo area with about 3,000 registered patients. The practice, which has operated at its Vennard Gardens site for over 60 years, was bought by first-time buyers Andrew Dean and Cameron Thorburn after a confidential sales process. Outgoing owner John Sadler, who acquired the practice with his wife Katharine in 2013, will remain on as a clinician.",
+  "why": "It shows continued consolidation and ownership transition among independent UK practices, and that a well-equipped practice with digital technology such as CBCT and in-house milling can attract new owners."
+ },
+ {
+  "id": "df5b068c1739",
+  "url": "https://www.dentaleconomics.com/practice/multi-location-practices-and-dsos/article/55419440/colorado-dental-boards-dso-ownership-rule-faces-legal-challenge",
+  "source": "Home | Dental Economics",
+  "published": "2026-12-02T20:13:54+00:00",
+  "added": "2026-12-04T19:46:25.994148+00:00",
+  "category": "policy",
+  "headline": "Colorado dental board's DSO ownership rule faces legal challenge",
+  "summary": "Colorado's effort to clarify rules on dental practice ownership has drawn a legal challenge from the Association of Dental Support Organizations. The article covers the dispute, why enforcement of the rule was paused, and what the outcome could mean for dentists and DSOs.",
+  "why": "If the challenge succeeds or fails, it could change how dentists in Colorado can structure ownership arrangements with DSOs."
  }
 ]
