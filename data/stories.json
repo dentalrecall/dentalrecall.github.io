@@ -1,16 +1,5 @@
 [
  {
-  "id": "f34e97aa6d43",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42981157/",
-  "source": "J Prosthodont",
-  "published": "2026-11-04T23:01:57.371314+00:00",
-  "added": "2026-11-04T23:01:57.371314+00:00",
-  "category": "research",
-  "headline": "Extraction socket-supported guide improves implant accuracy in anterior in vitro models",
-  "summary": "An in vitro study tested a root-shaped, extraction socket-supported guide (ESSG) for immediate single-tooth implant placement in the anterior region. Using 3D-printed resin models of central incisors with labial, central, or palatal root-position deviations, 120 implants were placed with either the ESSG or a conventional tooth-supported guide. In labial and palatal deviation models, the ESSG produced smaller angular errors and, in most cases, smaller positional errors, though the authors state clinical studies are still needed.",
-  "why": "For dentists placing immediate anterior implants, this suggests a socket-based guide may improve placement accuracy when root position differs from the planned model, but the evidence is laboratory-based and not yet confirmed in patients."
- },
- {
   "id": "b0d20ef3a6c9",
   "url": "https://www.dental-tribune.com/news/play-doh-inspired-biomaterial-for-bone-regeneration-shows-potential-in-dentistry/",
   "source": "Articles – Dental Tribune",
@@ -5711,5 +5700,16 @@
   "headline": "Colorado dental board's DSO ownership rule faces legal challenge",
   "summary": "Colorado's effort to clarify rules on dental practice ownership has drawn a legal challenge from the Association of Dental Support Organizations. The article covers the dispute, why enforcement of the rule was paused, and what the outcome could mean for dentists and DSOs.",
   "why": "If the challenge succeeds or fails, it could change how dentists in Colorado can structure ownership arrangements with DSOs."
+ },
+ {
+  "id": "b010eaff9f02",
+  "url": "https://www.dentistrytoday.com/burst-and-magna-tiles-offer-limited-edition-sonic-toothbrush-set/",
+  "source": "Dentistry Today",
+  "published": "2026-12-04T19:55:39+00:00",
+  "added": "2026-12-05T02:30:41.295576+00:00",
+  "category": "products",
+  "headline": "Burst and MAGNA-TILES Release Limited-Edition Red Sonic Toothbrush Set for Kids",
+  "summary": "Oral hygiene brand Burst has teamed with the magnetic building set maker MAGNA-TILES to launch a limited-edition Red Sonic Toothbrush Set aimed at children. The collaboration pairs Burst's clinically backed toothbrush with MAGNA-TILES' hands-on learning theme to make brushing more appealing. The partnership is MAGNA-TILES' first outbound licensing agreement and gives Burst a way to extend its oral care expertise into a new product category.",
+  "why": ""
  }
 ]
