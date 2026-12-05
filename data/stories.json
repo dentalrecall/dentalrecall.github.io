@@ -1,27 +1,5 @@
 [
  {
-  "id": "b0d20ef3a6c9",
-  "url": "https://www.dental-tribune.com/news/play-doh-inspired-biomaterial-for-bone-regeneration-shows-potential-in-dentistry/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-05T07:26:42+00:00",
-  "added": "2026-11-05T09:20:19.499807+00:00",
-  "category": "research",
-  "headline": "Play-Doh-inspired biomaterial shows preclinical promise for dental bone repair",
-  "summary": "Researchers have developed iHEÄLS, a Play-Doh-inspired biomaterial designed to control bleeding, adhere to tissue, support bone regeneration, conform to irregular defects, and stay mechanically stable. Preclinical findings suggest it could be useful in oral and maxillofacial surgery, especially for irregular bone defects and stabilising bone grafts. Dental Tribune spoke with two of the researchers about the material and the research still needed before clinical use.",
-  "why": ""
- },
- {
-  "id": "25ad4c57b251",
-  "url": "https://www.dental-tribune.com/news/us-dental-school-introduces-complete-digital-workflow-from-first-year/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-05T10:35:11+00:00",
-  "added": "2026-11-05T11:19:11.454445+00:00",
-  "category": "education",
-  "headline": "UTSA dental school adds full digital restorative workflow to all four years",
-  "summary": "The University of Texas at San Antonio School of Dentistry has introduced a complete digital workflow for restorative dentistry across its four-year DDS program. Students use the same digital tools in preclinical training that they will later use with patients, including intraoral scanning, digital jaw motion tracking, CAD design and in-house manufacturing, starting in the first year.",
-  "why": ""
- },
- {
   "id": "de0d63e526dc",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42982622/",
   "source": "Int J Oral Maxillofac Surg",
@@ -5711,5 +5689,137 @@
   "headline": "Burst and MAGNA-TILES Release Limited-Edition Red Sonic Toothbrush Set for Kids",
   "summary": "Oral hygiene brand Burst has teamed with the magnetic building set maker MAGNA-TILES to launch a limited-edition Red Sonic Toothbrush Set aimed at children. The collaboration pairs Burst's clinically backed toothbrush with MAGNA-TILES' hands-on learning theme to make brushing more appealing. The partnership is MAGNA-TILES' first outbound licensing agreement and gives Burst a way to extend its oral care expertise into a new product category.",
   "why": ""
+ },
+ {
+  "id": "cc3c8da07ad4",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139925/",
+  "source": "Br Dent J",
+  "published": "2026-12-05T12:13:31.569438+00:00",
+  "added": "2026-12-05T12:13:31.569438+00:00",
+  "category": "research",
+  "headline": "Intra-oral cameras may beat visual checks for caries screening in school programmes",
+  "summary": "A cost-effectiveness model compared intra-oral camera screening with standard visual examination for detecting caries in reception-year children within the BrushUP programme in Portsmouth. The model, built from data on 150 children and taken from an NHS public health perspective over four years, found the camera approach cost less per child (£4.15 versus £6.75 a year) and had higher sensitivity (91.7% versus 86.0%). The authors concluded the camera method was economically dominant in nearly all sensitivity analyses.",
+  "why": "For dentists involved in school screening or public health programmes, this suggests intra-oral cameras could improve early caries detection while lowering screening costs, though it is a modelling study based on pilot data."
+ },
+ {
+  "id": "3beebdfa6077",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139924/",
+  "source": "Br Dent J",
+  "published": "2026-12-05T12:13:31.569438+00:00",
+  "added": "2026-12-05T12:13:31.569438+00:00",
+  "category": "research",
+  "headline": "Public contributors help co-design guidelines for smartphone intra-oral photography",
+  "summary": "Researchers worked with public contributors over two feedback rounds to build user guidelines for taking intra-oral photos with personal smartphones. Feedback led to simpler terminology, restructured instructions, better visuals, and a demonstration video. Image quality still varied, and contributors said real-time feedback tools may be needed during image capture.",
+  "why": "Patient-captured smartphone photos may be part of future digital dental workflows, but this study suggests written instructions alone may not produce consistently usable images, so practices may need support tools or clear expectations."
+ },
+ {
+  "id": "e7e621f3e180",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139923/",
+  "source": "Br Dent J",
+  "published": "2026-12-05T12:13:31.569438+00:00",
+  "added": "2026-12-05T12:13:31.569438+00:00",
+  "category": "research",
+  "headline": "Community engagement and reflective logs build empathy in dental students",
+  "summary": "A qualitative study analysed 38 reflective logs from second-year dental students at Peninsula Dental School in Plymouth, UK, after they took part in a community engagement module. Using Bain's 5Rs framework, the authors found most logs showed moderate to deeper reflection, grouped into themes of social accountability, empathy, and transferable professional skills. Students often described the experience as eye-opening, particularly about social determinants of health and barriers to care.",
+  "why": "It suggests that structured community outreach paired with reflection may help future dentists develop empathy, awareness of patients' social circumstances, and a sense of responsibility toward underserved groups."
+ },
+ {
+  "id": "38c861e8f010",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139737/",
+  "source": "Int J Oral Maxillofac Surg",
+  "published": "2026-12-05T12:13:31.569438+00:00",
+  "added": "2026-12-05T12:13:31.569438+00:00",
+  "category": "research",
+  "headline": "LLMs approach but trail oral and maxillofacial surgeons in diagnostic accuracy",
+  "summary": "A blinded vignette study compared four large language models with six board-certified oral and maxillofacial surgeons using 180 expert-validated clinical vignettes across six diagnostic domains. The most advanced model was the most accurate of the AI systems, but human specialists were more accurate overall and more consistent with each other. The models' weakest areas were neoplastic, temporomandibular joint, and salivary gland disorders, and they produced more clinically critical errors in malignant cases.",
+  "why": "Although LLMs may help with education, research, and diagnostic support, the study concludes they remain less accurate and less safe than experienced surgeons, so they should not replace clinical judgement, especially for suspected malignancy."
+ },
+ {
+  "id": "08f392838382",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139736/",
+  "source": "Int J Oral Maxillofac Surg",
+  "published": "2026-12-05T12:13:31.569438+00:00",
+  "added": "2026-12-05T12:13:31.569438+00:00",
+  "category": "research",
+  "headline": "Injectable PRF and corticosteroid injections show similar short-term results for TMJ disc displacement",
+  "summary": "A retrospective study of 42 patients with temporomandibular joint disc displacement with reduction compared a single intra-articular injection of injectable platelet-rich fibrin (i-PRF) with a corticosteroid injection, 21 patients per group. Pain, maximum mouth opening and lateral mandibular movement improved over three months in both groups, with no statistically significant difference between the two treatments, and joint clicking did not change significantly.",
+  "why": "For clinicians treating internal TMJ disorders, i-PRF may be a comparable short-term option to corticosteroid injections, though the retrospective design and 3-month follow-up limit firm conclusions about long-term joint health."
+ },
+ {
+  "id": "0128791a2350",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139735/",
+  "source": "Int J Oral Maxillofac Surg",
+  "published": "2026-12-05T12:13:31.569438+00:00",
+  "added": "2026-12-05T12:13:31.569438+00:00",
+  "category": "research",
+  "headline": "Deep learning model automates segmentation of 15 craniomaxillofacial structures for orthognathic planning",
+  "summary": "Researchers developed a deep learning framework based on nnU-Net to automatically segment 15 craniomaxillofacial structures from preoperative CT scans of patients with jaw deformities. Trained on 30 cases, validated on 10, and tested on 10 independent cases, the model reached a mean Dice coefficient of about 0.96 and a mean 95th percentile Hausdorff distance of 0.87 mm, with each case segmented in under 120 seconds.",
+  "why": "Faster, accurate automated segmentation could reduce the manual labeling work involved in computer-aided orthognathic surgical simulation, though this is a preliminary feasibility study with a small sample."
+ },
+ {
+  "id": "ff59810bf298",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139262/",
+  "source": "J Dent",
+  "published": "2026-12-05T12:13:31.569438+00:00",
+  "added": "2026-12-05T12:13:31.569438+00:00",
+  "category": "research",
+  "headline": "Electromagnetic healing abutment increases peri-implant soft tissue contour in split-mouth trial",
+  "summary": "In a secondary analysis of a randomized split-mouth trial of 20 participants, implants fitted with an active miniaturized electromagnetic device healing abutment were compared with identical non-activated abutments during a 21-day experimental mucositis protocol. Buccal soft tissue contour, measured by superimposing intraoral scans over 60 days, rose at the mucosal margin and at 1 mm apical on pulsed-field sites, with the gain persisting beyond the active period, while control sites showed smaller changes that grew gradually with biofilm accumulation.",
+  "why": ""
+ },
+ {
+  "id": "ece0efac2770",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139261/",
+  "source": "J Dent",
+  "published": "2026-12-05T12:13:31.569438+00:00",
+  "added": "2026-12-05T12:13:31.569438+00:00",
+  "category": "research",
+  "headline": "AI model locates facial landmarks in 3D scans with low error across two scanner types",
+  "summary": "Researchers developed FLFormer, a deep learning model that automatically detects 25 facial soft-tissue landmarks and calculates 20 anthropometric measurements from 3D facial scans. Tested on 40 held-out scans from two devices (Morpheus3D and RAYFace), it reached a mean radial error of 1.96±1.43 mm and performed similarly on both device subsets. Eleven of the 20 measurements agreed excellently with those from manual landmark placement.",
+  "why": ""
+ },
+ {
+  "id": "d4b5f139c2a9",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139260/",
+  "source": "J Dent",
+  "published": "2026-12-05T12:13:31.569438+00:00",
+  "added": "2026-12-05T12:13:31.569438+00:00",
+  "category": "research",
+  "headline": "Dentists and public mostly find a proposed hand-signal system acceptable during treatment",
+  "summary": "Two national online surveys in the Republic of Ireland asked dentists and adult members of the public to view a proposed five-signal hand-signalling system for communicating during dental procedures. Most respondents rated it acceptable, though many dentists felt the number of signals was excessive. The samples were self-selected, and the authors call for refinement and testing of clinical feasibility.",
+  "why": ""
+ },
+ {
+  "id": "0eaa4e423767",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139259/",
+  "source": "J Dent",
+  "published": "2026-12-05T12:13:31.569438+00:00",
+  "added": "2026-12-05T12:13:31.569438+00:00",
+  "category": "research",
+  "headline": "Digitally made zirconia full-arch implant bridges show stable 4-year results",
+  "summary": "A prospective cohort study followed 18 edentulous patients who received 20 full-arch monolithic zirconia prostheses supported by 80 implants, all made with a complete digital workflow. At 48 months, prosthesis success and survival were both 100%, with no implant loss or mechanical complications, and implant survival stayed at 100%. Mean marginal bone level changes were small, and bone quality, guided bone regeneration, antagonist type, implant dimensions and implant location were linked to those changes.",
+  "why": "It supports digitally fabricated monolithic zirconia full-arch prostheses as a viable option, while signaling that bone quality, implant characteristics, implant location and regular peri-implant maintenance need close attention."
+ },
+ {
+  "id": "49b90cc9f11d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139258/",
+  "source": "J Dent",
+  "published": "2026-12-05T12:13:31.569438+00:00",
+  "added": "2026-12-05T12:13:31.569438+00:00",
+  "category": "research",
+  "headline": "Chairside non-radiographic imaging for defects in direct restorations: narrative review",
+  "summary": "This narrative review surveys optical coherence tomography, fluorescence-based imaging, and near-infrared transillumination for detecting and monitoring problems in direct restorations. OCT suits subsurface and marginal defects, fluorescence methods track caries-related optical changes but can be affected by plaque and staining, and NIR transillumination helps visualise proximal and secondary caries. The authors conclude no single method covers all defect types and that these tools are adjunctive.",
+  "why": ""
+ },
+ {
+  "id": "1614910d5cdb",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139686/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-05T12:13:31.569438+00:00",
+  "added": "2026-12-05T12:13:31.569438+00:00",
+  "category": "research",
+  "headline": "Review urges standard biomarkers and endpoints for salivary gland disease studies",
+  "summary": "This narrative review applies the FDA-NIH \"BEST\" framework to biomarkers, clinical outcome assessments and endpoints used in salivary gland disease research. It focuses on Sjögren's disease and salivary hypofunction after head and neck radiotherapy, covering measures used in research, trials and practice. The authors stress the need to standardize and validate current and new endpoints so future studies yield robust, clinically meaningful data.",
+  "why": "For clinicians treating patients with dry mouth from Sjögren's disease or radiotherapy, more standardized outcome measures could eventually make research findings easier to compare and apply in practice."
  }
 ]
