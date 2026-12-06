@@ -1,71 +1,5 @@
 [
  {
-  "id": "ea79457ef60d",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42988707/",
-  "source": "Int J Oral Maxillofac Surg",
-  "published": "2026-11-06T05:19:25.755243+00:00",
-  "added": "2026-11-06T05:19:25.755243+00:00",
-  "category": "research",
-  "headline": "CT angiography shows limited accuracy in predicting internal maxillary artery course in TMJ ankylosis surgery",
-  "summary": "This exploratory prospective case series of 34 patients (48 joints) with temporomandibular joint ankylosis compared preoperative CT angiography findings on the internal maxillary artery with what surgeons saw during 1 cm gap arthroplasty. Preoperative classification matched intraoperative findings in only 56.3% of joints, and CTA-based categories did not meaningfully separate patients by intraoperative outcomes such as resection time, blood loss, vascular control, or transfusion needs. The authors conclude CTA is best used as a complementary planning tool rather than a definitive predictor of intraoperative vascular anatomy.",
-  "why": "Surgeons planning TMJ ankylosis procedures should not rely on CT angiography alone to anticipate the internal maxillary artery's position, and should stay prepared for intraoperative bleeding risk."
- },
- {
-  "id": "e0fdf0003179",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42988705/",
-  "source": "Int J Oral Maxillofac Surg",
-  "published": "2026-11-06T05:19:25.755243+00:00",
-  "added": "2026-11-06T05:19:25.755243+00:00",
-  "category": "research",
-  "headline": "Free latissimus dorsi flap with serratus fascia dural repair for complex skull infection",
-  "summary": "A retrospective single-center series of 13 adults from 2016 to 2026 treated cranial osteomyelitis, osteoradionecrosis, or exposed skull bone with a free latissimus dorsi flap. When the dura needed repair, vascularized serratus anterior fascia from the same pedicle was used. Final flap survival was 85%, and 62% of patients had stable reconstruction without recurrent infection at a median of 15.5 months.",
-  "why": "For oral and maxillofacial surgeons managing irradiated or infected skull defects, this suggests a microsurgical soft-tissue option, though the cohort is small, high-risk, and had 38% mortality, so it is not a general treatment guide."
- },
- {
-  "id": "eaf5c26fbbbe",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42987426/",
-  "source": "J Clin Periodontol",
-  "published": "2026-11-06T05:19:25.755243+00:00",
-  "added": "2026-11-06T05:19:25.755243+00:00",
-  "category": "research",
-  "headline": "Piezosurgery and rotary burs give similar gingival stability after aesthetic crown lengthening",
-  "summary": "A 6-month split-mouth randomised trial in 15 patients with altered passive eruption compared ostectomy performed with piezosurgery or rotary burs during aesthetic crown lengthening. Gingival margin change between 6 weeks and 6 months, the primary outcome, did not differ significantly between the two methods. Most crown height reduction occurred in the first week, and the tissue was stable by 6 weeks.",
-  "why": "For clinicians choosing a bone-removal instrument for aesthetic crown lengthening, this suggests piezosurgery and burs produce comparable long-term gingival margin stability, so the choice can rest on other factors such as handling and patient experience."
- },
- {
-  "id": "75876f236140",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42987418/",
-  "source": "J Clin Periodontol",
-  "published": "2026-11-06T05:19:25.755243+00:00",
-  "added": "2026-11-06T05:19:25.755243+00:00",
-  "category": "research",
-  "headline": "Labial augmented corticotomy improves mandibular incisor periodontium in Class III patients",
-  "summary": "A prospective cohort study followed 35 skeletal Class III patients, covering 140 mandibular incisors, after labial augmented corticotomy during orthodontic-orthognathic treatment. Keratinised gingiva width and gingival thickness increased and stayed above baseline through treatment completion, and labial alveolar bone area remained higher than baseline. Lingual alveolar bone area decreased progressively over time, while probing depth and gingival recession showed no significant overall change.",
-  "why": "For dentists treating Class III patients with orthognathic surgery, labial corticotomy may help sustain gingival and labial bone health in the lower incisors, though the loss of lingual bone over time is a consideration."
- },
- {
-  "id": "32b996aa6179",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42988657/",
-  "source": "J Prosthet Dent",
-  "published": "2026-11-06T05:19:25.755243+00:00",
-  "added": "2026-11-06T05:19:25.755243+00:00",
-  "category": "research",
-  "headline": "Additively vs. subtractively made zirconia: optical differences after aging",
-  "summary": "A systematic review and meta-analysis of five in vitro studies compared the optical properties of additively manufactured (AM) and subtractively manufactured (SM) zirconia after staining and aging. AM zirconia showed less color change and lower initial translucency than SM zirconia, but greater translucency change after aging. The authors reported that these differences stayed within clinically acceptable thresholds.",
-  "why": "For restorations, the choice between AM and SM zirconia may make little visible difference in color stability or translucency over time, though AM material's translucency shifts more with aging."
- },
- {
-  "id": "bd28044c2442",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42988350/",
-  "source": "J Dent",
-  "published": "2026-11-06T05:19:25.755243+00:00",
-  "added": "2026-11-06T05:19:25.755243+00:00",
-  "category": "research",
-  "headline": "Systematic review finds conservative care favored for intruded primary teeth",
-  "summary": "A PRISMA 2020 systematic review searched five databases for studies of intrusive luxation in primary teeth, including 21 studies (nine retrospective studies and 12 case reports) out of 1,331 records. Spontaneous re-eruption was the most common approach and generally had favorable outcomes, though recovery was slower and less predictable in severe intrusion. Surgical repositioning and fixation were described in only a few studies with variable results, and most studies had a low risk of bias.",
-  "why": "The review supports watchful, conservative management for intruded primary teeth to avoid unnecessary invasive procedures and protect the permanent successors, but it stresses long-term follow-up for delayed pulpal, periodontal, and developmental complications."
- },
- {
   "id": "e9dd3694044b",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42989498/",
   "source": "Clin Oral Implants Res",
@@ -5546,5 +5480,60 @@
   "headline": "Review urges standard biomarkers and endpoints for salivary gland disease studies",
   "summary": "This narrative review applies the FDA-NIH \"BEST\" framework to biomarkers, clinical outcome assessments and endpoints used in salivary gland disease research. It focuses on Sjögren's disease and salivary hypofunction after head and neck radiotherapy, covering measures used in research, trials and practice. The authors stress the need to standardize and validate current and new endpoints so future studies yield robust, clinically meaningful data.",
   "why": "For clinicians treating patients with dry mouth from Sjögren's disease or radiotherapy, more standardized outcome measures could eventually make research findings easier to compare and apply in practice."
+ },
+ {
+  "id": "ca73f5481d8c",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43143477/",
+  "source": "Br J Oral Maxillofac Surg",
+  "published": "2026-12-06T12:10:02.318090+00:00",
+  "added": "2026-12-06T12:10:02.318090+00:00",
+  "category": "research",
+  "headline": "Immediate extubation found safe after head and neck free-flap surgery, challenging routine tracheostomy",
+  "summary": "A review of 140 consecutive head and neck cancer patients who had resection and free-flap reconstruction between 2020 and 2025 found that 80% were extubated immediately after surgery, while only 6 (4.3%) needed elective tracheostomy. Airway complications were low in the immediate extubation group, and the two patients who needed short-term re-intubation were successfully managed. Patients extubated immediately also had shorter hospital stays (average 12.1 days) and returned to oral intake sooner (average 5.1 days).",
+  "why": ""
+ },
+ {
+  "id": "705987718210",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43143310/",
+  "source": "J Endod",
+  "published": "2026-12-06T12:10:02.318090+00:00",
+  "added": "2026-12-06T12:10:02.318090+00:00",
+  "category": "research",
+  "headline": "Delayed hyaluronic acid filler reaction mimicked a periapical abscess in a case report",
+  "summary": "A case report in the Journal of Endodontics describes a 36-year-old man referred for retreatment of a mandibular incisor, initially diagnosed as a periapical abscess. Imaging showed persistent apical periodontitis plus a separate buccal cortical defect next to a vital tooth, and an excisional biopsy showed a foreign-body reaction. Patient history revealed an earlier chin augmentation with hyaluronic acid filler, and at 12 months there was no recurrence and bone remodeling was evident.",
+  "why": "Dentists should consider prior aesthetic filler injections when a lesion or bone defect does not fit an endodontic cause, since this may help avoid unnecessary root canal treatment."
+ },
+ {
+  "id": "439eafc24064",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43142341/",
+  "source": "Am J Orthod Dentofacial Orthop",
+  "published": "2026-12-06T12:10:02.318090+00:00",
+  "added": "2026-12-06T12:10:02.318090+00:00",
+  "category": "research",
+  "headline": "Localized shell modifications change force systems in directly printed clear aligners",
+  "summary": "An in-vitro study tested 98 clear aligners across 7 groups on a rigid maxillary central incisor model, measuring three-dimensional forces and moments after a nominal 3° activation. Combined shell modifications reduced incisal-axis force and incisal-axis moment compared with a directly printed attachment group and a thermoformed attachment group, and raised 24-hour moment retention to about 86%. The moment-to-force ratio did not differ significantly between the combined design and the directly printed attachment group, though the authors say this does not prove equivalence.",
+  "why": ""
+ },
+ {
+  "id": "81f4fbb592dc",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43143483/",
+  "source": "J Prosthet Dent",
+  "published": "2026-12-06T12:10:02.318090+00:00",
+  "added": "2026-12-06T12:10:02.318090+00:00",
+  "category": "research",
+  "headline": "CAD-CAM denture fabrication methods show stronger tooth-to-base bonds than compression molding",
+  "summary": "An in vitro study compared shear bond strength between denture teeth and denture base across conventional compression molding, milled, and printed fabrication methods, with and without 10,000 thermocycles. All digital methods bonded more strongly than conventional molding in both conditions. Monolithic milled and monolithic printed dentures lost bond strength after thermocycling, while the other groups were unaffected.",
+  "why": "For dentists considering digital or monolithic denture fabrication, the findings suggest fabrication method affects the tooth-base bond, though monolithic CAD-CAM versions may weaken under thermal aging."
+ },
+ {
+  "id": "2afe0bf796bd",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43143430/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-06T12:10:02.318090+00:00",
+  "added": "2026-12-06T12:10:02.318090+00:00",
+  "category": "research",
+  "headline": "Systematic review maps 80 cases of intraosseous xanthoma in the jaws and craniofacial bones",
+  "summary": "A PRISMA-based systematic review pooled 31 studies covering 80 cases of intraosseous xanthoma, a rare benign lipid-laden histiocytic lesion of bone. Patients averaged about 31 years old, sexes were roughly even, and the mandible was the most frequent site, with radiographs mostly showing radiolucent lesions. Most reported cases were managed conservatively, and recurrence was documented in six cases (7.5%).",
+  "why": "Because this lesion's clinical and radiographic appearance overlaps with odontogenic and fibro-osseous lesions, dentists should consider it in differential diagnosis of jaw radiolucencies and check for nonvital teeth, inflammatory odontogenic disease, and lipid abnormalities before concluding."
  }
 ]
