@@ -1,93 +1,5 @@
 [
  {
-  "id": "acffe2753b9a",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42994555/",
-  "source": "J Dent",
-  "published": "2026-11-07T05:08:08.017872+00:00",
-  "added": "2026-11-07T05:08:08.017872+00:00",
-  "category": "research",
-  "headline": "Polyacrylic acid toothpastes show promise against enamel erosion in lab study",
-  "summary": "In an in vitro study, experimental toothpastes with bioadhesive polymers were tested on bovine enamel under erosive-abrasive and erosion-only cycling. Polyacrylic acid (PAA) formulations gave the strongest protection under erosive-abrasive conditions, performing better than the commercial anti-erosive comparator, while chitosan and linear polyphosphate formulations showed no protection. Under erosion-only conditions, PAA and the PAA, fluoride and stannous combination, along with a linear polyphosphate, fluoride and stannous formulation, also reduced surface loss.",
-  "why": "This early laboratory work suggests PAA-based toothpastes could be a future option for patients with erosive tooth wear, but it does not yet show clinical benefit in people."
- },
- {
-  "id": "f1373bf8bf58",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42994554/",
-  "source": "J Dent",
-  "published": "2026-11-07T05:08:08.017872+00:00",
-  "added": "2026-11-07T05:08:08.017872+00:00",
-  "category": "research",
-  "headline": "Systematic review finds high bias and weak validation in AI dental diagnostic studies",
-  "summary": "This PRISMA-guided systematic review assessed 96 studies of AI used in dental diagnosis across several specialties. Most studies were retrospective, convolutional neural networks were the most common architecture, and reported accuracy ranged from 81% to 99%. The authors found high risk of bias in 55.2% of studies, limited external validation, and gaps in reporting such as sample-size justification, missing-data handling, and data or code availability.",
-  "why": "AI diagnostic tools look promising, but the evidence behind them is often weak, so they should be used as decision support that supplements, not replaces, clinical judgement."
- },
- {
-  "id": "bdf16ee2ac9e",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42994553/",
-  "source": "J Dent",
-  "published": "2026-11-07T05:08:08.017872+00:00",
-  "added": "2026-11-07T05:08:08.017872+00:00",
-  "category": "research",
-  "headline": "Robotic guided implant surgery shows promising early accuracy in edentulous patients",
-  "summary": "A systematic review and meta-analysis pooled five studies with 35 fully edentulous patients to assess robot-assisted computer-guided implant placement. The pooled deviations were 0.73 mm at the platform, 0.74 mm at the apex, and 1.64° angularly, with very low certainty of evidence. Higher-autonomy systems showed smaller platform and apex deviations than operator-dependent systems in an exploratory analysis.",
-  "why": "Early data suggest robotic guidance can place implants accurately in fully edentulous patients, but the small sample and very low certainty mean it is not yet proven to outperform static or dynamic guided surgery, and survival and complication data are still lacking."
- },
- {
-  "id": "505aeb6794bd",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42994552/",
-  "source": "J Dent",
-  "published": "2026-11-07T05:08:08.017872+00:00",
-  "added": "2026-11-07T05:08:08.017872+00:00",
-  "category": "research",
-  "headline": "Review finds promising clinical evidence for 3D-printed titanium implants and custom meshes",
-  "summary": "A critical review of human clinical studies examined additively manufactured titanium implants, root-analogue implants, subperiosteal and maxillofacial devices, and customised titanium meshes used in oral rehabilitation and guided bone regeneration. Conventional additively manufactured endosseous implants showed favourable short- and medium-term results, with survival between 94.5% and 100% in selected cohorts. The authors noted that subperiosteal and maxillofacial devices carried notable long-term risks such as mucosal exposure and infection, and that heterogeneity and limited follow-up restrict firm comparisons.",
-  "why": "Supports the use of additively manufactured titanium endosseous implants in practice, while signalling that custom subperiosteal devices and meshes need indication-specific judgement and longer-term data."
- },
- {
-  "id": "3f9746c7606c",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42995066/",
-  "source": "Int J Oral Maxillofac Surg",
-  "published": "2026-11-07T06:02:10.629106+00:00",
-  "added": "2026-11-07T06:02:10.629106+00:00",
-  "category": "research",
-  "headline": "Virtual surgical planning with standardized temporomandibular joint prostheses",
-  "summary": "A technical note describes how virtual surgical planning can be carried out using available standardized total temporomandibular joint replacements instead of custom patient-specific implants. It covers the workflow and imaging outputs such as resection models, drilling depths, and occlusal splints. In the reported sample, the largest movements were 37 mm of anterior chin repositioning combined with 22 mm of vertical mandibular angle repositioning.",
-  "why": ""
- },
- {
-  "id": "47c03a77bb12",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42995065/",
-  "source": "Int J Oral Maxillofac Surg",
-  "published": "2026-11-07T06:02:10.629106+00:00",
-  "added": "2026-11-07T06:02:10.629106+00:00",
-  "category": "research",
-  "headline": "Burning mouth syndrome linked to higher odds of psychological disorders, meta-analysis finds",
-  "summary": "A systematic review and meta-analysis of 52 studies examined the connection between burning mouth syndrome and psychological factors, searching several major databases through February 2026. Patients with burning mouth syndrome had about 3.19 times the odds of psychological disorders compared with controls, and the analysis found a strong positive association between the condition and psychological factors overall.",
-  "why": "The findings support screening burning mouth syndrome patients for psychological concerns and including psychological assessment and support in a multidisciplinary management plan."
- },
- {
-  "id": "102f3d45836a",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42995064/",
-  "source": "Int J Oral Maxillofac Surg",
-  "published": "2026-11-07T06:02:10.629106+00:00",
-  "added": "2026-11-07T06:02:10.629106+00:00",
-  "category": "research",
-  "headline": "Stem cell therapy shows no proven edge over iliac crest grafting for alveolar cleft repair",
-  "summary": "A systematic review and meta-analysis of 20 studies (six RCTs, 11 non-randomized studies, three case series; 437 participants) compared stem cell-based therapies with autologous bone grafting for secondary alveolar cleft repair. The single eligible RCT found less bone fill at 6 months with stem cell therapy than with iliac crest bone graft, while success rates and bone volume did not differ significantly between the two approaches. Certainty of evidence was rated very low for all outcomes.",
-  "why": "Current evidence does not show stem cell therapy outperforms iliac crest grafting for alveolar cleft repair, so conventional grafting remains the reference approach until larger 12-month trials report results."
- },
- {
-  "id": "9569a4de5d63",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42995063/",
-  "source": "Int J Oral Maxillofac Surg",
-  "published": "2026-11-07T06:02:10.629106+00:00",
-  "added": "2026-11-07T06:02:10.629106+00:00",
-  "category": "research",
-  "headline": "Patient-specific PEEK implants show good aesthetic and functional results in craniomaxillofacial reconstruction",
-  "summary": "A systematic review and meta-analysis of 15 studies (203 patients, 236 implants) assessed patient-specific PEEK implants in adult craniomaxillofacial reconstruction. The pooled overall complication rate was 20.1%, mostly minor and mainly local surgical issues, with implant loss at 6.5% and aesthetic outcomes rated satisfactory or very satisfactory in 87.4% of cases. Implant loss was numerically higher in previously irradiated patients, though that subgroup was very small.",
-  "why": "For dentists and oral surgeons involved in mandibular or midface reconstruction, this suggests PEEK patient-specific implants can be a viable alloplastic option for selected cases, while irradiated patients and local risk factors call for careful case selection."
- },
- {
   "id": "a0c549dbf71b",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42998945/",
   "source": "Int J Oral Maxillofac Surg",
@@ -5409,5 +5321,38 @@
   "headline": "Systematic review maps 80 cases of intraosseous xanthoma in the jaws and craniofacial bones",
   "summary": "A PRISMA-based systematic review pooled 31 studies covering 80 cases of intraosseous xanthoma, a rare benign lipid-laden histiocytic lesion of bone. Patients averaged about 31 years old, sexes were roughly even, and the mandible was the most frequent site, with radiographs mostly showing radiolucent lesions. Most reported cases were managed conservatively, and recurrence was documented in six cases (7.5%).",
   "why": "Because this lesion's clinical and radiographic appearance overlaps with odontogenic and fibro-osseous lesions, dentists should consider it in differential diagnosis of jaw radiolucencies and check for nonvital teeth, inflammatory odontogenic disease, and lipid abnormalities before concluding."
+ },
+ {
+  "id": "60014e55677e",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43144750/",
+  "source": "J Dent",
+  "published": "2026-12-07T13:47:19.730951+00:00",
+  "added": "2026-12-07T13:47:19.730951+00:00",
+  "category": "research",
+  "headline": "Bibliometric review maps 95 clinical trials on resin infiltration in dentistry",
+  "summary": "Researchers searched Web of Science and Scopus in March 2026 for clinical trials on resin infiltration and included 95 articles in a bibliometric and altmetric analysis. Most trials targeted initial caries lesions, masking efficacy was the most common primary outcome, and most studies were randomized. India and Germany led in study locations, while Europe led in corresponding-author affiliations.",
+  "why": ""
+ },
+ {
+  "id": "652e3b4cb968",
+  "url": "https://www.dental-tribune.com/news/oral-health-and-systemic-disease-fdi-webinar-on-advancing-a-whole-body-approach-to-healthcare/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-07T12:45:00+00:00",
+  "added": "2026-12-07T13:47:19.730951+00:00",
+  "category": "events",
+  "headline": "FDI webinar on oral health and systemic disease set for 11 December",
+  "summary": "The FDI Oral Health Campus is hosting a webinar on 11 December covering the latest evidence connecting oral health with systemic disease. Speakers will also present the updated Whole Body Health platform from FDI World Dental Federation, an online guide arranged by systemic condition, along with its educational and practical resources.",
+  "why": "Dentists can use the session and the platform to stay current on links between oral and whole-body health and to share that information with other healthcare professionals."
+ },
+ {
+  "id": "3c08f763023b",
+  "url": "https://www.dental-tribune.com/news/dentalgen-generative-ai-system-shows-promise-in-automating-crown-design/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-07T07:53:54+00:00",
+  "added": "2026-12-07T13:47:19.730951+00:00",
+  "category": "research",
+  "headline": "DentalGEN generative AI aims to automate crown design including colour",
+  "summary": "Researchers at the University of Hong Kong's Faculty of Dentistry developed DentalGEN, a generative AI system that builds a crown's 3D shape and a surface colour map from patient scan data. Earlier AI crown design tools struggled to combine detailed geometry with colour, so technicians still had to refine shapes and plan characterisation. The findings suggest the system could make automated crown designs more accurate and cut the time technicians spend designing.",
+  "why": ""
  }
 ]
