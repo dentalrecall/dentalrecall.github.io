@@ -5354,5 +5354,60 @@
   "headline": "DentalGEN generative AI aims to automate crown design including colour",
   "summary": "Researchers at the University of Hong Kong's Faculty of Dentistry developed DentalGEN, a generative AI system that builds a crown's 3D shape and a surface colour map from patient scan data. Earlier AI crown design tools struggled to combine detailed geometry with colour, so technicians still had to refine shapes and plan characterisation. The findings suggest the system could make automated crown designs more accurate and cut the time technicians spend designing.",
   "why": ""
+ },
+ {
+  "id": "34fca8c2e11b",
+  "url": "https://www.dentistrytoday.com/what-to-know-ahead-of-your-dental-practice-transition/",
+  "source": "Dentistry Today",
+  "published": "2026-12-07T15:33:24+00:00",
+  "added": "2026-12-08T03:38:11.653578+00:00",
+  "category": "business",
+  "headline": "Start Early When Planning a Dental Practice Sale, Henry Schein Advisor Says",
+  "summary": "Chris Regnier, East Coast Regional Sales Manager for Henry Schein Dental Practice Transitions, spoke with Dentistry Today at the Greater New York Dental Meeting about preparing to sell a practice. He said early planning with an experienced advisor can affect sale proceeds and help prevent obstacles to a deal. Key factors that affect a sale include leases, patient insurance plans, and the type of dentistry performed.",
+  "why": "Dentists considering selling a practice should begin transition planning well before they intend to sell, since late-stage issues can derail a deal."
+ },
+ {
+  "id": "9339515ae5c7",
+  "url": "https://www.dentistrytoday.com/when-patients-stop-trusting-us/",
+  "source": "Dentistry Today",
+  "published": "2026-12-07T14:04:15+00:00",
+  "added": "2026-12-08T03:38:11.653578+00:00",
+  "category": "clinical",
+  "headline": "Dr. Alan Stern on How Patients Experience Trust in Clinical Conversations",
+  "summary": "In the second part of a trust series, Dr. Alan Stern describes being a patient himself after a urologist recommended a prostate biopsy and presented it urgently, leaving him feeling rushed and pressured into signing consent. He sought other opinions, which changed his decision, and he reflects on whether he had ever made his own dental patients feel the same way.",
+  "why": "The piece is a reminder that how a treatment recommendation is delivered, including pace and whether patients feel heard, can shape trust regardless of the clinician's intent."
+ },
+ {
+  "id": "207ac7403ef7",
+  "url": "https://www.dentistrytoday.com/quest-products-acquires-zellies-to-expand-oral-care-portfolio/",
+  "source": "Dentistry Today",
+  "published": "2026-12-07T07:44:24+00:00",
+  "added": "2026-12-08T03:38:11.653578+00:00",
+  "category": "business",
+  "headline": "Quest Products Buys Zellie's, Adding Xylitol Mints and Gum to Oral Care Line",
+  "summary": "Quest Products LLC, a consumer healthcare company, has acquired Zellie's LLC, a growing oral care company known for xylitol-based dental mints and gum. Zellie's was founded by preventive dentist Dr. Ellie Phillips and is now led by her daughter, Chrissie Jarrell, and the deal is intended to broaden Quest's oral care platform and its international reach. The acquisition will sit alongside Quest's OraCoat and XyliMelts dry mouth products.",
+  "why": "For dentists, this signals continued consolidation of xylitol-based and preventive oral care brands sold to patients, and the combined portfolio may offer more over-the-counter options to recommend for dry mouth and caries prevention."
+ },
+ {
+  "id": "aafeec3c5d08",
+  "url": "https://www.dentistrytoday.com/42-north-dental-launches-case-notes-podcast/",
+  "source": "Dentistry Today",
+  "published": "2026-12-07T07:01:17+00:00",
+  "added": "2026-12-08T03:38:11.653578+00:00",
+  "category": "education",
+  "headline": "42 North Dental Launches Case Notes Podcast With Clinician Interviews",
+  "summary": "42 North Dental, a dental support organization serving practices in the Northeast, has launched Case Notes, a podcast hosted by Shawn Zajas featuring conversations with dental professionals about their careers and clinical experiences. The inaugural episode features Dr. David Lustbader, an oral and maxillofacial surgeon who is also the organization's Director of Clinical & Government Affairs, discussing practice ownership, affiliating with a support organization, clinical autonomy, and robotics and AI.",
+  "why": "The podcast gives a view into how dental support organizations present clinician autonomy and practice ownership, which may matter to dentists weighing affiliation decisions."
+ },
+ {
+  "id": "5aa60e9f8e3b",
+  "url": "https://www.dentistrytoday.com/somnomed-launches-virtus-oral-appliance-for-sleep-apnea/",
+  "source": "Dentistry Today",
+  "published": "2026-12-07T06:05:08+00:00",
+  "added": "2026-12-08T03:38:11.653578+00:00",
+  "category": "products",
+  "headline": "SomnoMed Launches Virtus Oral Appliance for Obstructive Sleep Apnea",
+  "summary": "SomnoMed has announced the global commercial launch of Virtus, a custom-made oral appliance for obstructive sleep apnea, following a controlled market release in North America, Europe, and Asia-Pacific. The device is designed for patients who grind or clench during sleep, which the company notes is common among people with sleep apnea. Its features include reinforced strength tested to simulate five years of sleep bruxism loading, the b-flex Comfort Liner for comfort, and a titration process meant to fit into dental workflow.",
+  "why": "Dentists who provide oral appliance therapy for sleep apnea may have a new option for patients who also have sleep bruxism, though the excerpt gives no clinical outcome data for Virtus itself."
  }
 ]
