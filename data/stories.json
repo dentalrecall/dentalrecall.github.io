@@ -1,82 +1,5 @@
 [
  {
-  "id": "a0c549dbf71b",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42998945/",
-  "source": "Int J Oral Maxillofac Surg",
-  "published": "2026-11-08T06:04:26.199474+00:00",
-  "added": "2026-11-08T06:04:26.199474+00:00",
-  "category": "research",
-  "headline": "Condylectomy for active unilateral condylar hyperplasia: pooled meta-analysis of 17 studies",
-  "summary": "A systematic review and single-arm meta-analysis of 17 studies covering 476 patients examined condylectomy for active unilateral condylar hyperplasia. The pooled rate of secondary orthognathic surgery was about 15% (95% CI 4.7-29.7%), with no significant difference among high, proportional, and adaptable condylectomy techniques. The pooled female proportion was 63%, and the authors note that very high heterogeneity limits how far the pooled mean age of 23.47 years can be interpreted.",
-  "why": "For clinicians and oral surgeons managing active condylar hyperplasia, the findings suggest condylectomy is a reasonable early option with a modest rate of later jaw surgery, though the authors call for more standardized prospective trials before firm recommendations."
- },
- {
-  "id": "a3ae735dabdf",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42995471/",
-  "source": "Int Endod J",
-  "published": "2026-11-08T06:04:26.199474+00:00",
-  "added": "2026-11-08T06:04:26.199474+00:00",
-  "category": "research",
-  "headline": "Cold response and bleeding time may flag vital pulp therapy failure in mature teeth",
-  "summary": "A prospective study of 50 mature permanent teeth with reversible or irreversible pulpitis treated by partial or full pulpotomy tracked outcomes over one year. Overall success was 82% (41 successful, nine failed), and prolonged cold response time and intraoperative bleeding time were significantly greater in failed cases. Patient-reported symptoms and preoperative diagnosis were not linked to outcome, and the authors say pulpal biomarkers offer only complementary prognostic information.",
-  "why": "Simple chair-side measures such as cold response time and bleeding time during pulpotomy may help dentists gauge the likely outcome of vital pulp therapy, though the biomarkers are not yet reliable predictors on their own."
- },
- {
-  "id": "ee0b86e1193c",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42998065/",
-  "source": "Am J Orthod Dentofacial Orthop",
-  "published": "2026-11-08T06:04:26.199474+00:00",
-  "added": "2026-11-08T06:04:26.199474+00:00",
-  "category": "research",
-  "headline": "S100A7 found to drive osteoclast-mediated tooth movement via RAGE signaling",
-  "summary": "Researchers studied damage-associated molecular patterns in human periodontal ligament after orthodontic force and found S100A7 was upregulated, peaking at day 7. In mice, its homolog mS100a7a15 supported osteoclast formation, alveolar bone resorption and tooth movement, and its loss reduced these processes. The authors describe a signaling pathway running through RAGE, UBE2N, TRAF6 and NF-κB that appears to mediate this effect.",
-  "why": ""
- },
- {
-  "id": "bc791dc3317b",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42998942/",
-  "source": "J Prosthet Dent",
-  "published": "2026-11-08T06:04:26.199474+00:00",
-  "added": "2026-11-08T06:04:26.199474+00:00",
-  "category": "research",
-  "headline": "Digitally milled, magnet-retained partial denture for a boy with ectodermal dysplasia",
-  "summary": "A clinical report describes rehabilitating a 12-year-old boy with hypohidrotic ectodermal dysplasia using a fully digital workflow and a magnet-retained removable partial denture. Resin crowns on the maxillary central incisors served as abutments for magnetic attachments, and the denture was milled as a single piece from a dual-shade PMMA disk. At six-month follow-up, retention and stability were satisfactory and the patient reported better chewing and facial appearance.",
-  "why": "It shows a digital, monolithic approach with magnetic retention that may suit growing patients, while allowing later prosthetic changes."
- },
- {
-  "id": "aad27a336be4",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42998932/",
-  "source": "Dent Mater",
-  "published": "2026-11-08T06:04:26.199474+00:00",
-  "added": "2026-11-08T06:04:26.199474+00:00",
-  "category": "research",
-  "headline": "3D-printed holders for cell culture tested; PLA shows promise in preliminary study",
-  "summary": "Researchers evaluated four 3D-printable materials for holders used in cell culture assays, aiming to reduce variability between experiments. Using human gingival fibroblasts in direct contact with the printed holders, PLA showed significantly higher cell viability at day 7 than the other materials and was the only one remaining above the ISO 10993-5 cytotoxicity threshold. Over 21 days in culture medium, PLA holders kept pH stable, showed minimal mass change, and had only minor surface changes.",
-  "why": ""
- },
- {
-  "id": "efa911d1ce9c",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42998745/",
-  "source": "J Dent",
-  "published": "2026-11-08T06:04:26.199474+00:00",
-  "added": "2026-11-08T06:04:26.199474+00:00",
-  "category": "research",
-  "headline": "Novel bioactive cement shows antibacterial and remineralizing effects in vitro",
-  "summary": "Researchers developed a bioactive cement built from bioactive glass, ZrO2 and MgO nanoparticles, mixed with a phosphate and O-carboxymethyl chitosan liquid, intended as a temporary seal after selective caries removal. In laboratory tests, it met ISO 9917-1:2025 requirements for setting time, compressive strength and erosion depth, showed stronger activity against S. mutans than Biodentine, and produced a greater increase in dentin mineral density in an artificial caries model. The authors describe it as a promising candidate for temporary coronal restoration, though all findings are in vitro.",
-  "why": "If validated clinically, this material could offer a temporary sealing option for deep caries lesions that combines antibacterial action with remineralization, but for now the evidence is limited to laboratory testing."
- },
- {
-  "id": "75006f35001a",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42998963/",
-  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
-  "published": "2026-11-08T06:04:26.199474+00:00",
-  "added": "2026-11-08T06:04:26.199474+00:00",
-  "category": "research",
-  "headline": "Parapharyngeal space involvement predicts reoperation in odontogenic infection patients",
-  "summary": "A single-center retrospective cohort study reviewed 1,173 hospitalized patients treated for odontogenic infections between January 2014 and April 2020. Of these, 38 needed reoperation for further surgical drainage, and the rest did not. Parapharyngeal space involvement was the strongest independent predictor of reoperation, while chronic renal failure, chronic respiratory disease, and buccal space 1 involvement were linked to it in univariable analysis, and admission C-reactive protein showed an association in a limited subset of patients.",
-  "why": "Patients with parapharyngeal spread, and possibly those with chronic renal or respiratory disease, may warrant closer monitoring for the possible need for repeat surgical drainage after admission for a dental infection."
- },
- {
   "id": "6d0ecbc3ba20",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43000100/",
   "source": "J Dent",
@@ -5409,5 +5332,203 @@
   "headline": "SomnoMed Launches Virtus Oral Appliance for Obstructive Sleep Apnea",
   "summary": "SomnoMed has announced the global commercial launch of Virtus, a custom-made oral appliance for obstructive sleep apnea, following a controlled market release in North America, Europe, and Asia-Pacific. The device is designed for patients who grind or clench during sleep, which the company notes is common among people with sleep apnea. Its features include reinforced strength tested to simulate five years of sleep bruxism loading, the b-flex Comfort Liner for comfort, and a titration process meant to fit into dental workflow.",
   "why": "Dentists who provide oral appliance therapy for sleep apnea may have a new option for patients who also have sleep bruxism, though the excerpt gives no clinical outcome data for Virtus itself."
+ },
+ {
+  "id": "bac95838fa66",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43149927/",
+  "source": "Clin Oral Implants Res",
+  "published": "2026-12-08T15:39:14.158969+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "research",
+  "headline": "Iliac flap mandibular reconstruction with immediate implants shows precise, safe short-term results",
+  "summary": "A retrospective study of 19 patients with benign mandibular tumors at Peking University Hospital of Stomatology (June 2020 to December 2024) examined simultaneous vascularized iliac flap reconstruction and immediate implant-supported rehabilitation. All flaps survived without infection, and 76 implants were placed with a 100% survival rate and a 98.68% success rate over one year of follow-up. Reconstruction and implant placement deviations were small, though one implant developed peri-implantitis and ten implants in seven patients had peri-implant mucositis, all of which stabilized after intervention.",
+  "why": "This suggests that combining jaw reconstruction with immediate implant placement can be a feasible option for benign mandibular tumor patients, but the authors call for larger prospective studies with longer follow-up before firm conclusions can be drawn."
+ },
+ {
+  "id": "f4784e7e825d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43149553/",
+  "source": "J Clin Periodontol",
+  "published": "2026-12-08T15:39:14.158969+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "research",
+  "headline": "Metformin and HL156A may ease periodontitis by restoring RAD51-mediated DNA repair",
+  "summary": "In a mouse model of ligature-induced periodontitis and in LPS-stimulated human periodontal ligament cells, daily metformin or its derivative HL156A reduced alveolar bone loss and inflammatory signalling. Both compounds also restored DNA repair factors such as RAD51, while reducing γH2AX accumulation. Blocking RAD51 reversed their protective effects, and activating RAD51 with RS-1 reduced inflammation and bone-resorbing osteoclast activity.",
+  "why": ""
+ },
+ {
+  "id": "7c4e6c64a7cf",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43148846/",
+  "source": "J Endod",
+  "published": "2026-12-08T15:39:14.158969+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "research",
+  "headline": "Inflammasomes may drive persistent bone loss in apical periodontitis beyond infection alone",
+  "summary": "This review in the Journal of Endodontics argues that bacteria alone do not fully explain persistent periapical lesions, variable healing, or bone destruction out of proportion to the intracanal microbial load. It proposes that inflammasomes link microbial and sterile danger signals to cell death pathways and osteoclast-driven bone resorption. The authors present this as a plausible conceptual framework rather than a definitive mechanism.",
+  "why": "It offers a biological explanation for why some periapical lesions persist or heal unpredictably even after successful root canal treatment, though it remains a hypothesis that does not yet change clinical protocols."
+ },
+ {
+  "id": "0e96a3f6e894",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43148845/",
+  "source": "J Endod",
+  "published": "2026-12-08T15:39:14.158969+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "research",
+  "headline": "Mitochondrial transfer and transplantation reviewed as a possible tool in endodontics",
+  "summary": "This narrative review in the Journal of Endodontics looks at how donor mitochondria passed between cells may influence endodontic disease, dentin-pulp regeneration, and experimental mitochondrial transplantation. The evidence is mostly from preclinical models of vital pulp injury and regeneration, with tracing work suggesting transfer to injured odontoblasts and pulp stromal cells. The authors found no studies directly examining transfer in partially necrotic pulps, regenerative treatment of necrotic teeth, or apical periodontitis, and only one endodontic transplantation study, performed ex vivo in an ectopic model.",
+  "why": "This is early, preclinical work, so it does not change clinical care now, but it signals that mitochondrial-based approaches to pulp repair are being explored and that product quality, delivery, and safety must be settled before any clinical use."
+ },
+ {
+  "id": "ba16bff40a08",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43149459/",
+  "source": "Dent Mater",
+  "published": "2026-12-08T15:39:14.158969+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "research",
+  "headline": "Bio-based, BPA-free trifunctional monomer shows promise for dental composites",
+  "summary": "Researchers synthesized a bio-based trifunctional methacrylate monomer (VG-tris-GMA) from vanillin and guaiacol as an alternative to Bis-GMA. Composites reinforced with bio-based hydroxyapatite and functionalized bio-silica showed higher thermal stability and compressive strength than the neat resin, with the monomer reported as non-cytotoxic and antimicrobial against gram-positive and gram-negative bacteria. The resin cured within 30 seconds under LED light using a CQ/EDAB photoinitiator system.",
+  "why": "This is a laboratory study, so it does not change clinical practice yet, but it points toward a sustainable, BPA-free alternative to Bis-GMA that could eventually be considered for restorative materials."
+ },
+ {
+  "id": "f065bbefda39",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43150561/",
+  "source": "J Prosthodont",
+  "published": "2026-12-08T15:39:14.158969+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "research",
+  "headline": "Ultrathin ceramic occlusal veneers: marginal fit and fracture load by workflow",
+  "summary": "An in vitro study compared ultrathin lithium disilicate and multilayer zirconia occlusal veneers made with fully digital versus semi-digital workflows, using 32 maxillary molars. Marginal gaps were measured before and after bonding and after aging, and fracture load was recorded following water storage and 120,000 cycles of cyclic loading. The authors report that digitally made ultrathin zirconia veneers had superior marginal fit, while fracture load was comparable across materials and workflows.",
+  "why": "For clinicians choosing ultrathin occlusal veneers, the digital workflow may give better marginal fit with zirconia, while fracture resistance did not differ in this lab setting, though these bench results may not translate directly to clinical outcomes."
+ },
+ {
+  "id": "14a570cf41e9",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43149465/",
+  "source": "J Prosthet Dent",
+  "published": "2026-12-08T15:39:14.158969+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "research",
+  "headline": "Glaze and acidic pH affect roughness and staining of 3D-printed and milled denture resins",
+  "summary": "An in vitro study tested how pigments, glaze, and acidic conditions affect surface roughness and color stability of 3D-printed and milled denture base resins after simulated aging. Specimens were exposed to neutral or acidic (pH 2) conditions, then subjected to simulated brushing and coffee thermocycling. Glazed specimens showed the least color change, while acidic exposure increased roughness, particularly in non-glazed groups.",
+  "why": "Glazing appears to help denture bases keep their smoothness and color, which may matter when choosing or finishing digitally fabricated dentures for patients, though the findings come from a lab study rather than clinical outcomes."
+ },
+ {
+  "id": "ba0f94146fb4",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43149463/",
+  "source": "J Prosthet Dent",
+  "published": "2026-12-08T15:39:14.158969+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "research",
+  "headline": "Shape-memory-modified 3D-printed resins hold up better after thermomechanical aging",
+  "summary": "An in vitro study compared four digital light processing additively manufactured resins, including shape-memory-modified versions, for degree of conversion, hardness, elastic modulus, and flexural strength before and after thermomechanical aging. Material type and aging significantly affected all properties. The hydrogel-coated shape-memory-modified resin performed best across both aging conditions, and the dual-polymerized shape-memory version outperformed the unmodified urethane dimethacrylate resin, which lost 9.1% hardness, 15.1% elastic modulus, and 14.7% flexural strength after aging.",
+  "why": ""
+ },
+ {
+  "id": "1b96ae0916fd",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43148751/",
+  "source": "J Dent",
+  "published": "2026-12-08T15:39:14.158969+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "research",
+  "headline": "Scoping review finds antibacterial monomers in resin composites inhibit S. mutans",
+  "summary": "This scoping review examined studies of synthesized antibacterial monomers added to experimental resin composites, focusing on activity against Streptococcus mutans and prevention of recurrent caries. Forty-three studies were included, and all 36 novel monomers tested showed at least one positive result for inhibiting S. mutans. Some of these monomers worsened other material properties in certain studies, so the authors stress that the right concentration must be found to keep the material biocompatible and physically sound.",
+  "why": "Antibacterial resin composites could one day help reduce secondary caries and extend restoration life, but the review indicates these materials are still experimental and must balance antibacterial benefit against biocompatibility and physical performance."
+ },
+ {
+  "id": "79842b3cfa81",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43148750/",
+  "source": "J Dent",
+  "published": "2026-12-08T15:39:14.158969+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "research",
+  "headline": "Bite Force in Full Pulpotomy Teeth Compared with Vital and Root-Filled Teeth",
+  "summary": "In a prospective follow-up cohort of 138 patients, posterior teeth treated with full pulpotomy were compared with their contralateral vital or root-filled counterparts using a portable occlusal force meter. Pulpotomy-treated teeth showed a small but significantly higher maximum occlusal bite force than contralateral vital teeth, while they showed a significantly lower bite force than contralateral root-filled teeth, a difference with a large effect size. The root-filled comparison remained significant when teeth with occlusal-coverage restorations were excluded.",
+  "why": "The findings suggest that successfully treated full pulpotomy may preserve biting capacity close to that of vital teeth, which supports considering it in posterior teeth, though the authors note long-term functional implications still need study."
+ },
+ {
+  "id": "586c1011d00d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43148749/",
+  "source": "J Dent",
+  "published": "2026-12-08T15:39:14.158969+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "research",
+  "headline": "Systematic review finds mixed, uncertain value-for-money for AI in oral health",
+  "summary": "This systematic review pooled economic evaluations of AI applications in oral health, identifying five cost-effectiveness analyses, one cost-benefit analysis, one cost-utility analysis, and two cost comparisons. Most studies applied AI to detection and diagnosis of oral disease, using computer vision tools that were still at early proof-of-concept or validation stages. Findings on value for money were mixed, and most publications reported substantial uncertainty in their sensitivity analyses.",
+  "why": "Dentists considering AI tools should not assume they are cost-effective yet, and the authors advise establishing the cost-effectiveness of individual AI interventions before widespread adoption."
+ },
+ {
+  "id": "01df0ef58e0b",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43148748/",
+  "source": "J Dent",
+  "published": "2026-12-08T15:39:14.158969+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "research",
+  "headline": "Study maps temporomandibular disorder discussions on Weibo, finding mostly negative personal accounts",
+  "summary": "Researchers analyzed about 29,769 Weibo posts from 18,040 users mentioning temporomandibular disorders (TMD) from 2012 to 2025, using topic modeling and AI-based sentiment classification. Posting rose after 2017, mostly from the general public, and the most common theme was personal narratives, which carried the highest share of negative sentiment. Self-reported female users were more likely than males to express negative sentiment.",
+  "why": ""
+ },
+ {
+  "id": "a7a44dd01746",
+  "url": "https://www.dentistrytoday.com/usosm-opens-first-de-novo-oral-surgery-practice-in-florida/",
+  "source": "Dentistry Today",
+  "published": "2026-12-08T15:20:14+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "business",
+  "headline": "USOSM opens Jacksonville Surgical Arts, its first de novo oral surgery practice",
+  "summary": "U.S. Oral Surgery Management (USOSM) has opened Jacksonville Surgical Arts in St. Johns, Florida, its first greenfield de novo practice. The full-scope oral and maxillofacial surgery practice opened its doors on Dec. 7 and is accepting new patients. USOSM says it supports about 300 surgeon partners across 32 states and plans further de novo sites chosen through a data-driven process.",
+  "why": ""
+ },
+ {
+  "id": "86b666093040",
+  "url": "https://www.dentistrytoday.com/georgia-school-of-orthodontics-names-carol-lynch-cfo/",
+  "source": "Dentistry Today",
+  "published": "2026-12-08T15:13:09+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "people",
+  "headline": "Georgia School of Orthodontics Appoints Carol Lynch as CFO",
+  "summary": "Georgia School of Orthodontics (GSO) has named Carol Lynch its chief financial officer, effective August 1, 2026. Lynch has overseen the school's finance and accounting functions since before it opened in 2016, and she also serves on GSO's Board of Trustees. She will continue as managing director at MountainStar Partners while holding the GSO role.",
+  "why": ""
+ },
+ {
+  "id": "51c623e5bd64",
+  "url": "https://www.dentistrytoday.com/dental-holiday-report-reveals-when-practices-miss-calls/",
+  "source": "Dentistry Today",
+  "published": "2026-12-08T14:58:59+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "research",
+  "headline": "Holiday call data shows patients called on fewer days, not less overall",
+  "summary": "An Annie report analyzing call data from dental practices using its service found calls fell 30% during Thanksgiving week 2025 and 27% during Christmas week at the typical practice. Calls then ran 18% above normal in January, a month when dental schedules are usually emptiest, and the day after Christmas reached 105% of a typical Friday.",
+  "why": ""
+ },
+ {
+  "id": "e76b126d291d",
+  "url": "https://www.dentistrytoday.com/solomon-family-dentistry-partners-with-revelstoke-capital/",
+  "source": "Dentistry Today",
+  "published": "2026-12-08T14:49:58+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "business",
+  "headline": "Revelstoke Capital Invests in Charleston's Solomon Family Dentistry",
+  "summary": "Private equity firm Revelstoke Capital Partners has made a significant investment in the management company of Solomon Family Dentistry, a multi-specialty group based in Charleston, South Carolina. Dr. Jason Solomon will remain CEO and a significant owner alongside Revelstoke. The group, founded in 1979, runs nine locations and has more than 40 dentists offering general and specialty care.",
+  "why": "This is another example of private equity moving into multi-specialty dental groups, which may matter to practices weighing growth partnerships or considering how ownership changes could affect clinician leadership and care models."
+ },
+ {
+  "id": "24f4fc3d428d",
+  "url": "https://www.dental-tribune.com/news/how-do-unmet-dental-needs-relate-to-childrens-daily-lives-at-different-ages/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-08T11:17:24+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "research",
+  "headline": "Unmet dental needs linked to developmental difficulties in children",
+  "summary": "Researchers at Western University in Canada extended earlier work showing that schoolchildren with unmet dental needs had trouble with social and cognitive development. The new study looked at how untreated oral disease affects children's daily functioning and whether the effect differs between early childhood and school age. The authors concluded that unmet dental needs may signal broader developmental problems.",
+  "why": "Dentists may see untreated oral disease as a possible flag for wider developmental or functional concerns in children, which could matter when assessing and referring young patients."
+ },
+ {
+  "id": "b5d14f6e24e2",
+  "url": "https://www.dental-tribune.com/news/us-dentistry-steps-up-antibiotic-stewardship-efforts/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-08T08:45:17+00:00",
+  "added": "2026-12-08T15:39:14.158969+00:00",
+  "category": "policy",
+  "headline": "ADA receives CDC funding to expand antibiotic stewardship in dental practice",
+  "summary": "The American Dental Association has obtained Centers for Disease Control and Prevention funding for a five-year effort to strengthen antibiotic stewardship in dentistry. The initiative will develop clinical guidance and resources aimed at appropriate antibiotic use to help address antimicrobial resistance.",
+  "why": "Dentists can expect new clinical guidance and resources over the next five years to help guide evidence-based antibiotic prescribing for their patients."
  }
 ]
