@@ -1,71 +1,5 @@
 [
  {
-  "id": "6d0ecbc3ba20",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43000100/",
-  "source": "J Dent",
-  "published": "2026-11-09T06:25:31.217286+00:00",
-  "added": "2026-11-09T06:25:31.217286+00:00",
-  "category": "research",
-  "headline": "Toothpastes partly restore microhardness of irradiated dentin in an in vitro study",
-  "summary": "An in vitro study compared five toothpastes on healthy human dentin and dentin exposed to head-and-neck radiotherapy (70 Gy). Radiotherapy lowered surface microhardness and gelatinolytic activity, and all five toothpastes partially restored microhardness, with distinct tubule obliteration patterns seen between conditions.",
-  "why": "Patients who have had head-and-neck radiation may benefit from active-ingredient toothpastes as a low-cost preventive measure against dentin breakdown, though these lab results do not establish clinical outcomes."
- },
- {
-  "id": "f4832b4c3ba3",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43000099/",
-  "source": "J Dent",
-  "published": "2026-11-09T06:25:31.217286+00:00",
-  "added": "2026-11-09T06:25:31.217286+00:00",
-  "category": "research",
-  "headline": "Dopamine-doped nanoparticles reduce root dentin permeability in ex vivo study",
-  "summary": "Researchers tested polymeric nanoparticles doped with dexamethasone, zinc, parathyroid hormone, tideglusib, or dopamine on radicular dentin after endodontic treatment, assessing fluid filtration, remineralization, and hardness at 24 hours and 6 months. Dopamine-doped nanoparticles produced the lowest micropermeability, with sealed dentinal tubules and extended mineral deposits, but gave only limited structural reinforcement. The authors note the work is ex vivo and lacks biological, cytocompatibility, and in vivo validation.",
-  "why": "This is laboratory evidence only; it suggests a possible future way to improve root canal sealing, but it does not yet change clinical endodontic practice."
- },
- {
-  "id": "1d52302f1729",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43000098/",
-  "source": "J Dent",
-  "published": "2026-11-09T06:25:31.217286+00:00",
-  "added": "2026-11-09T06:25:31.217286+00:00",
-  "category": "research",
-  "headline": "Scoping review maps 3D-printed porous and lattice dental implant research",
-  "summary": "This scoping review charted 139 English-language reports on additively manufactured porous or lattice dental implants and implant-supported prostheses, covering titanium, cobalt-chromium, zirconia and polymer materials. Most studies tested physical mechanical properties, while clinical outcome data came from 18 reports. The authors found that porous designs can change stiffness, mass and tissue interaction, but manufacturing deviations and mechanical trade-offs limit translation to practice.",
-  "why": "Current evidence supports the feasibility of porous printed implant designs and some clinical use, but it does not show that porosity itself produces better patient outcomes, so clinicians should not expect superior results from these designs yet."
- },
- {
-  "id": "21385993f265",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43000097/",
-  "source": "J Dent",
-  "published": "2026-11-09T06:25:31.217286+00:00",
-  "added": "2026-11-09T06:25:31.217286+00:00",
-  "category": "research",
-  "headline": "Dental procedures and trauma can temporarily skew pulp test results, review finds",
-  "summary": "A scoping review of 78 studies (from 2,679 records) examined how orthodontic, surgical, periodontal, traumatic, and restorative or aesthetic interventions affect sensibility and vitality pulp tests. It found these factors can transiently change test responses without pulp necrosis, often producing false-negative sensibility results. Cold testing was generally more reliable than electric pulp testing, while pulse oximetry and laser Doppler flowmetry measure blood flow more directly but are limited by cost and availability.",
-  "why": "Clinicians may avoid misdiagnosing pulp status and unnecessary root canal treatment by recognizing that recent procedures or trauma can cause temporary false-negative pulp test results and by choosing the more reliable test, with clinical and radiographic findings considered alongside."
- },
- {
-  "id": "63b59841b544",
-  "url": "https://orthodonticproductsonline.com/practice-management/business-development/referral-marketing-strategies-orthodontic-practice-growth/",
-  "source": "Orthodontic Products",
-  "published": "2026-11-09T05:36:57+00:00",
-  "added": "2026-11-09T06:25:31.217286+00:00",
-  "category": "business",
-  "headline": "Referral marketing as the first pillar toward a $3 million orthodontic practice",
-  "summary": "Orthodontist Roger P. Levin, DDS, argues that a practice following his \"Four Pillars of Orthodontic Success\" could grow toward $3 million in revenue. This article focuses on the first pillar, building referrals through referral marketing across patients, parents, referring doctors, social media and community. He notes that referrals help fill open chair time, and that production depends on both referral volume and start rate.",
-  "why": "For orthodontic practices, the piece frames referral volume and case start rate as the two levers of production, which matters for scheduling efficiency and revenue planning."
- },
- {
-  "id": "4294376a0d38",
-  "url": "https://www.dental-tribune.com/news/free-webinar-series-to-cover-aligner-therapy-and-digital-workflows/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-09T08:40:22+00:00",
-  "added": "2026-11-09T11:16:53.015350+00:00",
-  "category": "events",
-  "headline": "Dentsply Sirona offers five free webinars on aligners and digital workflows",
-  "summary": "Dentsply Sirona is hosting a series of five free live webinars running from 10 November to 17 December. The sessions cover aligner case selection, digital implant workflows, elastics in aligner therapy, intra-oral scanning, and CBCT-informed aligner treatment planning.",
-  "why": "Dentists and their teams can use these free sessions to build practical skills in aligner therapy and digital workflows without cost."
- },
- {
   "id": "957e759454c2",
   "hidden": true,
   "added": "2026-11-09T16:21:50.886804+00:00"
@@ -5563,5 +5497,93 @@
   "headline": "Dr. Jeffrey Gurian on Comedy, Happiness, and Dentistry at GNYDM 2026",
   "summary": "In a video interview recorded at the Greater New York Dental Meeting 2026, Dentistry Today editor-in-chief Dr. Paul Feuerstein talks with Dr. Jeffrey Gurian, a dentist who became a comedian, speaker, author, and TV personality. They discuss his career in comedy, his happiness book series, and the role of humor and outside passions in handling dental career stress. The conversation also covers dental anxiety, positive experiences for young patients, and compassion and communication in the office.",
   "why": "The discussion offers practical perspective for dentists on managing career stress, easing patient anxiety, and building positive experiences for children."
+ },
+ {
+  "id": "ff8e2877f939",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43154907/",
+  "source": "Int J Oral Maxillofac Surg",
+  "published": "2026-12-09T15:02:24.852882+00:00",
+  "added": "2026-12-09T15:02:24.852882+00:00",
+  "category": "research",
+  "headline": "Low medial cut in sagittal split osteotomy shows no nerve-recovery advantage over conventional",
+  "summary": "A randomized controlled trial of 35 Class III patients (70 osteotomies) compared a low medial horizontal cut with a conventional high medial cut during bilateral sagittal split osteotomy. Inferior alveolar nerve function was checked at 1, 6, and 9 months using two-point discrimination, the brush direction test, and self-reported disturbance scores. No significant differences were found between the groups at any time point, and more than 90% of sides had normal brush direction responses at 9 months in both groups.",
+  "why": "For surgeons planning mandibular sagittal split osteotomies, the low medial cut did not improve inferior alveolar nerve recovery compared with the conventional technique in this study, so choice of cut may be guided by other surgical factors."
+ },
+ {
+  "id": "29edbe2ce458",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43154390/",
+  "source": "J Endod",
+  "published": "2026-12-09T15:02:24.852882+00:00",
+  "added": "2026-12-09T15:02:24.852882+00:00",
+  "category": "research",
+  "headline": "High-fat diet and dyslipidemia worsen dendritic cell function and bone loss in apical periodontitis in mice",
+  "summary": "This mouse study examined how dyslipidemia and a high-fat diet affect dendritic cells and apical periodontitis. Palmitic acid made dendritic cells more activated and pro-inflammatory when combined with LPS, but reduced their phagocytosis and differentiation gene expression. In mice on a high-fat diet, apical bone loss increased, and obesity, liver steatosis and spleen atrophy developed.",
+  "why": "It suggests metabolic disease such as obesity and dyslipidemia may worsen the immune response and bone loss in endodontic infections, which could matter when treating patients with metabolic risk factors."
+ },
+ {
+  "id": "2eff77818904",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43154869/",
+  "source": "J Prosthet Dent",
+  "published": "2026-12-09T15:02:24.852882+00:00",
+  "added": "2026-12-09T15:02:24.852882+00:00",
+  "category": "research",
+  "headline": "Fluorescence of lithium disilicate CAD-CAM ceramics varies with thickness",
+  "summary": "An in vitro study compared fluorescence color difference (ΔE00) across five lithium disilicate CAD-CAM materials fabricated at 0.3, 0.5, and 1.0 mm thicknesses. At the two thinner levels, the materials showed no statistically significant differences in fluorescence. At 1.0 mm, CEREC Tessera had the highest ΔE00 and differed significantly from four of the other materials.",
+  "why": "When restorations are thicker, the choice of lithium disilicate material may matter more for fluorescence and esthetic integration, so clinicians may want to consider material selection for thicker restorations."
+ },
+ {
+  "id": "24e720ccc8d0",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43154488/",
+  "source": "J Dent",
+  "published": "2026-12-09T15:02:24.852882+00:00",
+  "added": "2026-12-09T15:02:24.852882+00:00",
+  "category": "research",
+  "headline": "Monolithic zirconia restorations show favorable outcomes in sleep bruxism patients, but evidence is limited",
+  "summary": "This narrative systematic review pooled eight publications from seven prospective clinical studies on monolithic zirconia tooth- and implant-supported restorations, with attention to sleep bruxism. Overall survival was generally favorable, but most studies did not report results separately for patients with and without sleep bruxism. The most directly relevant trial reported crown survival of 95.7% versus 96.3% at one year and 95.2% versus 95.8% at three years, with wide confidence intervals and small subgroups limiting interpretation.",
+  "why": "Monolithic zirconia may be a reasonable option for bruxing patients in posterior load-bearing areas, but the evidence cannot yet show whether sleep bruxism raises the risk of failure, so individualized risk assessment and careful planning remain important."
+ },
+ {
+  "id": "5bd3023a64ab",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43154875/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-09T15:02:24.852882+00:00",
+  "added": "2026-12-09T15:02:24.852882+00:00",
+  "category": "research",
+  "headline": "Bibliometric review maps the growing literature on DOACs in dental extractions",
+  "summary": "Researchers searched Embase and Web of Science in August 2026 and included 178 studies on direct oral anticoagulants in dental extraction and oral surgery. Publication output rose sharply from 2016 onward, led by Italy, the USA, Japan, and Germany, though international co-authorship was limited. The analysis found five keyword clusters and a newer dental-specific clinical body of work that generally favors continuing DOAC therapy with local hemostatic measures.",
+  "why": "It shows that dentists treating anticoagulated patients have a growing dental-specific evidence base, but the authors note gaps in edoxaban coverage and randomized trial data."
+ },
+ {
+  "id": "2080d83b5ab4",
+  "url": "https://www.dentistrytoday.com/oral-genome-receives-u-s-patent-allowance-for-innovative-salivary-testing-technology/",
+  "source": "Dentistry Today",
+  "published": "2026-12-09T15:00:34+00:00",
+  "added": "2026-12-09T15:02:24.852882+00:00",
+  "category": "tech",
+  "headline": "Oral Genome Gets USPTO Notice of Allowance for Saliva-Based Imaging Test",
+  "summary": "Oral Genome, a dental health technology company founded by Dr. Tina Saw, received a Notice of Allowance from the USPTO for its patent application \"Saliva Paired Imaging Test Apparatus and Method.\" The company's system pairs salivary biomarker testing with smartphone imaging and proprietary software to deliver oral health insights in about 15 minutes, without specialized lab equipment or mailing samples to a lab.",
+  "why": ""
+ },
+ {
+  "id": "7786ed2b7fb0",
+  "url": "https://www.dental-tribune.com/news/the-strength-of-the-midwinter-meeting-has-always-been-its-ability-to-serve-the-entire-dental-team/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-09T06:47:46+00:00",
+  "added": "2026-12-09T15:02:24.852882+00:00",
+  "category": "events",
+  "headline": "Chicago Dental Society previews 2027 Midwinter Meeting with new digital pass",
+  "summary": "The Chicago Dental Society is preparing its 2027 Midwinter Meeting, set for 25 to 27 February at the McCormick Place West Building in Chicago. The event will add a Midwinter Meeting Digital Pass for on-demand learning, plus an expanded program with more than 240 courses and over 50 workshops, with a strong focus on professional well-being. Incoming CDS President Dr Victoria Ursitti, a paediatric dentist, discusses the changes in an interview.",
+  "why": "Dentists and team members planning continuing education for early 2027 will have a larger course lineup and an on-demand option to fit their schedules."
+ },
+ {
+  "id": "937a657a276b",
+  "url": "https://www.dentistryiq.com/newsworthy/article/55423775/final-hipaa-rule-cuts-the-time-dental-practices-have-to-respond-to-records-requests",
+  "source": "Home | Dentistry IQ",
+  "published": "2026-12-08T18:00:33+00:00",
+  "added": "2026-12-09T15:02:24.852882+00:00",
+  "category": "policy",
+  "headline": "Final HIPAA rule shortens the deadline for responding to patient records requests",
+  "summary": "A newly finalized HIPAA rule shortens the time allowed for responding to patient requests for records. The article advises dental practices to review their current procedures now so they are not caught unprepared.",
+  "why": "Practices will need to check how quickly their staff can locate and release patient records so they can meet the tighter response window."
  }
 ]
