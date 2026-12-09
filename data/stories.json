@@ -5530,5 +5530,38 @@
   "headline": "ADA receives CDC funding to expand antibiotic stewardship in dental practice",
   "summary": "The American Dental Association has obtained Centers for Disease Control and Prevention funding for a five-year effort to strengthen antibiotic stewardship in dentistry. The initiative will develop clinical guidance and resources aimed at appropriate antibiotic use to help address antimicrobial resistance.",
   "why": "Dentists can expect new clinical guidance and resources over the next five years to help guide evidence-based antibiotic prescribing for their patients."
+ },
+ {
+  "id": "3444f30875f5",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43152441/",
+  "source": "J Dent Educ",
+  "published": "2026-12-09T01:55:38.705608+00:00",
+  "added": "2026-12-09T01:55:38.705608+00:00",
+  "category": "research",
+  "headline": "Framework proposed for teaching digital dentistry in dental school curricula",
+  "summary": "A narrative paper in the Journal of Dental Education proposes a phased framework for adding digital dentistry to dental training, using competency-based progression and mixed analog-digital instruction. It reviews benefits such as better visualization, more objective feedback, and fairer assessment, along with barriers including cost, faculty readiness, curricular overload, and privacy and AI ethics. The authors present example learning activities and outcome measures, but state these are proposed approaches rather than tested results.",
+  "why": "As digital tools like intraoral scanning, CAD/CAM, and AI become standard in practice, this framework signals how new graduates may be trained to use them safely and critically, though its recommendations remain untested."
+ },
+ {
+  "id": "5f741b150ee2",
+  "url": "https://orthodonticproductsonline.com/industry-news/association-news/orthodontists-reach-new-high-in-market-share-according-to-aao-consumer-study/",
+  "source": "Orthodontic Products",
+  "published": "2026-12-09T00:21:08+00:00",
+  "added": "2026-12-09T01:55:38.705608+00:00",
+  "category": "research",
+  "headline": "Orthodontists Hit Record Market Share, AAO Consumer Study Finds",
+  "summary": "An AAO consumer survey conducted in July 2026 of 1,410 people in the US and Canada undergoing orthodontic treatment, or with a child in treatment, shows orthodontists now treat 79% of patients, the highest share since tracking began. Gains appeared across age groups and in clear aligner care, while shares held by general dentists and direct-to-consumer providers fell. The AAO credits its Consumer Awareness Program for the shift.",
+  "why": "Dentist referrals were the top reason patients chose an orthodontist, so maintaining strong referral relationships and keeping directory profiles current matter for practices that refer out."
+ },
+ {
+  "id": "932212d4e262",
+  "url": "https://www.dentistrytoday.com/dr-jeffrey-gurian-on-dentistry-comedy-and-finding-happiness-gnydm-2026/",
+  "source": "Dentistry Today",
+  "published": "2026-12-08T05:33:00+00:00",
+  "added": "2026-12-09T01:55:38.705608+00:00",
+  "category": "people",
+  "headline": "Dr. Jeffrey Gurian on Comedy, Happiness, and Dentistry at GNYDM 2026",
+  "summary": "In a video interview recorded at the Greater New York Dental Meeting 2026, Dentistry Today editor-in-chief Dr. Paul Feuerstein talks with Dr. Jeffrey Gurian, a dentist who became a comedian, speaker, author, and TV personality. They discuss his career in comedy, his happiness book series, and the role of humor and outside passions in handling dental career stress. The conversation also covers dental anxiety, positive experiences for young patients, and compassion and communication in the office.",
+  "why": "The discussion offers practical perspective for dentists on managing career stress, easing patient anxiety, and building positive experiences for children."
  }
 ]
