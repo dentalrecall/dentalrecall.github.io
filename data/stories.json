@@ -1,60 +1,5 @@
 [
  {
-  "id": "0a9d2adcf007",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43008849/",
-  "source": "J Endod",
-  "published": "2026-11-11T05:21:33.441713+00:00",
-  "added": "2026-11-11T05:21:33.441713+00:00",
-  "category": "research",
-  "headline": "Cemental tear found in 0.37% of CBCT exams in retrospective Brazilian study",
-  "summary": "A retrospective study of CBCT scans from 2022 to 2025 looked for cemental tear, a root surface defect, and checked about 30,865 examinations. Cemental tear was confirmed in 114 patients involving 123 teeth, an overall prevalence of 0.37%, with most cases in older adults (mean age 63.2 years). Maxillary central incisors and the middle root third were the most commonly affected sites, and root third was significantly linked to alveolar bone loss and tooth group.",
-  "why": ""
- },
- {
-  "id": "a7fbb3b1be54",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43008848/",
-  "source": "J Endod",
-  "published": "2026-11-11T05:21:33.441713+00:00",
-  "added": "2026-11-11T05:21:33.441713+00:00",
-  "category": "research",
-  "headline": "Pre-treatment diode laser may let dentists use less articaine for endodontic anesthesia",
-  "summary": "A randomized clinical trial of 60 patients with symptomatic irreversible pulpitis in mandibular posterior teeth compared 1.8 mL of 4% articaine with epinephrine against 0.9 mL of articaine preceded by high-power diode laser irradiation at the puncture site. The laser group reported 100% anesthetic success with no supplemental anesthesia, versus 76.7% in the control group, and lower pain scores during puncture, access and instrumentation. The authors conclude the laser approach halves the required anesthetic volume while maintaining efficacy.",
-  "why": "If replicated, pre-injection laser irradiation could offer a way to reduce anesthetic volume and improve comfort during root canal treatment of inflamed mandibular molars, though this is a single trial with a modest sample."
- },
- {
-  "id": "ab5dbb182bbb",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43009393/",
-  "source": "Dent Mater",
-  "published": "2026-11-11T05:21:33.441713+00:00",
-  "added": "2026-11-11T05:21:33.441713+00:00",
-  "category": "research",
-  "headline": "Zinc-based MOF filler added to resin infiltrant shows antibacterial effects in lab study",
-  "summary": "Researchers tested an experimental resin infiltrant modified with a zinc-based metal-organic framework (IRMOF-3) that was post-modified with glycidyl methacrylate to improve dispersion. Adding 5% of this filler reduced biofilm formation and improved resistance to demineralization for both L. casei and S. mutans, while the penetration coefficient stayed unchanged and the degree of conversion increased. The authors describe the filler as a promising antibacterial additive for helping arrest and manage caries.",
-  "why": ""
- },
- {
-  "id": "4846680eaf99",
-  "url": "https://www.dental-tribune.com/news/gc-highlights-advances-in-regenerative-biomaterials-at-aap-annual-meeting/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-11T07:09:30+00:00",
-  "added": "2026-11-11T07:37:38.613161+00:00",
-  "category": "events",
-  "headline": "GC presents carbonate apatite bone graft research at AAP 2026 meeting",
-  "summary": "GC Biomaterials took part in the 2026 American Academy of Periodontology annual meeting in Seattle, running a scientific symposium within the AAP Corporate Forum. The company gave two talks on the rationale, material properties and clinical uses of carbonate apatite-based bone grafts in periodontal and implant dentistry.",
-  "why": ""
- },
- {
-  "id": "dcbd1d4253c6",
-  "url": "https://www.dental-tribune.com/news/study-compares-smartphones-and-dslr-cameras-in-clinical-dental-photography/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-11T07:59:10+00:00",
-  "added": "2026-11-11T10:19:29.967725+00:00",
-  "category": "research",
-  "headline": "Study compares smartphones and DSLR cameras for clinical dental photography",
-  "summary": "Researchers in Chengdu, China, compared smartphones with digital single-lens reflex (DSLR) cameras for clinical dental photography. Earlier work had looked at individual aspects of performance rather than colour accuracy, dimensional accuracy and image quality together. The team used a standardised workflow with colour calibration and controlled magnification.",
-  "why": "The results may help dentists decide which device to use for clinical photos, which affects documentation quality and equipment choices for the practice."
- },
- {
   "id": "e6fa920669bb",
   "url": "https://www.dental-tribune.com/news/us-researchers-investigate-proteins-potential-for-dentin-regeneration/",
   "source": "Articles – Dental Tribune",
@@ -5707,5 +5652,148 @@
   "headline": "Review examines how commercial interests shape oral health and dental professionals' role",
   "summary": "A narrative review from Cardiff University looks at how commercial interests affect oral health. It cites the sugar industry's past influence over which caries prevention approaches were prioritised for research. The authors also discuss how governments might limit harmful commercial influence and how financial incentives work within dental care.",
   "why": "It suggests dentists should understand commercial pressures on research and care, and consider their profession's role beyond treating individual patients."
+ },
+ {
+  "id": "70e644f9d9c5",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43167137/",
+  "source": "Int J Oral Maxillofac Surg",
+  "published": "2026-12-11T12:06:49.186971+00:00",
+  "added": "2026-12-11T12:06:49.186971+00:00",
+  "category": "research",
+  "headline": "Hyaluronic acid mouthwash vs chlorhexidine as adjunct for peri-implant mucositis",
+  "summary": "A randomized clinical trial of 60 patients compared a hyaluronic acid-based mouthwash with 0.20% chlorhexidine, each used daily for 14 days after mechanical debridement of peri-implant mucositis. Both groups improved on all clinical indices over 12 months. At 12 months, the hyaluronic acid group had significantly lower probing depth, plaque index and bleeding on probing at the implant level, and lower plaque index and bleeding on probing at the patient level.",
+  "why": "This suggests hyaluronic acid rinses may be a reasonable alternative to chlorhexidine as an adjunct after non-surgical peri-implant mucositis treatment, though the authors note limitations and call for larger trials before changing practice."
+ },
+ {
+  "id": "83f59e33354f",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43167136/",
+  "source": "Int J Oral Maxillofac Surg",
+  "published": "2026-12-11T12:06:49.186971+00:00",
+  "added": "2026-12-11T12:06:49.186971+00:00",
+  "category": "research",
+  "headline": "Preoperative neutrophil-to-lymphocyte ratio best predicts survival in oral cancer",
+  "summary": "A study of 168 patients surgically treated for oral cavity squamous cell carcinoma compared inflammatory blood markers measured before, during and after surgery. Of the patients, 42.9% had died at five years. Preoperative neutrophil-to-lymphocyte ratio was the only timepoint that kept independent prognostic value after adjusting for age, T stage and nodal status, and adding it to a clinical model improved fit, though discrimination gains were modest.",
+  "why": "Simple preoperative blood counts may add modest prognostic information for oral cancer patients, while values drawn during or after surgery appear less reliable for that purpose."
+ },
+ {
+  "id": "53519a91359d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43167560/",
+  "source": "J Clin Periodontol",
+  "published": "2026-12-11T12:06:49.186971+00:00",
+  "added": "2026-12-11T12:06:49.186971+00:00",
+  "category": "research",
+  "headline": "Ketogenic Diet Linked to Worse Periodontal Bone Loss in Mice",
+  "summary": "In a murine study, mice fed a ketogenic diet for four months showed greater periodontal bone loss and shifts in their oral and gut microbiota, with notable enrichment of Streptococcus danieliae. Gingival inoculation of this bacterium worsened bone loss in a ligature-induced periodontitis model and acted synergistically with P. gingivalis. The authors propose that the bacterium activates gingival CD4+ T cells to secrete IFN-γ, which promotes osteoclast differentiation via lipocalin-2; the authors describe these findings as exploratory and needing further validation.",
+  "why": "This is preclinical mouse work, so it does not establish effects in humans, but it raises the possibility that diet-driven microbial changes could influence periodontal breakdown and may be worth considering when counseling patients on ketogenic diets."
+ },
+ {
+  "id": "fbb7f36bf7d1",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43168432/",
+  "source": "Int Endod J",
+  "published": "2026-12-11T12:06:49.186971+00:00",
+  "added": "2026-12-11T12:06:49.186971+00:00",
+  "category": "research",
+  "headline": "Scoping review maps biological effects of selective caries removal in permanent teeth",
+  "summary": "A systematic scoping review of 42 studies examined what happens biologically in the dentine-pulp complex after selective caries removal in permanent teeth. The evidence was mostly clinical and observational, and it most often addressed remaining bacteria, which were reduced by selective caries removal combined with restoration. Pulp response, cavity seal and cavity liner evidence was thinner, with inconsistent findings for liners and limited mechanistic detail.",
+  "why": "It supports the biological rationale for selective caries removal mainly through bacterial load reduction and caries arrest, but dentists should note that evidence on pulp responses and liners remains limited and heterogeneous."
+ },
+ {
+  "id": "579e468c249e",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43166965/",
+  "source": "Am J Orthod Dentofacial Orthop",
+  "published": "2026-12-11T12:06:49.186971+00:00",
+  "added": "2026-12-11T12:06:49.186971+00:00",
+  "category": "research",
+  "headline": "Alignment method strongly changes 3D deviation results for orthodontic attachments",
+  "summary": "An in vitro study tested seven alignment techniques on the same 3D-printed rectangular attachment model and compared the resulting surface and point-based deviation measurements. The alignment method significantly affected the results, with whole-model alignment giving the highest deviations and standardized cut-based reference best-fit alignment giving the lowest and most reproducible values. The authors suggest tooth surface-restricted reference best-fit alignment may suit clinical tooth-movement studies better.",
+  "why": "Researchers comparing attachment accuracy should report and standardize their alignment workflow, since the choice of method alone can shift measured deviations."
+ },
+ {
+  "id": "677e0d17650a",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43166964/",
+  "source": "Am J Orthod Dentofacial Orthop",
+  "published": "2026-12-11T12:06:49.186971+00:00",
+  "added": "2026-12-11T12:06:49.186971+00:00",
+  "category": "research",
+  "headline": "Surgical guides improve orthodontic miniscrew success when placed by residents",
+  "summary": "A single-center randomized clinical trial compared orthodontic miniscrews placed by residents using in-office-fabricated 3D-printed surgical guides with those placed by a conventional manual technique. Miniscrew success at 6 months was 84.5% in the guide group versus 68.3% in the manual group, and the odds of failure were significantly lower with guides. Insertion torque was significantly lower in the guide group, Periotest values did not differ, and root proximity was better with guides; only localized inflammation was observed as harm.",
+  "why": "For orthodontic practices that place miniscrews, in-office surgical guides may raise placement success and reduce root-proximity risk, though the trial was single-center and blinding of patients and operators was not feasible."
+ },
+ {
+  "id": "2457a7db473d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43168496/",
+  "source": "J Prosthodont",
+  "published": "2026-12-11T12:06:49.186971+00:00",
+  "added": "2026-12-11T12:06:49.186971+00:00",
+  "category": "research",
+  "headline": "Ceramic polishers outperform composite systems on 3D-printed lithium disilicate resin",
+  "summary": "An in vitro study compared seven polishing systems (four ceramic, three resin composite) plus an unpolished control on 120 disc specimens printed from a lithium disilicate photopolymer. All polishing systems reduced surface roughness versus no polishing, and the ceramic systems performed better overall. The smoothest result came from a lithium disilicate ceramic polisher, while the unpolished control was roughest.",
+  "why": "For clinicians milling or printing restorations in this photopolymer, choosing a ceramic-specific polishing system may yield a smoother surface than a composite polishing kit, though the study was laboratory-based and not tested clinically."
+ },
+ {
+  "id": "59172faa3a24",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43168489/",
+  "source": "J Prosthodont",
+  "published": "2026-12-11T12:06:49.186971+00:00",
+  "added": "2026-12-11T12:06:49.186971+00:00",
+  "category": "research",
+  "headline": "Resin viscosity affects stiffness and wear of 3D-printed dental resins",
+  "summary": "An in vitro study compared experimental 3D-printed resins at low, medium, and high viscosity against a commercial permanent 3D-printed composite resin. Viscosity did not produce significant differences in Vickers microhardness, flexural strength, or coefficient of friction, but it did affect elastic modulus and wear volume, with the low-viscosity group showing the highest wear volume.",
+  "why": "Resin viscosity is a formulation variable that can influence how 3D-printed dental materials wear and how stiff they are, so it may matter when selecting printing resins for prosthetic work."
+ },
+ {
+  "id": "e48d4ffeb5ca",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43166858/",
+  "source": "J Dent",
+  "published": "2026-12-11T12:06:49.186971+00:00",
+  "added": "2026-12-11T12:06:49.186971+00:00",
+  "category": "research",
+  "headline": "Dentists vary widely in surgical intervention for suspicious occlusal caries",
+  "summary": "This exploratory analysis of 2,899 lesions from 83 US dentists found large differences in how often individual dentists surgically opened suspicious occlusal lesions, even within the same self-assigned depth category. Among 41 dentists with at least ten inner-enamel lesions, some intervened on none and others on all. Estimates from clinical records tracked another period's observed intervention rate more closely than a photographic vignette, though errors remained substantial and the advantage was smaller and borderline when using an adjusted target.",
+  "why": "It suggests that intervention decisions for suspicious occlusal caries vary considerably between dentists, and that reviewing one's own clinical records may give a more reliable picture of practice patterns than vignette-based assessments."
+ },
+ {
+  "id": "dee5797367c2",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43166857/",
+  "source": "J Dent",
+  "published": "2026-12-11T12:06:49.186971+00:00",
+  "added": "2026-12-11T12:06:49.186971+00:00",
+  "category": "research",
+  "headline": "Oral disease burden high among dependent older adults in an Irish residential care unit",
+  "summary": "A cross-sectional study assessed oral health in 65 dependent older adults (median age 85) at a single long-stay community hospital in the Republic of Ireland, covering about 93% of residents. Residents showed high frailty, comorbidity and polypharmacy, with high dental disease levels (mean DMFT 32, mean Root Caries Index 40), and poor hygiene for both teeth and dentures. Although ward staff nearly always completed oral health risk assessments, oral care was inconsistent and only 36.9% had used the on-site dental service.",
+  "why": "It highlights that residential care patients can carry a heavy untreated oral disease burden even when free on-site dental care exists, suggesting dentists may need stronger outreach and coordination with care staff for this population."
+ },
+ {
+  "id": "b6fb94380f8a",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43167862/",
+  "source": "Int J Paediatr Dent",
+  "published": "2026-12-11T12:06:49.186971+00:00",
+  "added": "2026-12-11T12:06:49.186971+00:00",
+  "category": "research",
+  "headline": "Scoping review finds parents choose children's toothpaste for varied practical reasons",
+  "summary": "A scoping review of ten studies (eight cross-sectional surveys and two qualitative studies) looked at what drives parents' choice of toothpaste for their children, including fluoridated versus non-fluoridated products. The authors identified 24 influencing factors, grouped into child-related, parent-related, economic, external and clinical themes, with taste and price the most frequently reported. The reviewers said the evidence is limited and inconsistent, so firm conclusions about which factors matter most cannot yet be drawn.",
+  "why": "Parents' toothpaste decisions are shaped mostly by taste, price and marketing rather than clinical factors in the reviewed studies, so dentists may want to address these practical concerns when recommending fluoride toothpaste to families."
+ },
+ {
+  "id": "062cb799ba7c",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43167104/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-11T12:06:49.186971+00:00",
+  "added": "2026-12-11T12:06:49.186971+00:00",
+  "category": "research",
+  "headline": "Tyrosine kinase inhibitors linked to jaw osteonecrosis in patients not on antiresorptives",
+  "summary": "A systematic review of case reports and case series searched Medline, Embase and Web of Science for medication-related osteonecrosis of the jaw (MRONJ) tied to tyrosine kinase inhibitors in patients who had never taken antiresorptive drugs. From 695 screened articles, 26 studies covering 28 cases were included. Sunitinib was the agent most often implicated, the mandible was the most affected site, and dental extraction was the most common precipitating factor, though many cases arose spontaneously.",
+  "why": ""
+ },
+ {
+  "id": "af56c3fdcc9f",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43167105/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-11T12:06:49.186971+00:00",
+  "added": "2026-12-11T12:06:49.186971+00:00",
+  "category": "research",
+  "headline": "Bibliometric review maps two decades of zygomatic implant research trends",
+  "summary": "A bibliometric analysis of 476 English-language Web of Science publications on zygomatic implants, from January 2000 to November 2025, tracked output, country collaboration and keyword trends. Publication volume rose, especially after 2020, with contributions from 52 countries and regions. Early keyword bursts focused on bone grafts and clinical reports, while complications and survival dominated later bursts and accuracy and outcome emerged more recently.",
+  "why": "It shows the field is moving toward long-term complications, soft tissue health, function and patient-reported outcomes, though the metrics describe research activity rather than the quality or effectiveness of treatments."
  }
 ]
