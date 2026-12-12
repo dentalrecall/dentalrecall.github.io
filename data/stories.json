@@ -1,153 +1,5 @@
 [
  {
-  "id": "c08ba6de915f",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43015966/",
-  "source": "J Periodontol",
-  "published": "2026-11-12T11:19:32.319539+00:00",
-  "added": "2026-11-12T11:19:32.319539+00:00",
-  "category": "research",
-  "headline": "Enamel matrix derivative in extraction sockets boosts early soft tissue healing",
-  "summary": "A randomized human study of 20 single-rooted tooth extractions compared sockets filled with a collagen hemostat alone against sockets filled with the same hemostat embedded with enamel matrix derivative (EMD). After 4 weeks, tissue samples taken at implant placement showed thicker epithelium and lamina propria, more blood vessel area, and higher VEGF immunostaining in the EMD group.",
-  "why": "Adding EMD to an extraction socket may speed early gum healing by promoting blood vessel formation, though this small study only examined early-stage healing at 4 weeks and does not show clinical outcomes."
- },
- {
-  "id": "094d3d0e0e27",
-  "url": "https://www.dental-tribune.com/news/galimplant-outlines-european-expansion-plans-at-dentex/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-12T12:25:55+00:00",
-  "added": "2026-11-12T13:35:16.956300+00:00",
-  "category": "business",
-  "headline": "Galimplant expands into Belgium, Netherlands and Luxembourg",
-  "summary": "Spanish implant manufacturer Galimplant, founded in 2007, is extending its European presence to Belgium, the Netherlands and Luxembourg. The company showed its implant range and ran clinical lectures at Dentex 2026 in Belgium in October. Dental Tribune also interviewed company representatives and clinicians about growth plans, clinical protocols and implant planning.",
-  "why": "Dentists in the Benelux region may see more local access to this implant brand and related clinical education, though the excerpt gives no details on products, pricing or availability."
- },
- {
-  "id": "e4341248e6cb",
-  "url": "https://www.dentistrytoday.com/lyon-college-hosts-first-give-veterans-a-smile-event/",
-  "source": "Dentistry Today",
-  "published": "2026-11-12T15:02:36+00:00",
-  "added": "2026-11-12T15:15:00.825780+00:00",
-  "category": "education",
-  "headline": "Lyon College Dental School Holds First Give Veterans a Smile Event",
-  "summary": "The Lyon College School of Dental Medicine hosted its first \"Give Veterans a Smile\" event on Nov. 10 at its Little Rock campus, offering free preventive care to veterans. About 80 dental students took part, along with the school's faculty and staff. Services included screening exams, fluoride treatments, oral hygiene instruction, toothbrushes, and hygiene goodie bags, and veterans also received vouchers toward future care at the school.",
-  "why": ""
- },
- {
-  "id": "e939bf871d4c",
-  "url": "https://www.dentistrytoday.com/aspen-dental-provides-2-8-million-in-free-veteran-care/",
-  "source": "Dentistry Today",
-  "published": "2026-11-12T14:57:39+00:00",
-  "added": "2026-11-12T15:15:00.825780+00:00",
-  "category": "clinical",
-  "headline": "Aspen Dental's Day of Service Gives Free Care to Over 6,400 Veterans",
-  "summary": "Doctors and team members at Aspen Dental-branded practices provided free dental care valued at more than $2.8 million to more than 6,400 veterans in one day, the most patients in the event's history. Visits focused on urgent needs such as fillings, extractions, and denture repairs. Veterans identified as candidates for full-arch implants will be evaluated at participating ClearChoice centers, which will donate up to $1 million in treatment.",
-  "why": "It shows how large-scale charity events and the Healthy Mouth Movement commitment may create referral and volunteer opportunities for practices, while also highlighting urgent-care approaches for veteran patients."
- },
- {
-  "id": "2117b0537a2d",
-  "url": "https://www.dentistrytoday.com/angel-aligner-unveils-six-innovations-for-2027/",
-  "source": "Dentistry Today",
-  "published": "2026-11-12T14:51:25+00:00",
-  "added": "2026-11-12T15:15:00.825780+00:00",
-  "category": "products",
-  "headline": "Angelalign unveils six clear aligner innovations slated for 2027",
-  "summary": "Angelalign Technology announced six new clinical innovations aimed at complex orthodontic cases. They include a SuperElastic (MC-SE) aligner material that will launch once registrations are received, an Adapt-MA System for growth guidance in young patients, and a DeepBite Solution with expanded indications. The company also described pressure points and trimlines meant to improve force expression and aligner contact.",
-  "why": "Orthodontists and general practices referring complex cases may gain new aligner options for deep bite, growth guidance, and tooth control, though some items depend on regulatory approvals."
- },
- {
-  "id": "aef90bde0b5e",
-  "url": "https://www.dentistrytoday.com/kristi-m-soileau-installed-as-aap-president-for-2026-2027/",
-  "source": "Dentistry Today",
-  "published": "2026-11-12T14:45:33+00:00",
-  "added": "2026-11-12T15:15:00.825780+00:00",
-  "category": "people",
-  "headline": "Kristi M. Soileau Installed as AAP President for 2026–2027",
-  "summary": "The American Academy of Periodontology has installed New Orleans periodontist Kristi M. Soileau as its president for the 2026–2027 term, starting at the AAP Annual Meeting in Seattle. Dr. Soileau is a board-certified periodontist in private practice who has held leadership roles in several dental associations and served on ADA councils. She also teaches part-time in the periodontal postdoctoral program at the LSU School of Dentistry.",
-  "why": "A periodontist with a long record in clinical care, dental education, and leadership now heads the AAP, which may shape the academy's priorities for periodontal care over the coming year."
- },
- {
-  "id": "cead6184527a",
-  "url": "https://www.dental-tribune.com/news/upcoming-aligners-symposium-to-explore-digital-workflows-and-biomechanics/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-12T13:49:55+00:00",
-  "added": "2026-11-12T15:15:00.825780+00:00",
-  "category": "events",
-  "headline": "Aligners Symposium 2026 to cover digital workflows and biomechanics online",
-  "summary": "A free online continuing education event, the aligners Symposium 2026, will take place on 20 November on the DT Study Club platform. It will focus on digital workflows, materials and biomechanics in clear aligner therapy, especially treatment planning and complex cases. Seven expert-led sessions are planned for orthodontists and general dentists.",
-  "why": "Dentists interested in clear aligner treatment can attend a free online CE event to learn about planning and managing complex cases, which may help them widen the options they offer patients."
- },
- {
-  "id": "63436c97aa43",
-  "url": "https://www.dental-tribune.com/news/pulp-cap-after-pulpotomy-in-primary-teeth-what-works-best/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-12T13:25:21+00:00",
-  "added": "2026-11-12T15:15:00.825780+00:00",
-  "category": "research",
-  "headline": "Comparing pulp cap materials after pulpotomy in primary molars",
-  "summary": "A randomised split-mouth trial compared ProRoot MTA, Biodentine and TotalFill BC RRM Putty as pulp caps after pulpotomy in primary molars. MTA is well established for this use, but its handling demands and cost have led clinicians to look at other calcium silicate-based materials. The researchers reported notable differences between the materials in application time and treatment cost.",
-  "why": "For pediatric dentists, the study suggests application time and cost may be practical factors when choosing a pulp capping material for primary molar pulpotomy."
- },
- {
-  "id": "f032a55569ac",
-  "url": "https://orthodonticproductsonline.com/resource-center/podcasts/a-conversation-with-dai-feng-inside-angelaligns-u-s-push/",
-  "source": "Orthodontic Products",
-  "published": "2026-11-12T16:06:18+00:00",
-  "added": "2026-11-12T16:24:02.252269+00:00",
-  "category": "business",
-  "headline": "Angelalign's Dai Feng on the Company's U.S. Expansion and Strategy",
-  "summary": "In a podcast episode, host Alison Werner talks with Dai Feng, executive chairman of Angelalign Technology and co-founder of CareCapital, about the clear aligner maker's approach. The discussion covers its origins under orthodontic professors, its focus on complex extraction cases early on, and its U.S. push, including local support teams and a Wisconsin manufacturing plant slated to start in early 2027. Feng also addresses patent challenges common in the litigious aligner market.",
-  "why": ""
- },
- {
-  "id": "35fee432b100",
-  "url": "https://www.dentistrytoday.com/therabreath-survey-reveals-americans-oral-care-habits/",
-  "source": "Dentistry Today",
-  "published": "2026-11-12T15:09:02+00:00",
-  "added": "2026-11-12T16:24:02.252269+00:00",
-  "category": "research",
-  "headline": "YouGov Survey for TheraBreath Finds Gaps in Americans' Oral Care Routines",
-  "summary": "A nationally representative YouGov survey commissioned by TheraBreath found that most U.S. adults call their oral care routine consistent, yet 84% skip at least one tested habit. Flossing was the most often skipped (45%), followed by tongue cleaning, mouthrinse use, and brushing before bed. Dentists and dental hygienists were named as the most trusted source for product recommendations by 61% of respondents, while 2% chose social media or influencers.",
-  "why": "Patients appear to rely on dental teams for product guidance, so clear, manageable routine recommendations built on what patients already do may be more useful than long lists of changes."
- },
- {
-  "id": "ebeb2530a4d1",
-  "hidden": true,
-  "added": "2026-11-12T18:06:25.897166+00:00"
- },
- {
-  "id": "71c6fafa0c78",
-  "url": "https://orthodonticproductsonline.com/practice-products/practice-equipment/3d-printers/graphy-eu-medical-device-review-3d-printing-materials/",
-  "source": "Orthodontic Products",
-  "published": "2026-11-12T21:53:48+00:00",
-  "added": "2026-11-12T22:03:56.049838+00:00",
-  "category": "policy",
-  "headline": "Graphy finishes EU MDR review for five dental 3D printing materials",
-  "summary": "Graphy Inc has completed the final conformity assessment under the EU Medical Device Regulation for five of its dental 3D printing materials, and it is now waiting for the certificates to be issued. The materials include three TeraHarz Clear products and two TeraHarz products. The company already holds US FDA 510(k) clearance and registration in Brazil, and it plans to use the European certification to strengthen supply and local partnerships in the region.",
-  "why": "For dentists using or considering 3D printed resins, this signals that these materials may soon be available through European channels under the stricter EU device rules, though certification has not yet been issued."
- },
- {
-  "id": "77755391c471",
-  "url": "https://www.dentistrytoday.com/oral-biolife-awarded-nih-grant/",
-  "source": "Dentistry Today",
-  "published": "2026-11-12T21:34:09+00:00",
-  "added": "2026-11-12T22:03:56.049838+00:00",
-  "category": "research",
-  "headline": "Oral Biolife Receives NIH Grant to Study Peri-Implantitis Treatment",
-  "summary": "Oral Biolife, a biotechnology company developing a piezoelectric regenerative platform for new bone formation, has received a National Institutes of Health grant through the National Institute of Dental and Craniofacial Research. The funding will support research into whether its technology can serve as a non-surgical treatment for peri-implantitis, with Temple University's Ronaldo Santana, DMD, as principal investigator.",
-  "why": "If the research supports the approach, it could offer dentists a less invasive option for bone loss around implants, a condition that can otherwise lead to implant failure and often requires surgery."
- },
- {
-  "id": "9e4ce898e17e",
-  "url": "https://orthodonticproductsonline.com/practice-management/continuing-education/ada-webinar-infection-control-safety-requirements/",
-  "source": "Orthodontic Products",
-  "published": "2026-11-12T21:30:00+00:00",
-  "added": "2026-11-12T22:03:56.049838+00:00",
-  "category": "events",
-  "headline": "ADA to Host Live Webinar on Infection Control and OSHA Requirements",
-  "summary": "The American Dental Association will hold a live continuing education webinar on December 3, running from 5 to 8 pm CST. Titled \"Infection Control and OSHA: What Every Team Member Must Know and Do,\" it will review OSHA bloodborne pathogens rules, CDC recommendations for dental settings, and guidance from other professional groups. Topics include sterilization, instrument reprocessing, waterline management, environmental cleaning, personal protective equipment, and administrative controls.",
-  "why": "The course offers three CE credits for dental teams seeking to meet compliance standards and reduce risks to patients and staff, though it falls outside the standard ADA CE subscription; a 10% early registration discount runs through November 18."
- },
- {
   "id": "f3109019a95b",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43020721/",
   "source": "Int J Oral Maxillofac Surg",
@@ -6014,5 +5866,71 @@
   "headline": "Integrated medical-dental care linked to more pediatric dental follow-up visits",
   "summary": "A University of Utah study found that children were more likely to return for follow-up dental exams when medical and dental teams shared patient records and coordinated scheduling. The findings point to integrated care as a way to improve visit retention for pediatric patients.",
   "why": "Practices that coordinate with medical providers on records and scheduling may keep young patients returning for follow-up care, which supports continuity and referral growth."
+ },
+ {
+  "id": "87b581208997",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173194/",
+  "source": "Br Dent J",
+  "published": "2026-12-12T22:26:35.686557+00:00",
+  "added": "2026-12-12T22:26:35.686557+00:00",
+  "category": "research",
+  "headline": "Tribute to Ronald Cohen and Christine Hillam, figures in Birmingham's dental history unit",
+  "summary": "This British Dental Journal piece honors Ronald Cohen (1907-2001), a respected dental historian, and Christine Hillam (1941-2000). Cohen encouraged the University of Birmingham to create a dental history unit within its dental school, and he appointed Hillam to lead work there. Hillam's well-regarded publications built a notable following in Europe, and Cohen also collected dental instruments, books and paintings.",
+  "why": ""
+ },
+ {
+  "id": "8ab270f62856",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173193/",
+  "source": "Br Dent J",
+  "published": "2026-12-12T22:26:35.686557+00:00",
+  "added": "2026-12-12T22:26:35.686557+00:00",
+  "category": "research",
+  "headline": "Why \"care\" may be a better frame than \"treatment\" in dental education",
+  "summary": "The article argues that \"care\" is a more modern and holistic term for dentistry than \"treatment,\" since it covers prevention, diagnosis, intervention, review and shared ongoing responsibility. It proposes moving teaching away from procedure lists toward team-based care planning, and says interprofessional education with dental nurses, hygienists, therapists, technicians and other health colleagues should be a core part of curricula.",
+  "why": "For dentists who teach or mentor, it suggests training students to plan around shared, long-term patient care and to work across roles, referral pathways and communication, not just to complete individual procedures."
+ },
+ {
+  "id": "49ab26fdcd0f",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173192/",
+  "source": "Br Dent J",
+  "published": "2026-12-12T22:26:35.686557+00:00",
+  "added": "2026-12-12T22:26:35.686557+00:00",
+  "category": "research",
+  "headline": "UK study finds dental nurses value skill-based pay and funded training to stay",
+  "summary": "A discrete choice experiment surveyed 959 UK dental nurses online to identify what influences their retention amid a reported retention crisis. Respondents showed a strong preference for pay based on skills and experience over pay based on length of service. They also favored employer-funded post-qualification courses over simply being told about training opportunities.",
+  "why": "Practices that tie pay to skills and fund further training may be better placed to keep dental nurses, who are central to day-to-day clinical work."
+ },
+ {
+  "id": "d075aa45a7ad",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173186/",
+  "source": "Br Dent J",
+  "published": "2026-12-12T22:26:35.686557+00:00",
+  "added": "2026-12-12T22:26:35.686557+00:00",
+  "category": "research",
+  "headline": "Case report: multi-tooth anterior trauma managed from acute care through two-year follow-up",
+  "summary": "A case report in the British Dental Journal describes a 20-year-old man who suffered multiple injuries to his maxillary front teeth in a bicycle-vehicle collision, including avulsion, luxation, root fracture and enamel-dentine fractures. Emergency care followed IADT guidance and included replantation, repositioning, splinting and early endodontic treatment. Over two years, several teeth needed staged calcium hydroxide dressings and root canal obturation, one tooth with replacement resorption was kept conservatively, and the final aesthetics were restored with direct resin composite; at two-year review the patient was asymptomatic and satisfied.",
+  "why": "It illustrates how guideline-based emergency care, staged endodontic follow-up and conservative composite restorations can preserve function and appearance after severe anterior dental trauma, a scenario general practitioners may face."
+ },
+ {
+  "id": "9126789058c0",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173185/",
+  "source": "Br Dent J",
+  "published": "2026-12-12T22:26:35.686557+00:00",
+  "added": "2026-12-12T22:26:35.686557+00:00",
+  "category": "research",
+  "headline": "Clinical photography helps guide management of paediatric dental trauma",
+  "summary": "An article in the British Dental Journal argues that clinical photographs are valuable in assessing and managing traumatic dental injuries in children. Photos can document baseline status, track healing and tooth changes, support referrals and medico-legal records, help explain likely outcomes to patients, and serve in training.",
+  "why": "Routine photography of dental trauma cases can improve triage and referral to specialists, strengthen documentation, and help set realistic expectations so patients keep follow-up visits."
+ },
+ {
+  "id": "823e3d4d40e0",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173520/",
+  "source": "J Periodontol",
+  "published": "2026-12-12T22:26:35.686557+00:00",
+  "added": "2026-12-12T22:26:35.686557+00:00",
+  "category": "research",
+  "headline": "Salivary bacterial imbalance linked to prediabetes in U.S. adults",
+  "summary": "A cross-sectional analysis of NHANES 2009-2010 and 2011-2012 data from 1,824 U.S. adults without diabetes examined whether a salivary microbiome measure of periodontal disease is tied to prediabetes. The measure, based on the ratio of Treponema to Corynebacterium, was associated with an 11% higher prediabetes prevalence per one-unit increase and with modestly higher fasting glucose, though not with insulin, HbA1c, or HOMA-IR. The authors suggest oral microbial imbalance may be an early marker of prediabetes and call for studies on whether it predicts future diabetes.",
+  "why": "This adds to evidence connecting periodontal-related oral bacteria with systemic glucose metabolism, but it is a cross-sectional association and does not show that oral microbiome testing or treatment changes diabetes risk."
  }
 ]
