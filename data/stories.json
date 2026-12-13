@@ -1,49 +1,5 @@
 [
  {
-  "id": "f3109019a95b",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43020721/",
-  "source": "Int J Oral Maxillofac Surg",
-  "published": "2026-11-13T05:22:02.095067+00:00",
-  "added": "2026-11-13T05:22:02.095067+00:00",
-  "category": "research",
-  "headline": "Free flaps for osteoradionecrosis show 10% failure and 6% recurrence in meta-analysis",
-  "summary": "A systematic review and meta-analysis of 30 studies (851 patients, 896 microvascular free flap reconstructions) assessed flap surgery for osteoradionecrosis of the head and neck. The pooled flap failure rate was 10% and the pooled ORN recurrence rate was 6%, with a mean follow-up of 35.8 months. The authors judged the certainty of evidence to be very low because the included evidence was mostly retrospective and heterogeneous.",
-  "why": "Microvascular free flaps remain a useful option for jaw osteoradionecrosis that improves function, but flap survival is more variable than in general head and neck reconstruction, so case selection and counseling should reflect that uncertainty."
- },
- {
-  "id": "d3e23bddf9c0",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43020733/",
-  "source": "Dent Mater",
-  "published": "2026-11-13T05:22:02.095067+00:00",
-  "added": "2026-11-13T05:22:02.095067+00:00",
-  "category": "research",
-  "headline": "Light beam profile and photoinitiator choice drive uneven cure in experimental composites",
-  "summary": "This lab study tested experimental filled resin composites with different photoinitiators (CQ, TPO, or both, at varying concentrations) cured by two LED light-curing units using homogenising and non-homogenising tips. The researchers mapped light transmission, temperature and degree of conversion across the specimens, both after curing and in real time. Cure was uneven, with peripheral conversion lower than central conversion in nearly all combinations, and the unevenness was reduced only in materials with combined photoinitiators cured using homogenous beam profiles.",
-  "why": "Central measurements of light transmission, temperature and cure may miss local under-curing at the edges of large restorations, so matching the light unit's output to the photoinitiator system and using even beam profiles may matter for restoration longevity."
- },
- {
-  "id": "2e93d43a76e2",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43020734/",
-  "source": "Dent Mater",
-  "published": "2026-11-13T05:22:02.095067+00:00",
-  "added": "2026-11-13T05:22:02.095067+00:00",
-  "category": "research",
-  "headline": "Non-isothermal sintering boosts zirconia strength and shortens processing time",
-  "summary": "Researchers compared conventional sintering, which holds zirconia at temperature for two hours, with a non-isothermal protocol that has no hold time, across three yttria-stabilized zirconia compositions. The non-isothermal method at higher temperatures reached densification similar to conventional sintering, produced more tetragonal phase and smaller grains, and significantly increased flexural strength. Translucency was unchanged for 3YSZ but lower for 4YSZ and 5YSZ.",
-  "why": "Dropping the dwell time could let labs produce stronger zirconia restorations faster, though 4YSZ and 5YSZ lose some translucency, so shade-critical cases may still call for the conventional approach."
- },
- {
-  "id": "138219b72cf6",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43020454/",
-  "source": "J Dent",
-  "published": "2026-11-13T05:22:02.095067+00:00",
-  "added": "2026-11-13T05:22:02.095067+00:00",
-  "category": "research",
-  "headline": "Bulk-fill and incremental placement perform similarly in Class II thermoviscous composite restorations at 2 years",
-  "summary": "A randomized split-mouth trial compared incremental and bulk-fill placement of thermoviscous resin composites in paired Class II restorations in 30 patients. After 2 years, 25 patients (50 restorations) were recalled, and no statistically significant differences were found between techniques on any measured parameter. Minor fractures in two restorations per group were repaired, and overall success was 95.9% for both techniques.",
-  "why": "This suggests bulk-fill placement with thermoviscous composites can be a viable alternative to incremental placement in Class II restorations, though the 2-year results come from a small sample with dropout."
- },
- {
   "id": "5c24ef8b4f47",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43021680/",
   "source": "J Clin Periodontol",
@@ -5932,5 +5888,137 @@
   "headline": "Salivary bacterial imbalance linked to prediabetes in U.S. adults",
   "summary": "A cross-sectional analysis of NHANES 2009-2010 and 2011-2012 data from 1,824 U.S. adults without diabetes examined whether a salivary microbiome measure of periodontal disease is tied to prediabetes. The measure, based on the ratio of Treponema to Corynebacterium, was associated with an 11% higher prediabetes prevalence per one-unit increase and with modestly higher fasting glucose, though not with insulin, HbA1c, or HOMA-IR. The authors suggest oral microbial imbalance may be an early marker of prediabetes and call for studies on whether it predicts future diabetes.",
   "why": "This adds to evidence connecting periodontal-related oral bacteria with systemic glucose metabolism, but it is a cross-sectional association and does not show that oral microbiome testing or treatment changes diabetes risk."
+ },
+ {
+  "id": "f84833abc54a",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173184/",
+  "source": "Br Dent J",
+  "published": "2026-12-13T10:03:38.311265+00:00",
+  "added": "2026-12-13T10:03:38.311265+00:00",
+  "category": "research",
+  "headline": "Neurodiversity in dentistry: shifting from a deficit view to leveraging strengths",
+  "summary": "An article in the British Dental Journal argues that the dental and healthcare professions still view neurodiversity mainly through a deficit-based lens, unlike sectors such as tech and finance. It calls for recognising neurodiversity as a fluid continuum of overlapping traits, and for workplaces that capture the strengths of diverse professionals while reducing barriers and meeting ethical and legal duties.",
+  "why": "Dental practices and teams may need to rethink how they support neurodivergent staff, since environments that force masking can cause those strengths to be lost, and an inclusive culture is tied to the Equality Act 2010."
+ },
+ {
+  "id": "21d4f1b848de",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180168/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-13T10:03:38.311265+00:00",
+  "added": "2026-12-13T10:03:38.311265+00:00",
+  "category": "research",
+  "headline": "Telemedicine use by oral and maxillofacial surgeons in Medicare fell after the pandemic peak",
+  "summary": "A retrospective cross-sectional study of Medicare Part B data from 2017 to 2024 compared telemedicine billing by oral and maxillofacial surgeons with otolaryngology, plastic surgery, and psychiatry. OMS accounted for under 0.01% of visible telemedicine services, peaking at 784 services in 2020 and falling to 84 in 2024. Results were tested under several assumptions for suppressed low-count records.",
+  "why": "Telemedicine remains a very small part of Medicare-billed OMS care and has declined since 2020, so dentists and surgeons should not assume it is a major channel, though the authors say its effect on access and outcomes is still unknown."
+ },
+ {
+  "id": "2b5e52b30f23",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180053/",
+  "source": "J Dent",
+  "published": "2026-12-13T10:03:38.311265+00:00",
+  "added": "2026-12-13T10:03:38.311265+00:00",
+  "category": "research",
+  "headline": "21-day trial finds alcohol-containing 0.2% chlorhexidine most consistent against plaque and gingivitis",
+  "summary": "A randomised controlled trial with 69 healthy adults compared six mouthrinses over 21 days of experimental gingivitis, with participants avoiding mechanical cleaning in one maxillary quadrant. All five active rinses reduced plaque compared with water, but only alcohol-containing 0.2% chlorhexidine significantly lowered Gingival Index scores, at days 14 and 21. All active rinses reduced Papillary Bleeding Index scores by day 21, and the authors judged superiority over other actives to be limited.",
+  "why": "For clinicians, it suggests alcohol-containing chlorhexidine may give the most consistent gingival benefit among the rinses tested, though the evidence of superiority over other active rinses is limited and the trial was small and short."
+ },
+ {
+  "id": "5848bbd28914",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180220/",
+  "source": "Anesth Prog",
+  "published": "2026-12-13T10:03:38.311265+00:00",
+  "added": "2026-12-13T10:03:38.311265+00:00",
+  "category": "research",
+  "headline": "Midazolam, dexmedetomidine and ketamine sedation in a child with asplenia syndrome",
+  "summary": "This case report describes an 11-year-old boy with asplenia syndrome and pulmonary hypertension who received IV moderate sedation for dental treatment. He was sedated with midazolam, followed by a dexmedetomidine loading and maintenance infusion, with ketamine boluses given during the procedure, and the sedation was completed without problems. The authors suggest this drug combination may offer safe IV moderate sedation for pediatric patients with this condition.",
+  "why": "It shows one sedation approach that may be considered for dental patients with complex cardiac and spleen conditions, though it rests on a single patient and is not a general recommendation."
+ },
+ {
+  "id": "c71f9fb814ba",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180213/",
+  "source": "Anesth Prog",
+  "published": "2026-12-13T10:03:38.311265+00:00",
+  "added": "2026-12-13T10:03:38.311265+00:00",
+  "category": "research",
+  "headline": "Intraoral suction tips lower oxygen levels faster, reducing oral surgical fire risk",
+  "summary": "An in vitro study used a simulated oral cavity with 5 L/min of supplemental oxygen delivered by nasal cannula to test whether intraoral suction could bring oxygen concentrations down to safer levels. High-volume evacuation and Yankauer suction tips reduced oxygen faster than a saliva ejector, while showing no statistically significant difference from each other. The authors recommend high-volume evacuation or Yankauer suction during procedures using 5 L/min of oxygen in nonintubated pediatric patients.",
+  "why": "Choosing high-volume evacuation or a Yankauer rather than a saliva ejector may better limit oxygen pooling and airway fire risk when oxygen is used during oral procedures."
+ },
+ {
+  "id": "320ecea0cde8",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180212/",
+  "source": "Anesth Prog",
+  "published": "2026-12-13T10:03:38.311265+00:00",
+  "added": "2026-12-13T10:03:38.311265+00:00",
+  "category": "research",
+  "headline": "Local anesthetic toxicity signs during sedated full-mouth implant surgery",
+  "summary": "A retrospective study of 258 adults having full-mouth implant surgery compared local anesthesia alone with local anesthesia plus moderate sedation (midazolam and fentanyl). Among 92 sedated patients, 7 had neurologic findings: 4 resolved quickly after flumazenil and were judged sedation-related, while 3 persisted and were classed as suspected local anesthetic systemic toxicity (LAST). The three persistent cases had much higher weight-adjusted articaine exposure, and none of the 166 patients given local anesthesia alone had neurologic events.",
+  "why": "Sedation can mimic early signs of articaine toxicity, so clinicians giving sedation during implant surgery may want to track cumulative weight-adjusted anesthetic doses, inject incrementally, and consider capnography to tell oversedation from toxicity."
+ },
+ {
+  "id": "e113f2723327",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180207/",
+  "source": "Anesth Prog",
+  "published": "2026-12-13T10:03:38.311265+00:00",
+  "added": "2026-12-13T10:03:38.311265+00:00",
+  "category": "research",
+  "headline": "Delayed hemopneumothorax under general anesthesia in a mandibular fracture patient",
+  "summary": "A case report describes a 51-year-old man with chest trauma but no obvious lung injury or pneumothorax before surgery, who developed a delayed traumatic hemopneumothorax during general anesthesia for mandibular fracture repair. Poor oxygenation after induction was first attributed to atelectasis, and repeated suctioning and recruitment maneuvers were used before a chest CT confirmed atelectasis and hemopneumothorax, requiring urgent thoracic drainage. The authors suggest the recruitment maneuvers may have contributed to the late-developing injury.",
+  "why": "Dentists and oral surgeons treating patients with facial trauma should be aware that concurrent chest injuries may not be apparent before anesthesia, and that breathing problems during sedation or general anesthesia warrant prompt evaluation of the chest."
+ },
+ {
+  "id": "4261bde9e5c7",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180200/",
+  "source": "Anesth Prog",
+  "published": "2026-12-13T10:03:38.311265+00:00",
+  "added": "2026-12-13T10:03:38.311265+00:00",
+  "category": "research",
+  "headline": "Review outlines aortic stenosis risk assessment and anesthetic planning for dental care",
+  "summary": "This review covers aortic stenosis, a serious heart valve condition that most often arises from age-related calcification, bicuspid valve abnormalities, or rheumatic heart disease, and which worsens over time if untreated. It describes how severity is classified using echocardiogram measurements and stresses that dental plans, antibiotic prophylaxis, anticoagulation decisions, and clearances require coordination with the patient's physicians. It also notes that local anesthetics with epinephrine can help manage catecholamine responses, that higher-risk patients benefit from monitoring during local-only procedures, and that any sedation or general anesthesia level needs appropriate monitoring.",
+  "why": "Dentists treating patients with aortic stenosis or aortic valve replacement should plan appointments, antibiotic use, and anesthetic choices individually and in close communication with the patient's cardiology team."
+ },
+ {
+  "id": "bed66162f559",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180199/",
+  "source": "Anesth Prog",
+  "published": "2026-12-13T10:03:38.311265+00:00",
+  "added": "2026-12-13T10:03:38.311265+00:00",
+  "category": "research",
+  "headline": "KOJIMA program helps a patient with severe gag reflex complete denture fabrication",
+  "summary": "A case report describes using the KOJIMA program, which combines ultrasound-guided selective glossopharyngeal nerve blocks and patient-led desensitization with swab palpation training, for a 61-year-old man with a Grade V gag reflex. After IV moderate sedation with midazolam and propofol alone failed, bilateral nerve blocks allowed progressive treatment, and the patient was able to complete denture fabrication and delivery while awake. The authors say the approach looks promising for safe prosthetic care in such patients, but note that long-term efficacy and optimal protocols need further study.",
+  "why": "For dentists treating patients whose severe gag reflex blocks impressions and prosthetic steps, this single case suggests a structured desensitization and nerve-block approach may make treatment possible, though it is one patient and not yet proven long term."
+ },
+ {
+  "id": "6484a2777a23",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180198/",
+  "source": "Anesth Prog",
+  "published": "2026-12-13T10:03:38.311265+00:00",
+  "added": "2026-12-13T10:03:38.311265+00:00",
+  "category": "research",
+  "headline": "VR and tablet audio-visual distraction may ease anesthesia induction anxiety",
+  "summary": "A three-case series tested whether immersive audio/visual distraction, delivered through a VR headset or a tablet, could reduce anxiety during general anesthesia induction. The patients were two children and a young adult with autism spectrum disorder, and they watched cartoons or calming nature scenes with music as they entered the operating room. The authors reported that the approach eased anxiety in some patients and supported a smooth, safe induction, but one patient struggled to focus on the VR content.",
+  "why": ""
+ },
+ {
+  "id": "087088465e7d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180182/",
+  "source": "Anesth Prog",
+  "published": "2026-12-13T10:03:38.311265+00:00",
+  "added": "2026-12-13T10:03:38.311265+00:00",
+  "category": "research",
+  "headline": "IV Moderate Sedation Used for Dental Care in a Patient With SENDA/BPAN",
+  "summary": "A case report describes dental treatment under intravenous moderate sedation for a patient with SENDA/BPAN, a rare congenital genetic disorder. The patient had dysphagia, epilepsy, and intellectual disability, so midazolam was used first to set a baseline sedation level, with small propofol boluses added to control movement and protect the swallowing reflex. The planned procedure was completed safely with carefully titrated midazolam and propofol.",
+  "why": "It offers a documented sedation approach for dental patients with complex neurological conditions, showing that careful titration and minimizing intraoral water can allow treatment to be completed safely."
+ },
+ {
+  "id": "c89957aeae60",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180179/",
+  "source": "Anesth Prog",
+  "published": "2026-12-13T10:03:38.311265+00:00",
+  "added": "2026-12-13T10:03:38.311265+00:00",
+  "category": "research",
+  "headline": "Preemptive tramadol-paracetamol eases pain after third molar surgery under midazolam sedation",
+  "summary": "A retrospective study compared three approaches for patients having impacted third molars removed under IV midazolam moderate sedation: preemptive oral tramadol-paracetamol, preemptive paracetamol alone, and no preemptive analgesia. The tramadol-paracetamol group reported significantly lower postoperative pain scores and higher satisfaction, took their first analgesic later, and needed less rescue medication. No serious adverse events were recorded.",
+  "why": "For outpatient third molar extractions, a fixed-dose preemptive tramadol-paracetamol combination may improve postoperative comfort and reduce extra analgesic needs, though this is a retrospective study and its findings are limited in scope."
  }
 ]
