@@ -1,38 +1,5 @@
 [
  {
-  "id": "8e21854d91b1",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43033829/",
-  "source": "J Oral Maxillofac Surg",
-  "published": "2026-11-15T06:12:15.529862+00:00",
-  "added": "2026-11-15T06:12:15.529862+00:00",
-  "category": "research",
-  "headline": "Hospitals Rarely Post Discounted Cash Prices for Oral and Maxillofacial Surgery",
-  "summary": "A cross-sectional study of hospital price transparency data examined nine elective oral and maxillofacial surgery procedures. Of 7,319 hospitals, 2,717 reported a price for at least one of them, and nearly all of those reported insurer-negotiated rates, while only about one in five reported a discounted cash price. Discounted cash prices were far more common for professional fees than for facility fees, and were less likely for dental extractions and implant or ridge augmentation than for orthognathic procedures.",
-  "why": "Patients paying out of pocket for dental-related surgery may struggle to find upfront cash prices, which could make cost discussions with them harder for practices and surgical teams."
- },
- {
-  "id": "6fca66787f2a",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43033828/",
-  "source": "J Oral Maxillofac Surg",
-  "published": "2026-11-15T06:12:15.529862+00:00",
-  "added": "2026-11-15T06:12:15.529862+00:00",
-  "category": "research",
-  "headline": "Pre-extubation bupivacaine infiltration lowers pain and opioid use after orthognathic surgery",
-  "summary": "A randomized controlled trial at Başkent University in Ankara compared bimaxillary orthognathic surgery patients who received extra bupivacaine/epinephrine infiltration before extubation with those who did not. Of 108 patients assessed, 102 were randomized (51 per group), and pain scores were recorded out to 48 hours. The treated group had significantly lower visual analog pain scores at every time point and used less rescue and total morphine.",
-  "why": "This suggests a simple, low-cost adjunct to multimodal analgesia could reduce pain and opioid needs for patients undergoing bimaxillary orthognathic procedures, though it is a single trial from one center."
- },
- {
-  "id": "9116530d40c7",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43034007/",
-  "source": "J Dent",
-  "published": "2026-11-15T06:12:15.529862+00:00",
-  "added": "2026-11-15T06:12:15.529862+00:00",
-  "category": "research",
-  "headline": "Scoping review finds wide variation in oral hypofunction prevalence among older adults",
-  "summary": "This scoping review pooled 15 studies on oral hypofunction, an intermediate stage between oral frailty and oral dysfunction, in older adults. Most included studies came from East Asia and used variations of the Japanese Society of Gerodontology seven-item checklist, with reported prevalence ranging from 14.3% to 95.5%. The authors found the evidence lacked uniform diagnostic criteria and longitudinal data, and called for standardized criteria and longer-term research.",
-  "why": "Dentists screening older patients may see large differences in how oral hypofunction is defined and measured, so standardized screening tools and longer-term evidence are needed before its links to malnutrition, frailty and cognitive decline can be relied on in care planning."
- },
- {
   "id": "4f57751910cc",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43035141/",
   "source": "J Dent",
@@ -5877,5 +5844,219 @@
   "headline": "Bipartisan bill would let HSA and FSA funds cover in-office dental membership plans",
   "summary": "New bipartisan legislation has been proposed that would allow patients to use health savings account (HSA) and flexible spending account (FSA) funds to pay for qualifying in-office dental membership plans. The article suggests this could make such plans a more attractive alternative to traditional dental insurance.",
   "why": "If enacted, patients could use tax-advantaged account funds for in-office membership plans, which may affect how practices structure and market their own membership offerings."
+ },
+ {
+  "id": "be823845fdbd",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187035/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-15T14:08:04.279278+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "research",
+  "headline": "Facial elastic bandage plus ice vs. ice alone after difficult third molar extraction",
+  "summary": "A single-center randomized controlled trial in Guangzhou compared a facial elastic compression bandage worn with ice for 48 hours against ice alone in patients with moderately to highly difficult impacted mandibular third molars. Outcomes included facial swelling, pain, mouth opening, wound healing, and quality-of-life measures, assessed before surgery and on postoperative days 2 and 7. The excerpt reports that wound healing scores were higher on day 7 in the bandage group and that only social disability scores favored the bandage group on that day, while symptom severity and overall quality-of-life scores did not differ.",
+  "why": "For dentists managing difficult third molar surgery, this trial suggests a low-cost, noninvasive compression bandage may aid wound healing, though the excerpt does not clearly show a benefit on the main swelling and pain outcomes."
+ },
+ {
+  "id": "2b7d7cd4758e",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43188382/",
+  "source": "J Clin Periodontol",
+  "published": "2026-12-15T14:08:04.279278+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "research",
+  "headline": "EFP publishes first S3-level guideline on managing dental biofilm-induced gingivitis",
+  "summary": "The European Federation of Periodontology has released an S3-level clinical practice guideline for managing gingivitis caused by dental biofilm, a condition that precedes periodontitis. The guideline was built on commissioned systematic reviews, GRADE-based evidence grading, and a formal multidisciplinary consensus process, and it contains fifteen recommendations. It favors a personalised, professionally supported self-care approach and advises against routine adjunctive mouth rinse use, while allowing short-term use in selected cases.",
+  "why": "Dentists have a new evidence-based framework for gingivitis prevention and care, including guidance that routine mouth rinses are not recommended and that self-care should be professionally supported."
+ },
+ {
+  "id": "ec4e55c2c0e1",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187941/",
+  "source": "J Clin Periodontol",
+  "published": "2026-12-15T14:08:04.279278+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "research",
+  "headline": "Intraoral ultrasound maps the greater palatine artery relative to palatal anatomy",
+  "summary": "Researchers used a 24-MHz intraoral ultrasound probe on 55 subjects to locate the greater palatine artery (GPA) at premolars and molars and to measure palatal mucosal thickness. The distance from the GPA to the cemento-enamel junction increased from the first premolar to the second molar, and it was associated mainly with palatal depth rather than palatal width. Mucosal thickness above the artery was not linked to palatal dimensions, and the authors suggest the method could be a non-ionising chairside tool before palatal graft harvesting.",
+  "why": "Ultrasound may offer a radiation-free way to check the palatal artery and tissue thickness before harvesting a palatal graft, which could help reduce surgical risk for patients."
+ },
+ {
+  "id": "25351f3ea592",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43188688/",
+  "source": "J Prosthodont",
+  "published": "2026-12-15T14:08:04.279278+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "research",
+  "headline": "Simplified digital workflow for prefabricated implant provisional crowns",
+  "summary": "A technique article in the Journal of Prosthodontics describes a streamlined digital process for making an implant provisional crown using only one implant planning software program. The method aims to cut the time needed for digital fabrication and reduce cumulative error from using several programs. The chairside delivery uses incisal rests for precise, matrix-independent seating and can be done at implant placement or at second-stage surgery.",
+  "why": "Dentists placing implants may find a faster digital provisional workflow with less chairside time and fewer software-related errors, though the excerpt provides no outcome data."
+ },
+ {
+  "id": "0d6721113b88",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187329/",
+  "source": "Dent Mater",
+  "published": "2026-12-15T14:08:04.279278+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "research",
+  "headline": "Rigid-adherend thin-film shear test evaluated for universal resin cement bonding",
+  "summary": "Researchers used finite element analysis to compare a rigid-adherend thin-film shear configuration with other bond strength test setups, then tested only that configuration on 100 molars across ten dentin bonding protocols. Three self-cured universal luting cements were tested alone or with their associated adhesive, with and without separate light curing of the adhesive. Separately light-cured adhesive raised shear bond strength for all three cements, and two of them exceeded the light-cured control.",
+  "why": "It suggests that light-curing the adhesive separately before applying self-cured universal cements may strengthen dentin bonding, though the authors say the new test method needs further validation before wider use."
+ },
+ {
+  "id": "7a813dff35a5",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187328/",
+  "source": "Dent Mater",
+  "published": "2026-12-15T14:08:04.279278+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "research",
+  "headline": "Genistein dentin pretreatment may improve resin-dentin bond durability in lab study",
+  "summary": "Researchers tested genistein, a natural compound, as a pretreatment for acid-etched human dentin to strengthen resin bonds and slow their breakdown. In lab testing, the 0.5% concentration kept its bond strength after 10,000 thermocycles without significant loss and reduced nanoleakage, while the 1% concentration weakened bonds after aging. Genistein also increased collagen crosslinking, suppressed endogenous protease activity, and showed acceptable cytocompatibility with human dental pulp cells.",
+  "why": "This is an in vitro study only, so it does not yet change clinical practice, but it points to a possible biocompatible way to make adhesive restorations last longer, and shows that concentration matters since higher levels hurt bond durability."
+ },
+ {
+  "id": "c68a18ffc350",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187327/",
+  "source": "Dent Mater",
+  "published": "2026-12-15T14:08:04.279278+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "research",
+  "headline": "DMSO concentration affects proanthocyanidin crosslinking of dentin collagen",
+  "summary": "Researchers tested how different concentrations of dimethyl sulfoxide (DMSO) alter proanthocyanidin (PA)-mediated crosslinking and structural stability of demineralized dentin collagen beams from human molars. Raman spectroscopy showed greater PA incorporation when PA was used alone or with 1%, 10% or 50% DMSO. After 30 days, PA alone and PA with 1%, 10% or 50% DMSO kept collagen elastic modulus well above untreated collagen, while PA with 100% DMSO and 50% DMSO alone showed significantly lower values.",
+  "why": "For dentin pretreatments using PA, the DMSO concentration matters: low-to-moderate levels may help PA bind collagen, while high concentrations may weaken collagen durability and the dentin-resin bond."
+ },
+ {
+  "id": "2fb3b46b5659",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187326/",
+  "source": "Dent Mater",
+  "published": "2026-12-15T14:08:04.279278+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "research",
+  "headline": "KOH-etched glass fibers strengthen 3D-printed clear orthodontic resin in lab study",
+  "summary": "Researchers reinforced 3D-printed clear orthodontic resin with long glass fibers that were untreated, KOH-etched, or KOH-etched plus silane coupling. KOH etching tripled fiber surface roughness and improved interfacial shear strength, tensile strength, elastic modulus, stress retention over 6 hours, and shape recovery compared with resin alone or untreated fiber. Adding silane after etching gave no further benefit and mainly shifted failure to fiber fracture in 83% of specimens.",
+  "why": ""
+ },
+ {
+  "id": "ffe5bdc82b11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187325/",
+  "source": "Dent Mater",
+  "published": "2026-12-15T14:08:04.279278+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "research",
+  "headline": "Material pairing, not operating conditions, drives friction at dental restorative interfaces",
+  "summary": "Researchers tested the kinetic friction coefficient of restorative materials under hydrated conditions at 37 °C, using three antagonist materials (zirconia, steatite, and a 12% Au-Pd-Ag alloy) against three restorative materials (zirconia, composite resin, and an Ag alloy). A generalized linear model showed that the interaction between antagonist and restorative material had the largest effect, while sliding speed had no significant main effect and load and cycle number had only limited practical influence.",
+  "why": ""
+ },
+ {
+  "id": "3782c8c4c848",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187324/",
+  "source": "Dent Mater",
+  "published": "2026-12-15T14:08:04.279278+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "research",
+  "headline": "Word embeddings track shifting terminology in dental restorative materials research",
+  "summary": "Researchers trained two time-separated word-embedding models on interdisciplinary literature from 1992-2017 and 2018-2026, then aligned them to compare terminology in resin composites, short-fiber composites, and zirconia. Terms for shade adaptation shifted most, including newer product names, while fracture-mechanics and zirconia vocabulary stayed comparatively stable. The authors present the method as an exploratory literature-mapping tool, not as evidence of material properties or causal relationships.",
+  "why": ""
+ },
+ {
+  "id": "3cfdf163b10e",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43186843/",
+  "source": "J Dent",
+  "published": "2026-12-15T14:08:04.279278+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "research",
+  "headline": "Attachable-syringe 35% peroxide gel works as well 72 hours after mixing",
+  "summary": "A split-mouth randomized clinical trial with 62 participants compared in-office bleaching gel applied immediately after mixing with gel stored for 72 hours after mixing. The two protocols showed equivalent whitening results, and sensitivity and gingival irritation did not differ between them. Participants' esthetic self-perception and oral health-related quality of life improved after treatment in both arms.",
+  "why": "If the findings hold, dentists using attachable-syringe peroxide systems could mix gel ahead of time without losing whitening performance or increasing sensitivity, which may reduce material waste."
+ },
+ {
+  "id": "d79e91cfab7b",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43186365/",
+  "source": "J Dent",
+  "published": "2026-12-15T14:08:04.279278+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "research",
+  "headline": "Advanced meta-analysis models outperform common methods for binary oral health outcomes",
+  "summary": "Researchers re-analyzed 63 oral health meta-analyses with binary outcomes from systematic reviews published 2021 to 2024, comparing commonly used random-effects approaches with more advanced models. Unconditional logistic regression gave results close to the common methods but slightly more precise, while the conditional binomial-normal model made 14 significant results non-significant. None of the approaches gave plausible summaries when sensitive or extreme studies dominated, and 63.5% of the meta-analyses included at least one such study.",
+  "why": "Dentists reading systematic reviews should be cautious about pooled results from common methods, since they may produce misleading conclusions when studies are small or have extreme event rates."
+ },
+ {
+  "id": "a6aeec769592",
+  "url": "https://www.dentistrytoday.com/dexis-receives-fda-clearance-for-panoramic-ai-findings/",
+  "source": "Dentistry Today",
+  "published": "2026-12-15T12:20:05+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "tech",
+  "headline": "DEXIS Gains FDA Clearance for AI Panoramic Findings in DTX Studio",
+  "summary": "DEXIS announced FDA 510(k) clearance for its Panoramic AI Findings feature in DTX Studio. The AI tool segments anatomical structures, identifies and numbers teeth, detects landmarks such as the mandibular nerves, and classifies existing restorations on panoramic images. It is slated for release in the next DTX Studio Clinic update in early 2027, and can also generate a 2D panoramic image from a CBCT scan for AI analysis.",
+  "why": ""
+ },
+ {
+  "id": "08d1663e3709",
+  "url": "https://www.dentistrytoday.com/angel-receives-fda-clearance-for-superelastic-aligner-material/",
+  "source": "Dentistry Today",
+  "published": "2026-12-15T12:12:00+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "products",
+  "headline": "Angel Gains FDA 510(k) Clearance for SuperElastic MC-SE Aligner Material",
+  "summary": "Angelalign Technology announced that the FDA has granted 510(k) clearance for its new tri-layer clear aligner material, SuperElastic (MC-SE), allowing it to be supplied to U.S. orthodontists. The material, developed over seven years and first unveiled in November, adds a medical-grade polyamide layer intended to give more strength and toughness than conventional PETG-based materials. The clearance builds on the FDA clearance the original Angel Align System received in January 2018.",
+  "why": ""
+ },
+ {
+  "id": "c7c06a8d270d",
+  "url": "https://www.dentistrytoday.com/sage-dental-launches-spanish-language-website/",
+  "source": "Dentistry Today",
+  "published": "2026-12-15T12:10:45+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "business",
+  "headline": "Sage Dental Launches Spanish-Language Website for Patients",
+  "summary": "Sage Dental has launched a Spanish-language website where patients can explore services, learn about providers, find nearby offices, and request appointments in Spanish. The site adds to the company's existing Spanish-speaking call center staff and bilingual dental team members at participating locations. Sage Dental also offers free language assistance, including qualified interpreters by phone or video and written information in other languages.",
+  "why": "Practices serving Spanish-speaking communities may see how larger dental groups are using language access and bilingual staffing to make it easier for patients to schedule and understand their care."
+ },
+ {
+  "id": "d32e4d31584c",
+  "hidden": true,
+  "added": "2026-12-15T14:08:04.279278+00:00"
+ },
+ {
+  "id": "0782ec9b90a4",
+  "url": "https://www.dentistrytoday.com/henry-schein-to-participate-in-2027-j-p-morgan-conference/",
+  "source": "Dentistry Today",
+  "published": "2026-12-15T01:31:00+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "events",
+  "headline": "Henry Schein to Present at 2027 J.P. Morgan Healthcare Investor Conference",
+  "summary": "Henry Schein's CEO Fred Lowery and CFO Emmanuel Caprais will present at J.P. Morgan's Healthcare Investor Conference on January 12, 2027, in San Francisco. The presentation will be webcast live, with replays posted on the company's website afterward.",
+  "why": "The announcement is a corporate investor event with no direct clinical impact, though it offers a view into the strategy and finances of a major dental supplier that many practices rely on."
+ },
+ {
+  "id": "c9fed9992ddf",
+  "url": "https://orthodonticproductsonline.com/treatment-products/aligners/angelalign-fda-clearance-superelastic-aligner-material/",
+  "source": "Orthodontic Products",
+  "published": "2026-12-14T20:13:28+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "products",
+  "headline": "Angelalign Gets FDA 510(k) Clearance for SuperElastic Tri-Layer Aligner Material",
+  "summary": "Angelalign Technology has received FDA 510(k) clearance for SuperElastic (MC-SE), its tri-layer clear aligner material, allowing it to supply the material to US orthodontists. The three-layer design includes a medical-grade polyamide layer meant to add strength and toughness beyond PETG-based materials. The company says the material is aimed at complex cases, citing continuous force, better elastic recovery, and shape retention in its testing.",
+  "why": ""
+ },
+ {
+  "id": "1f2a1f28ed64",
+  "url": "https://orthodonticproductsonline.com/practice-products/imaging/radiography/sota-cloud-launches-smart-detect-ai-dental-xray-analysis/",
+  "source": "Orthodontic Products",
+  "published": "2026-12-14T19:54:27+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "products",
+  "headline": "SOTA Cloud launches Smart Detect AI for dental X-ray pathology detection",
+  "summary": "SOTA Cloud has launched Smart Detect, an FDA-cleared AI software that flags pathology in dental images. It is built into the SOTA Cloud imaging platform so images can be analyzed without opening a separate application, and it identifies caries, calculus, bone levels, periapical radiolucency, defective restoration margins, existing restorations, and tooth structures. It costs $99 per month as an add-on for current SOTA Cloud subscribers, or $149 per month as a standalone product for practices using third-party imaging systems.",
+  "why": "Practices already on SOTA Cloud can add AI image analysis inside their existing workflow, and those using other imaging systems have a separate, higher-priced option to evaluate."
+ },
+ {
+  "id": "51fa23b0fd77",
+  "url": "https://www.dentistrytoday.com/progress-not-perfection-dr-jacob-dent-on-desensitization-sensory-friendly-care-and-restorative-shortcuts-for-special-needs-patients/",
+  "source": "Dentistry Today",
+  "published": "2026-12-14T06:12:34+00:00",
+  "added": "2026-12-15T14:08:04.279278+00:00",
+  "category": "clinical",
+  "headline": "Dr. Jacob Dent on desensitization and sensory-friendly care for special needs patients",
+  "summary": "In a Dentistry Today TV interview with Dr. Paul Feuerstein, Dr. Jacob Dent described treating patients with intellectual and developmental disabilities and dental anxiety, often without sedation. He said his interest grew from raising a son on the autism spectrum and that desensitization helps many anxious patients. He also raised concerns about adults with IDD losing Medicaid benefits at age 21.",
+  "why": "Dentists may see the value of caregiver training and a sensory-first approach as a way to reduce sedation needs for anxious and IDD patients, though the excerpt is cut off before the specific restorative techniques are described."
  }
 ]
