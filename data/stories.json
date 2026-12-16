@@ -1,38 +1,5 @@
 [
  {
-  "id": "4f57751910cc",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43035141/",
-  "source": "J Dent",
-  "published": "2026-11-16T05:43:28.640202+00:00",
-  "added": "2026-11-16T05:43:28.640202+00:00",
-  "category": "research",
-  "headline": "Dynamic computer-guided implant surgery shows high accuracy in edentulous private-practice patients",
-  "summary": "A retrospective cohort study of 107 fully edentulous patients (500 implants) treated with dynamic computer-assisted implant surgery in a private practice between June 2020 and September 2025 compared planned and actual implant positions using superimposed CBCT scans. Mean angular deviation was 1.87°, with platform and apex deviations of about 1.06 mm and 1.07 mm. Older age, maxillary location, anterior region, post-extraction sites, and pterygoid implants were associated with greater deviation.",
-  "why": "It supports dynamic navigation as a reliable option for fully edentulous cases in general practice, and flags maxillary, anterior, post-extraction, and pterygoid sites as areas needing closer planning attention."
- },
- {
-  "id": "0275b2f962b2",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43035140/",
-  "source": "J Dent",
-  "published": "2026-11-16T05:43:28.640202+00:00",
-  "added": "2026-11-16T05:43:28.640202+00:00",
-  "category": "research",
-  "headline": "Multimodal AI models show uneven skill reading dental radiographs",
-  "summary": "Researchers tested six general-purpose multimodal large language models and two clinicians on 27 radiograph interpretation tasks covering periapical, panoramic, and lateral cephalometric images. The models did relatively well on some visually obvious findings, such as root fillings and restorations, but struggled with low-contrast findings, spatial localization, and prediction or decision-making tasks. Only 6 of the 27 tasks showed significant differences between models, and no model showed a broad advantage.",
-  "why": "These results suggest general-purpose AI image tools are not yet reliable for dental radiograph interpretation without clinician oversight, and the error types identified (false positives from artifacts, missed low-contrast lesions, localization mistakes) are worth keeping in mind when evaluating any AI diagnostic aid."
- },
- {
-  "id": "cb5347115f74",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43035139/",
-  "source": "J Dent",
-  "published": "2026-11-16T05:43:28.640202+00:00",
-  "added": "2026-11-16T05:43:28.640202+00:00",
-  "category": "research",
-  "headline": "Meta-analysis finds AI-assisted restoration design inconclusive versus conventional CAD",
-  "summary": "A systematic review and meta-analysis compared AI-assisted and conventional CAD software for designing dental restorations, covering 28 eligible studies, 10 of which were pooled. The pooled design time difference was not statistically significant, and accuracy results showed high heterogeneity. Evidence was mostly from in vitro studies, and the authors judged it inconclusive on restoration quality, though AI designs were generally clinically acceptable with technician refinement still helpful.",
-  "why": "AI design tools may save some design time, but the evidence does not yet show they match conventional CAD in fit or morphology, so clinicians should still plan on technician review of AI-generated restorations."
- },
- {
   "id": "610eff00278c",
   "url": "https://www.dental-tribune.com/news/hantavirus-infections-review-examines-oral-signs-and-risks-for-dental-practice/",
   "source": "Articles – Dental Tribune",
@@ -6058,5 +6025,175 @@
   "headline": "Dr. Jacob Dent on desensitization and sensory-friendly care for special needs patients",
   "summary": "In a Dentistry Today TV interview with Dr. Paul Feuerstein, Dr. Jacob Dent described treating patients with intellectual and developmental disabilities and dental anxiety, often without sedation. He said his interest grew from raising a son on the autism spectrum and that desensitization helps many anxious patients. He also raised concerns about adults with IDD losing Medicaid benefits at age 21.",
   "why": "Dentists may see the value of caregiver training and a sensory-first approach as a way to reduce sedation needs for anxious and IDD patients, though the excerpt is cut off before the specific restorative techniques are described."
+ },
+ {
+  "id": "a4ce8e5265a9",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43192797/",
+  "source": "J Dent",
+  "published": "2026-12-16T07:01:30.556676+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "research",
+  "headline": "Scoping review maps evidence on the Dahl concept in restorative dentistry",
+  "summary": "A scoping review searched PubMed, Scopus and Web of Science through July 2026 for studies of the Dahl concept, which creates restorative space with an additive appliance approach. It included 19 publications covering 14 independent primary cohorts (N = 683) and five secondary reports, mostly focused on anterior tooth surface loss and creating interocclusal space for adhesive restorations. The authors describe outcomes as generally favourable, with complications mainly technical or maintenance-related, but note that heterogeneity limits comparison and call for multicentre prospective studies.",
+  "why": "For clinicians managing localised tooth wear or limited restorative clearance, the Dahl concept may offer a conservative alternative to aggressive tooth preparation, though success depends on planning for ongoing technical maintenance and the evidence base is still limited."
+ },
+ {
+  "id": "2a1bac5a74d4",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43192796/",
+  "source": "J Dent",
+  "published": "2026-12-16T07:01:30.556676+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "research",
+  "headline": "Intraoral scanner accuracy in post spaces varies by scanner and preparation shape",
+  "summary": "An in vitro study compared five intraoral scanners (Primescan, Medit i900, Trios 4, Trios 5, Emerald S) in scanning maxillary anterior post spaces prepared in 16 combinations of entrance width and depth. Against micro-CT reference models, Primescan generally showed the lowest deviations, while Medit i900 and Emerald S showed higher deviations in some geometries. All scanners captured the apex of 6-mm-deep spaces, but at the narrowest, deepest geometry only Primescan captured the full preparation.",
+  "why": "When making digital post-space impressions, scanner choice and preparation geometry both affect whether the full post space is captured, so completeness should be checked before fabricating a post-and-core; the study did not assess restoration fit."
+ },
+ {
+  "id": "5dada6fee4be",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43193244/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-16T07:01:30.556676+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "research",
+  "headline": "Infrared spectroscopy with machine learning distinguishes ameloblastoma from odontogenic keratocyst",
+  "summary": "Researchers tested whether ATR-FT-IR spectroscopy combined with machine learning could tell apart ameloblastoma and odontogenic keratocyst, two lesions that look similar clinically and radiologically. Using archived paraffin-embedded tissue sections from 25 OKC and 24 AB cases, the tissues showed significant differences in lipid, protein, nucleic acid and carbohydrate content. The SVM model reached 100% accuracy and the kNN model 95.92%, and the authors suggest the method could serve as a rapid, noninvasive, objective aid supporting histopathology.",
+  "why": "Although this is an early retrospective study, it points toward a possible future adjunct tool to support pathologists in separating two lesions that are hard to tell apart by appearance, but it is not yet a replacement for histopathology."
+ },
+ {
+  "id": "f5b66ca662f5",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43192958/",
+  "source": "Anesth Prog",
+  "published": "2026-12-16T07:01:30.556676+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "research",
+  "headline": "German survey finds rare serious complications in operator-led oral surgery sedation",
+  "summary": "A national questionnaire of members of the German Association of Oral Surgeons (BDO) covered operator-led minimal and moderate sedation performed in 2024. Of 80,162 documented sedation procedures, four serious complications requiring external assistance were reported, with no significant difference between single- and multiprovider practices. Most sedations were given intravenously, and benzodiazepines were used by 82.3% of practices.",
+  "why": "The findings suggest serious complications are uncommon when trained specialists perform operator-led sedation, though the authors caution that outcome definitions differ across international studies, so comparisons should be made carefully."
+ },
+ {
+  "id": "30d5f780c889",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43192956/",
+  "source": "Anesth Prog",
+  "published": "2026-12-16T07:01:30.556676+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "research",
+  "headline": "Longer pediatric dental procedures under general anesthesia linked to more postoperative complications",
+  "summary": "A study of 244 children (ASA physical status 1 or 2) who had dental procedures under intubated general anesthesia at Ohu University Dental Hospital over five years compared outcomes by procedure length. Cases running longer than 2 hours had significantly higher rates of overall postoperative complications, including fever, lip swelling, lip redness, tongue swelling, and sore throat.",
+  "why": "For dentists who use general anesthesia for pediatric care, the findings support planning treatment to keep procedures under 2 hours where possible, since longer cases were associated with more postoperative problems."
+ },
+ {
+  "id": "f37ccc8376e9",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43192955/",
+  "source": "Anesth Prog",
+  "published": "2026-12-16T07:01:30.556676+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "research",
+  "headline": "Case report: heavy salivation during remimazolam induction for third molar extraction",
+  "summary": "A case report describes a 41-year-old woman having bilateral impacted mandibular third molars removed who developed marked hypersalivation with swallowing-like and hiccup-like movements after remimazolam infusion. The excess saliva overflowed within a minute of losing consciousness, with no signs of reflux, desaturation, or abnormal breath sounds. The drug was stopped, anesthesia was deepened with desflurane and rocuronium, suctioning allowed nasotracheal intubation, and the recovery was uneventful.",
+  "why": "Dentists referring patients for sedation or general anesthesia for oral surgery should know that remimazolam may cause sudden hypersalivation, so suction should be ready and anesthesia teams should be alerted."
+ },
+ {
+  "id": "08954139aa76",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43192954/",
+  "source": "Anesth Prog",
+  "published": "2026-12-16T07:01:30.556676+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "research",
+  "headline": "Case report: individualized VTE prevention enables IV sedation in high-risk patient",
+  "summary": "A case report describes a 76-year-old woman with congenital protein S deficiency and a prior pulmonary thromboembolism who underwent implant removal and tooth extraction under IV moderate sedation. Because no clear guidelines exist for preventing venous thromboembolism during IV sedation, the team classified her as high risk and continued warfarin with early mobilization. She was mobilized two hours after surgery, had no complications, and was discharged on postoperative day 2 without developing VTE.",
+  "why": "For dentists treating patients with clotting disorders or prior thromboembolism, the report suggests that individualized anticoagulation and early mobilization can support safe sedation, though it is a single case and not a formal guideline."
+ },
+ {
+  "id": "c35cb66a2234",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43192925/",
+  "source": "Anesth Prog",
+  "published": "2026-12-16T07:01:30.556676+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "research",
+  "headline": "Paracetamol and etoricoxib perform similarly for pain after fixed orthodontic treatment",
+  "summary": "A randomized study of patients aged 13 to 28 in fixed orthodontic treatment compared paracetamol (500 mg) with etoricoxib (60 mg) taken for 3 to 4 days after appliance procedures. Both drugs significantly reduced pain perception, with no significant difference between groups, and both also lowered dental anxiety and pain catastrophizing. Salivary β-endorphin showed a nonsignificant rise in the paracetamol group, and the authors call for more research on that marker.",
+  "why": "For orthodontic patients, paracetamol appears to be a comparably effective option to etoricoxib for post-adjustment pain, though the excerpt gives no details on dosing protocols or safety beyond what is stated."
+ },
+ {
+  "id": "abe2fa074ebc",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43192923/",
+  "source": "Anesth Prog",
+  "published": "2026-12-16T07:01:30.556676+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "research",
+  "headline": "Case report: anesthesia management for jaw surgery in a patient with severe aortic stenosis",
+  "summary": "A case report describes an 80-year-old woman with severe aortic stenosis who underwent right maxillary sequestrectomy for medication-related osteonecrosis of the jaw before her planned transcatheter aortic valve implantation. Surgery was done first because MRONJ raises the risk of infective endocarditis. Under general anesthesia with continuous vasopressor support, a combination of remifentanil and remimazolam kept her hemodynamics stable, and she recovered and went home.",
+  "why": ""
+ },
+ {
+  "id": "8d16f966a5ff",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43192922/",
+  "source": "Anesth Prog",
+  "published": "2026-12-16T07:01:30.556676+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "research",
+  "headline": "Multiple intubation attempts predict anesthesia complications in nasotracheal intubation",
+  "summary": "A retrospective cohort study of 480 nasotracheal intubations for dentistry and oral and maxillofacial surgery, performed in one health system from October 2019 to April 2024, found a documented anesthesia complication rate of 5.42%, with epistaxis making up 3.13%. Multiple intubation attempts were the strongest predictor of both complications and epistaxis, remaining significant after Bonferroni correction. Higher ASA status was associated with complications in bivariate analysis but was not significant after correction.",
+  "why": "Repeated intubation attempts appear to raise the risk of complications and nosebleeds, so careful first-attempt technique and attention to nasal preparation may matter for patients undergoing nasal intubation for dental or oral surgery."
+ },
+ {
+  "id": "5a17b5975160",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43192918/",
+  "source": "Anesth Prog",
+  "published": "2026-12-16T07:01:30.556676+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "research",
+  "headline": "Pre-induction bite block helps airway management in masticatory muscle tendon-aponeurosis hyperplasia",
+  "summary": "A case report describes a 61-year-old woman with bilateral masticatory muscle tendon-aponeurosis hyperplasia, a rare condition causing structural trismus that does not improve with muscle relaxants. A bite block placed before induction kept her mouth open during general anesthesia, allowing nasal intubation with a McGRATH MAC video laryngoscope. Her mouth opening decreased immediately when the block was removed.",
+  "why": "For dentists treating patients with severe trismus, the report suggests a simple, noninvasive bite block can help anesthesia teams secure the airway during procedures such as aponeurectomy and coronoidectomy."
+ },
+ {
+  "id": "c72217446f48",
+  "url": "https://orthodonticproductsonline.com/practice-management/staff-issues/new-hire-training-plan-orthodontic-practices/",
+  "source": "Orthodontic Products",
+  "published": "2026-12-15T23:02:51+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "business",
+  "headline": "Early Training Plans Often Matter More Than the New Hire in Turnover",
+  "summary": "An orthodontic practice consultant argues that when new team members leave within months, owners should first ask whether they gave the hire a fair chance to succeed. She cites a Gallup estimate that replacing a frontline employee costs about 40% of salary, and notes that the empty seat burdens remaining staff. She points to a podcast discussion urging digital training tools, ongoing feedback instead of annual reviews, and visible growth paths.",
+  "why": "Dentists and office managers who lose new hires early face direct costs and added strain on strong staff, so a structured first-90-day training plan may reduce turnover."
+ },
+ {
+  "id": "a5e717ab78ea",
+  "url": "https://orthodonticproductsonline.com/practice-products/software/imaging-software/dexis-earns-fda-clearance-for-panoramic-ai-features-in-dtx-studio-clinic/",
+  "source": "Orthodontic Products",
+  "published": "2026-12-15T22:34:54+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "tech",
+  "headline": "DEXIS Gains FDA Clearance for AI Panoramic Analysis in DTX Studio Clinic",
+  "summary": "DEXIS has received FDA 510(k) clearance for Panoramic AI Findings, an AI tool in its DTX Studio software that analyzes 2D panoramic images to segment anatomy, number and identify teeth, detect landmarks such as the mandibular nerves, and classify existing restorations and treatments. The company says the feature will reach users in the next DTX Studio Clinic update in early 2027, and that clinicians can generate a 2D panoramic image from a CBCT scan and run the analysis on it.",
+  "why": ""
+ },
+ {
+  "id": "3701784c6dbc",
+  "url": "https://www.dentistrytoday.com/addent-unveils-vac-tak-veneer-placement-instrument/",
+  "source": "Dentistry Today",
+  "published": "2026-12-15T20:18:00+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "products",
+  "headline": "AdDent Launches Vac-Tak Instrument for Placing Veneers",
+  "summary": "AdDent, Inc. has introduced Vac-Tak, a veneer placement instrument with an ergonomic handle for holding upper and lower porcelain or composite veneers. It uses translucent suction tips to pick up, place and tack cure veneers, with autoclavable tips for maxillary and mandibular teeth and a tip that fits a Microlux Transilluminator light guide. The reusable silicone tips and autoclavable handle are highlighted as key features.",
+  "why": "A single instrument that both holds and tack cures veneers, with autoclavable and reusable parts, could streamline veneer cementation chairside and simplify instrument reprocessing."
+ },
+ {
+  "id": "c6204cce8b92",
+  "hidden": true,
+  "added": "2026-12-16T07:01:30.556676+00:00"
+ },
+ {
+  "id": "645bdd830065",
+  "url": "https://www.dentistrytoday.com/dugoni-dental-symposium-opens-to-all-dental-professionals/",
+  "source": "Dentistry Today",
+  "published": "2026-12-15T12:32:00+00:00",
+  "added": "2026-12-16T07:01:30.556676+00:00",
+  "category": "events",
+  "headline": "Dugoni Dental Symposium Opens to All Dental Professionals in 2027",
+  "summary": "The Dugoni Dental Symposium, the flagship continuing education event of the University of the Pacific Arthur A. Dugoni School of Dentistry Alumni Association, will be held January 29-30, 2027, at the Fairmont San Francisco. For the first time, it is open to all dental professionals, with advance registration running through January 4, 2027. The event is expected to draw more than 1,000 attendees, with nearly 20 speakers, 16 CE courses, 45 exhibitors, and up to 12 CE units.",
+  "why": "Dentists, specialists, hygienists, and practice leaders beyond the school's alumni can now attend a large CE event with featured lectureships and courses, and the registration deadline is January 4, 2027."
  }
 ]
