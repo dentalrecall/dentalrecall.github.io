@@ -1,104 +1,5 @@
 [
  {
-  "id": "365a65ea1872",
-  "url": "https://orthodonticproductsonline.com/treatment-products/aligners/angelalign-previews-six-clinical-innovations-for-2027/",
-  "source": "Orthodontic Products",
-  "published": "2026-11-17T01:40:56+00:00",
-  "added": "2026-11-17T03:07:09.931911+00:00",
-  "category": "products",
-  "headline": "Angelalign Unveils Six Clinical Innovations, Most Slated for 2027",
-  "summary": "Angelalign Technology has announced six clinical innovations for North American doctors, including new aligner materials, a mandibular advancement tool for growth guidance, a DeepBite solution, and iPlan planning software. Most are preannounced for 2027, while the Halo retention system is available now. The SuperElastic (MC-SE) material will be offered pending appropriate registrations.",
-  "why": ""
- },
- {
-  "id": "a9723dde40d1",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43039791/",
-  "source": "Int J Oral Maxillofac Surg",
-  "published": "2026-11-17T05:20:00.971797+00:00",
-  "added": "2026-11-17T05:20:00.971797+00:00",
-  "category": "research",
-  "headline": "Oral microbiota around zirconia implants in reconstructed jaws compared with natural teeth",
-  "summary": "A prospective observational study of 10 patients with vascularized bone flap jaw reconstruction (six fibula, four deep circumflex iliac artery flaps) compared the oral microbiome around zirconia implants with that around natural teeth. Samples were collected at 3, 6 and 12 months after implant surgery. Zirconia implants showed higher relative Streptococcus levels than teeth, and lower relative Actinomyces levels in fibula patients, while Porphyromonas gingivalis and Tannerella forsythia were more prominent around teeth in the fibula group and rose over time. By 12 months, teeth and implants did not show similar prevalence or levels of the target species.",
-  "why": "Early evidence suggests zirconia implants in reconstructed jaws harbor a different peri-implant microbial profile than teeth, which is relevant to planning maintenance and monitoring in these complex cases, though the sample of 10 patients is small."
- },
- {
-  "id": "f79b4808b253",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43039032/",
-  "source": "J Oral Maxillofac Surg",
-  "published": "2026-11-17T05:20:00.971797+00:00",
-  "added": "2026-11-17T05:20:00.971797+00:00",
-  "category": "research",
-  "headline": "Synovectomy margin method may improve intraoperative disc position check in TMJ discopexy",
-  "summary": "A prospective cohort study at a tertiary referral center evaluated an objective intraoperative method for judging disc position during arthroscopic discopexy, using the relationship between the anterior synovectomy margin and the articular eminence instead of roofing evaluation. Across 131 patients (209 joints) treated with the mattress-loop (Yang) technique, every joint was judged reduced intraoperatively, and immediate postoperative MRI confirmed reduction in 207 of 209 joints. The association between the two was statistically significant (P < .001), and the authors describe the concordance as high.",
-  "why": "For surgeons performing arthroscopic TMJ disc repair, this suggests a more objective intraoperative landmark may help confirm disc position than roofing assessment alone, though the study's single-center, cohort design and short-term MRI follow-up limit how far the findings can be generalized."
- },
- {
-  "id": "f359ee7a2fc3",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43039031/",
-  "source": "J Oral Maxillofac Surg",
-  "published": "2026-11-17T05:20:00.971797+00:00",
-  "added": "2026-11-17T05:20:00.971797+00:00",
-  "category": "research",
-  "headline": "Processed nerve allografts show high sensory recovery in trigeminal nerve repairs",
-  "summary": "A systematic review and meta-analysis of eight observational studies (160 subjects, 164 repairs) pooled functional sensory recovery after processed peripheral nerve allograft reconstruction of trigeminal nerves. Recovery occurred in about 89.5% of repairs, with similar rates for inferior alveolar nerve-only studies and mixed inferior alveolar and lingual nerve studies. No graft-related adverse events were reported, but the certainty of evidence was graded as low.",
-  "why": "For clinicians managing inferior alveolar or lingual nerve injuries, this suggests allografts may achieve sensory recovery in most cases, though the low-certainty evidence and lack of comparative or patient-reported outcome data limit firm conclusions."
- },
- {
-  "id": "1e83acd3c939",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43039029/",
-  "source": "J Oral Maxillofac Surg",
-  "published": "2026-11-17T05:20:00.971797+00:00",
-  "added": "2026-11-17T05:20:00.971797+00:00",
-  "category": "research",
-  "headline": "Longer antibiotic prophylaxis after cleft lip/palate surgery linked to no reduction in severe SSI",
-  "summary": "A nationwide Japanese retrospective cohort study of 13,333 cleft lip and/or palate surgery patients compared short-term (≤2 days) and prolonged (≥3 days) postoperative antibiotic prophylaxis. Severe surgical site infection requiring debridement or reoperation was extremely rare, occurring in one patient in the prolonged group. Short-term prophylaxis was associated with a hospital stay about half a day shorter but no difference in hospitalization charges.",
-  "why": ""
- },
- {
-  "id": "9e09857f4451",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43039215/",
-  "source": "J Endod",
-  "published": "2026-11-17T05:20:00.971797+00:00",
-  "added": "2026-11-17T05:20:00.971797+00:00",
-  "category": "research",
-  "headline": "Gene expression profiling compares symptomatic irreversible pulpitis with healthy dental pulp",
-  "summary": "Researchers ran RNA sequencing on pulp tissue from patients with symptomatic irreversible pulpitis and from healthy controls having elective root canal treatment, analyzing differentially expressed genes with edgeR. Many inflammatory and angiogenesis-related genes, including IL6, TNF, ANGPT2, and VEGF-A, were upregulated in diseased pulp, while TGF-β1 and TGIF2 were downregulated. The authors suggest these genes could serve as biomarkers of disease activity and targets for future diagnostic and treatment strategies.",
-  "why": ""
- },
- {
-  "id": "05920dd39abf",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43039214/",
-  "source": "J Endod",
-  "published": "2026-11-17T05:20:00.971797+00:00",
-  "added": "2026-11-17T05:20:00.971797+00:00",
-  "category": "research",
-  "headline": "FDA MAUDE reports on endodontic files show reporting patterns, not comparative clinical risk",
-  "summary": "Researchers analysed 2,666 FDA MAUDE adverse-event reports for endodontic files filed from 2015 to 2025, grouping them into heat-treated NiTi, conventional NiTi, and manual hand files. Hand-file reports showed more injury events than heat-treated NiTi reports, but this was driven almost entirely by stainless-steel hand files. The authors conclude MAUDE cannot support alloy-level clinical-risk comparisons, and 87.2% of reports came from Dentsply-affiliated entities.",
-  "why": "Adverse-event databases like MAUDE cannot reliably show whether one file type is riskier than another, so clinicians should not change instrument choice based on these reports alone."
- },
- {
-  "id": "59509bd1436e",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43039801/",
-  "source": "Dent Mater",
-  "published": "2026-11-17T05:20:00.971797+00:00",
-  "added": "2026-11-17T05:20:00.971797+00:00",
-  "category": "research",
-  "headline": "Bioactive glass hydrogels show promise in protecting enamel and dentin from erosion",
-  "summary": "Researchers built bio-adhesive hydrogels containing bioactive glass nanoparticles in sodium carboxymethyl cellulose or carbomer and tested them against erosion of enamel and dentin. The hydrogels stayed colloidally stable, were non-cytotoxic, and cut surface loss by about 80% compared with deionized water, with protective layers forming on the tooth surface. Collagen preservation in dentin was comparable to chlorhexidine, and molecular simulations suggested the carboxymethyl cellulose version binds collagen more strongly.",
-  "why": "This laboratory study suggests a bioactive glass hydrogel could give longer-lasting erosion protection than a rinse-off suspension, but it has not been tested clinically, so it does not change current practice yet."
- },
- {
-  "id": "385bc89a5e26",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43039211/",
-  "source": "J Dent",
-  "published": "2026-11-17T05:20:00.971797+00:00",
-  "added": "2026-11-17T05:20:00.971797+00:00",
-  "category": "research",
-  "headline": "Smartphone 3D reconstruction of dental models less accurate than dental scanners",
-  "summary": "Researchers benchmarked a sparse-view smartphone workflow for digitising dental models against an intraoral scanner and an extraoral scanner, using coordinate measuring machine measurements as the reference under the ISO 20896-1:2019 protocol. Images captured with an iPhone 15 Pro were reconstructed using 3D Gaussian Splatting and Neural Surface Reconstruction. The intraoral scanner was the most accurate, followed by the extraoral scanner, while the smartphone methods showed deviations of roughly 200 to 300 µm.",
-  "why": "Smartphone-based reconstruction is not yet precise enough for high-precision prosthodontic work such as crowns and inlays, so dedicated scanners remain the standard, though the approach may suit less demanding clinical or teaching uses."
- },
- {
   "id": "ea4eae92f015",
   "url": "https://www.dental-tribune.com/news/beyond-dental-applications-why-broader-am-insights-matter/",
   "source": "Articles – Dental Tribune",
@@ -6300,5 +6201,181 @@
   "headline": "Alien Milling cuts zirconia list prices and launches year-end volume discounts",
   "summary": "Alien Milling Technologies is lowering its zirconia list prices and replacing its Buy 3, Get 1 Free promotion with tiered volume discounts. Discounts apply to mixed materials, shades, and sizes within a single order, and 98 mm zirconia discs ship free. The year-end savings event runs until December 31, 2026.",
   "why": ""
+ },
+ {
+  "id": "2d1d267d9244",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43199281/",
+  "source": "Int J Oral Maxillofac Surg",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "Cadaver study maps soft-tissue attachments in front of the TMJ disc",
+  "summary": "Researchers examined 46 temporomandibular joints from Japanese cadavers using macroscopic dissection and histology to study the soft tissues anterior to the articular disc. In every specimen they found a fibroadipose tissue region in front of the disc, which was continuous with the disc's anterior portion through the capsule. The attachment pattern varied by region: laterally, capsulodiscal tissue attached to the condyle and blended with the masseter, zygomaticomandibularis and temporalis muscles, while medially the lateral pterygoid muscle inserted directly into the condyle and also into the disc.",
+  "why": "The findings give anatomical detail on how the anterior disc region is organized, which may inform future biomechanical and clinical understanding of TMJ structure, though it is a cadaver study with no direct treatment implications yet."
+ },
+ {
+  "id": "7fa0e9d83f17",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43199279/",
+  "source": "Int J Oral Maxillofac Surg",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "Medial arthroplasty keeps condyle in pediatric unilateral TMJ ankylosis case",
+  "summary": "This case report describes a nine-year-old boy with left unilateral temporomandibular joint ankylosis in which fusion was limited to the medial joint compartment, leaving the lateral condylar head and disc intact. Surgeons performed an L-shaped medial arthroplasty that removed the medial bony bridge and coronoid process while preserving the lateral ramal-condylar unit, then placed buccal fat pad interposition. At two-year follow-up, an interincisal opening of 35 mm was maintained with physiotherapy and no clinically apparent progression of facial asymmetry was noted.",
+  "why": "It suggests that in select pediatric cases with partial fusion, preserving the condylar growth center may avoid early reconstruction and limit later facial asymmetry, though this is a single case report."
+ },
+ {
+  "id": "f86fec7745ab",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43199280/",
+  "source": "Int J Oral Maxillofac Surg",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "Radical surgery outperforms conservative surgery for ameloblastoma recurrence in Japanese cohort",
+  "summary": "A multicenter retrospective study of 136 Japanese patients treated at three institutions between 2009 and 2023 compared recurrence-free survival after conservative versus radical surgery for ameloblastoma. Ten recurrences were recorded, and 5- and 10-year recurrence-free survival was higher after radical surgery (96.9%) than after conservative surgery (85.6% and 74.9%, respectively). Conservative surgery was independently associated with a higher recurrence risk, and no recurrences occurred in the marginal-only, segmental-only, luminal, or intraluminal unicystic groups, while both mural unicystic recurrences followed conservative surgery.",
+  "why": "For ameloblastoma, the findings suggest that surgical extent should be matched to tumor type, with mural unicystic lesions possibly needing more aggressive treatment, while conservative approaches may remain reasonable for luminal and intraluminal unicystic cases."
+ },
+ {
+  "id": "157c8b32cf72",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187033/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "Combined sinus lift and ridge widening in posterior maxilla shows bone gain in case series",
+  "summary": "This report describes a single surgical technique that pairs a maxillary sinus lift with alveolar ridge width augmentation, using a resorbable collagen membrane and a particulate xenograft. It covered 13 surgical sites in 10 patients, with average ridge width gain of 3.57 mm and average sinus height gain of 10.25 mm. All implants placed in the grafted areas met the study's success criteria after one year of prosthetic loading.",
+  "why": "For patients with combined vertical and horizontal bone loss in the posterior upper jaw, this approach may offer an alternative to multiple grafting procedures or autogenous block grafts, though the small sample size limits how far the results can be generalized."
+ },
+ {
+  "id": "c94b18dc2af5",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43192902/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "Endoscopic-assisted microincision technique for zygomatic arch fractures shows promise in four patients",
+  "summary": "A technical report in the Journal of Oral and Maxillofacial Surgery describes a modified endoscopic-assisted approach that reduces comminuted zygomatic arch fractures through a temporal hairline incision of 20 mm or less, with selective titanium fixation. In a case series of four patients, all achieved anatomical reduction, with good mouth opening, complete eyelid closure, and bilateral zygomatic symmetry within 2 mm at short-term follow-up. No complications were reported, and the authors describe the results as preliminary and in need of larger, longer studies.",
+  "why": "This suggests a possible minimally invasive, low-visibility option for managing zygomatic arch fractures, though the evidence is limited to four patients with short follow-up."
+ },
+ {
+  "id": "a5db57491620",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43198735/",
+  "source": "J Endod",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "Residual tooth volume predicts survival of root-canal-treated posterior teeth with CAD/CAM restorations",
+  "summary": "A six-year longitudinal study followed 124 endodontically treated posterior teeth in 99 patients, restored with partial onlays or full crowns made from a nanohybrid ceramic-resin CAD/CAM material. Residual tooth volume was measured from intraoral digital scans and linked to restoration and tooth survival using Kaplan-Meier and logistic regression analyses. Teeth retaining more than 40% of their volume and at least three coronal walls were strongly associated with better outcomes, and the authors suggest intraoral scanner volumetric analysis may be an objective, reproducible way to measure residual tooth volume.",
+  "why": "It offers a possible objective measure for deciding whether a root-canal-treated posterior tooth should get an onlay or a full crown, based on how much tooth structure remains."
+ },
+ {
+  "id": "8a089e5242a8",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172968/",
+  "source": "Angle Orthod",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "Root length loss in intruded maxillary molars driven more by anatomy than appliance type",
+  "summary": "A retrospective study of 36 patients with anterior open bite, aged about 22 on average, examined 216 roots of maxillary first molars intruded over six months. Patients were treated with either TAD-supported fixed appliances or clear aligners, and cone-beam CT was used to measure root length, inclination, and root-sinus proximity before and after treatment. Before statistical adjustment, clear aligners produced less root length change than fixed appliances, but after adjustment the results were attributed mainly to anatomical factors rather than appliance type or movement variables.",
+  "why": "Clinicians planning molar intrusion for open-bite correction may find that individual root and sinus anatomy matters more for root length change than whether fixed appliances or aligners are chosen."
+ },
+ {
+  "id": "9b3cee38c723",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172962/",
+  "source": "Angle Orthod",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "Patient-perceived treatment need and quality of life predict clear aligner compliance in youth",
+  "summary": "This study of children and adolescents aged 8 to 17 in clear aligner treatment examined how treatment motivation and oral health-related quality of life relate to wear compliance. Appointment adherence scored highest among compliance indicators, while chewie use scored lowest. Greater patient-perceived treatment need and higher quality-of-life scores were linked to better compliance, whereas parent-perceived need was not.",
+  "why": "Orthodontic clinicians may find that asking patients about their own sense of need, and addressing how aligners affect their daily oral health quality of life, could help improve aligner compliance."
+ },
+ {
+  "id": "c2d38575aba3",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172963/",
+  "source": "Angle Orthod",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "Removable polyurethane retainers outperform fixed lingual wire for mandibular alignment after aligners",
+  "summary": "A retrospective private-practice cohort of 87 adult nonextraction patients compared two retention approaches three years after clear aligner treatment: annually renewed nighttime removable polyurethane retainers versus a fixed canine-to-canine lingual wire. Allocation was clinical rather than randomized. The removable group showed significantly less mandibular irregularity at three years, with an adjusted difference of 0.81 mm, and the result held across several statistical methods, though the time-by-group interaction was not statistically significant.",
+  "why": "This suggests removable polyurethane retainers, worn nightly and replaced yearly, may be a credible alternative to bonded lingual wires for keeping lower anterior alignment, though the non-randomized design means prospective confirmation is still needed."
+ },
+ {
+  "id": "f842ca42bdfe",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172940/",
+  "source": "Angle Orthod",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "Maxillary incisor display drives smile attractiveness more than facial pattern",
+  "summary": "Researchers digitally altered frontal photos of one adult woman to show three facial patterns and four levels of upper incisor display, then had 67 orthodontists and 67 laypeople rate smile attractiveness on a five-point scale. Smiles showing 75% or 100% of the maxillary incisors scored highest with both groups, while 25% display scored lowest. Orthodontists gave lower scores than laypeople when incisor exposure was limited, and facial pattern mattered only at 100% display.",
+  "why": "For smile design and orthodontic planning, the amount of upper incisor shown appears to matter more to perceived attractiveness than facial type, and orthodontists may be more critical of limited display than patients are."
+ },
+ {
+  "id": "eb2b42122ce4",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172978/",
+  "source": "Angle Orthod",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "Sleep-disordered breathing and mouth breathing linked to poorer school performance in children",
+  "summary": "A cross-sectional study of 547 pupils aged 7 to 13 in state schools in Santa Maria, Brazil, used questionnaires, dental and speech exams, and structural equation modeling to examine links between malocclusion, sleep-disordered breathing, and school performance. Male sex, older age, lower maternal education, sleep-disordered breathing, and oral or oronasal breathing were directly associated with weaker performance, and not exclusively breastfeeding for the first 6 months also was. The study did not confirm that malocclusion affects children's sleep quality.",
+  "why": "Dentists who screen children may want to watch for mouth breathing and sleep-disordered breathing, since these were tied to poorer school performance, though this study does not establish that malocclusion itself drives sleep problems."
+ },
+ {
+  "id": "472e7c5e8501",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43199308/",
+  "source": "J Prosthet Dent",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "Large language model chatbots show variable accuracy in dental education, review finds",
+  "summary": "A systematic review and meta-analysis of 74 studies assessed how large language model chatbots perform on dental education tasks compared with students, residents, faculty and reference standards. Chatbot accuracy ranged widely from 0% to 100%, and pooled accuracy for GPT-family models on standardized dental knowledge assessments was 75.8%, with very high heterogeneity between studies. The authors concluded that the evidence does not support unsupervised use of chatbots as authoritative educational resources, and that completeness and safety were rarely reported.",
+  "why": "Dental students and residents are already using these chatbots for study, so practices and educators should know that their answers are inconsistent and need supervision before being trusted."
+ },
+ {
+  "id": "52ae87cfb082",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43198880/",
+  "source": "J Dent",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "AI tooth segmentation misses interproximal error hidden by whole-crown metrics",
+  "summary": "An in vitro study compared AI segmentation of intraoral scans, CBCT, and fused scan-CBCT data for six mandibular anterior teeth across four crowding levels, using 20 printed models. Interproximal errors of 0.13-0.19 mm were several times larger than outer-surface errors in intraoral-scan-based workflows, yet they were hidden when whole-crown measurements were used. CBCT-only segmentation showed lower interproximal error in ideal and mildly crowded arches, but this result was sensitive to how the data were clustered, and manual adjustment shifted interproximal contours in the opposite direction.",
+  "why": "Whole-crown accuracy scores can look reassuring while contact-area errors of about 0.1-0.2 mm remain, so clinicians should verify contact-dependent decisions such as interproximal reduction, especially in crowded arches."
+ },
+ {
+  "id": "99cd5e64ab05",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43198879/",
+  "source": "J Dent",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "Financially vulnerable Dutch adults face multiple barriers to dental care",
+  "summary": "A qualitative study in the Netherlands used interviews with people carrying problematic financial debt and with social workers and debt administrators to examine access to oral healthcare. Participants described high out-of-pocket costs, loss of supplementary insurance because of debt, and fear, shame and mistrust that led them to delay care or seek treatment only in emergencies. The sample was small and dominated by professionals from the Amsterdam region, which the authors say may limit how widely the findings apply.",
+  "why": "Dentists treating patients with money problems may see delayed care and emergency-only visits, and the study suggests that clearer cost estimates, coordination with social services, and trust-based communication could help these patients return for treatment."
+ },
+ {
+  "id": "438801635c46",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43198878/",
+  "source": "J Dent",
+  "published": "2026-12-17T07:22:31.134459+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "research",
+  "headline": "Finnish study maps restorations by tooth type in adults aged 30 and older",
+  "summary": "Using clinical exams and questionnaires from the Finnish Health 2011 Survey, researchers examined restored teeth in 1,393 dentate adults aged 30 and older. Participants had an average of 12.6 restored teeth, with counts rising with age, and direct restorations outnumbered prosthetic crowns about 24 to 1. Restorations were concentrated in posterior teeth, while crowns were most common in the maxillary anterior region.",
+  "why": "The age- and tooth-specific restoration patterns can help dentists anticipate restorative needs and plan maintenance care for different age groups."
+ },
+ {
+  "id": "699c2c4bfd12",
+  "url": "https://www.dental-tribune.com/news/ai-in-dental-education-students-are-moving-faster-than-their-curricula/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-17T06:15:39+00:00",
+  "added": "2026-12-17T07:22:31.134459+00:00",
+  "category": "education",
+  "headline": "Dental students may be outpacing AI training in their curricula, researcher warns",
+  "summary": "An interview with Dr Sarima Faith Chinda, a dentist and public health academic at Queen Mary University of London, looks at whether dental education is preparing students to use AI responsibly. Her project drew on a survey of 86 respondents and student focus groups to examine barriers to and enablers of AI literacy and digital inclusion among medical and dental students. The interview also covers the skills needed for clinical AI use and the need for equitable access to AI education.",
+  "why": "Dental schools and training programs may need to review how AI is taught, since students' use of the technology appears to be ahead of formal curricula."
  }
 ]
