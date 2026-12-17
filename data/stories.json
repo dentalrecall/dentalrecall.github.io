@@ -1,16 +1,5 @@
 [
  {
-  "id": "ea4eae92f015",
-  "url": "https://www.dental-tribune.com/news/beyond-dental-applications-why-broader-am-insights-matter/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-17T08:32:26+00:00",
-  "added": "2026-11-17T09:21:51.985636+00:00",
-  "category": "events",
-  "headline": "Formnext 2026 opens in Frankfurt with focus on additive manufacturing",
-  "summary": "Formnext 2026, an additive manufacturing trade event, opens today at Messe Frankfurt and runs until 20 November. The article notes that dental AM is now established, with attention moving toward production efficiency, automation, quality and scalability. It also says Formnext now offers year-round AM information through its Industry Insights platform.",
-  "why": ""
- },
- {
   "id": "a3d6438ed277",
   "url": "https://www.dentistrytoday.com/southern-orthodontic-partners-names-sarah-sharfstein-coo/",
   "source": "Dentistry Today",
@@ -6377,5 +6366,60 @@
   "headline": "Dental students may be outpacing AI training in their curricula, researcher warns",
   "summary": "An interview with Dr Sarima Faith Chinda, a dentist and public health academic at Queen Mary University of London, looks at whether dental education is preparing students to use AI responsibly. Her project drew on a survey of 86 respondents and student focus groups to examine barriers to and enablers of AI literacy and digital inclusion among medical and dental students. The interview also covers the skills needed for clinical AI use and the need for equitable access to AI education.",
   "why": "Dental schools and training programs may need to review how AI is taught, since students' use of the technology appears to be ahead of formal curricula."
+ },
+ {
+  "id": "51a0d2481c7b",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43200201/",
+  "source": "J Dent Res",
+  "published": "2026-12-17T15:10:35.352507+00:00",
+  "added": "2026-12-17T15:10:35.352507+00:00",
+  "category": "research",
+  "headline": "Chimeric salivary gland organoids reveal stromal TNF and NFκB signaling in epithelial cells",
+  "summary": "Researchers built chimeric salivary gland organoids by layering embryonic submandibular stromal cells over postnatal epithelial organoids, creating a model that keeps both stromal and epithelial compartments. Single-cell sequencing and pathway analysis linked TNF-superfamily ligand expression, especially from the macrophage/monocyte-like stromal cells, to TNFα- and NFκB-associated activity in duct and proacinar epithelial populations. Dexamethasone reduced inflammatory gene expression and raised some acinar-associated markers, while BAY11-7082 caused related but generally weaker changes.",
+  "why": "This is early laboratory work on salivary gland biology; it does not change clinical care now, but it offers a possible model for studying inflammatory signaling relevant to conditions like Sjögren disease and radiation injury, which the authors say still need disease-specific validation."
+ },
+ {
+  "id": "c7e9f8e15f81",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43200199/",
+  "source": "J Dent Res",
+  "published": "2026-12-17T15:10:35.352507+00:00",
+  "added": "2026-12-17T15:10:35.352507+00:00",
+  "category": "research",
+  "headline": "Periodontal tissues may have evolved far earlier than mammals, review finds",
+  "summary": "A review of fossil and modern reptile histology and molecular data challenges the view that cementum, periodontal ligament, and alveolar bone are unique to mammals. The authors argue these tissues appeared in a common ancestor of reptiles, mammals, and their extinct relatives, and that the periodontium is an adaptable system with diverse mineralization mechanisms. They call for evolutionary periodontology research comparing mammals with nonmammalian vertebrates.",
+  "why": "This evolutionary framing may shift how researchers think about periodontal development, maintenance, and regeneration, though it offers no direct clinical change for practice."
+ },
+ {
+  "id": "57ce2cea6b9c",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43200563/",
+  "source": "Int Endod J",
+  "published": "2026-12-17T15:10:35.352507+00:00",
+  "added": "2026-12-17T15:10:35.352507+00:00",
+  "category": "research",
+  "headline": "Preoperative video plus virtual reality lowers dental anxiety in root canal patients",
+  "summary": "A four-arm randomised clinical trial of 112 adults having single-visit root canal treatment on symptomatic irreversible pulpitis in posterior teeth compared a preoperative informative video alone, the video followed by intraoperative music or virtual reality, and a control group with no video or distraction. Anxiety and pain were measured with the Corah Dental Anxiety Scale and a visual analogue scale, and blood pressure, heart rate and oxygen saturation were tracked. Video plus VR produced lower final anxiety scores than video alone, and both video alone and video plus VR gave lower final pain scores than control, while physiological readings showed no significant differences between groups.",
+  "why": "Simply showing patients an informative video before root canal treatment may reduce pain and anxiety, and adding VR may further ease anxiety, though it did not add a pain benefit beyond video alone."
+ },
+ {
+  "id": "2165d0ba1837",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43200585/",
+  "source": "J Prosthodont",
+  "published": "2026-12-17T15:10:35.352507+00:00",
+  "added": "2026-12-17T15:10:35.352507+00:00",
+  "category": "research",
+  "headline": "Air-abrasion pressure affects bonding to jetted zirconia after aging",
+  "summary": "Researchers tested how alumina air abrasion at different pressures, and two phosphate-containing pretreatment agents, affected the surface and shear bond strength of advanced customized jetting zirconia. Abrasion smoothed away printed striations and increased roughness at the highest pressure, and abrasion reduced bond-strength loss after thermocycling compared with no abrasion. The three tested abrasion pressures did not differ significantly in thermocycled bond strength once multiple comparisons were adjusted.",
+  "why": "For clinicians bonding resin cement to printed zirconia, air abrasion before bonding may help limit bond loss over time, though the study does not identify one best pressure."
+ },
+ {
+  "id": "e2007cae0f0d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43200939/",
+  "source": "J Dent Anesth Pain Med",
+  "published": "2026-12-17T15:10:35.352507+00:00",
+  "added": "2026-12-17T15:10:35.352507+00:00",
+  "category": "research",
+  "headline": "LocaBrake: a decision support system for dental local anesthesia dosing in Japan",
+  "summary": "Researchers describe LocaBrake, a clinical decision support system built for Japanese dental local anesthesia practice, where products combining adrenaline and felypressin are commonly mixed. The system calculates doses for each formulation, aggregates local anesthetic toxicity using the fractional addition rule, and separately tracks the load from each vasoconstrictor. It also includes child-specific interface changes and age restrictions on articaine use. The authors say further usability and clinical validation studies are needed.",
+  "why": "Dentists in Japan who use combined vasoconstrictor anesthetics may eventually have a tool for tracking overdose risk, but the system is not yet validated, so it should not change current dosing practice."
  }
 ]
