@@ -1,10 +1,5 @@
 [
  {
-  "id": "8cdbdc244e40",
-  "hidden": true,
-  "added": "2026-11-18T23:09:32.367169+00:00"
- },
- {
   "id": "30cb03276e73",
   "hidden": true,
   "added": "2026-11-18T23:09:32.367169+00:00"
@@ -6526,5 +6521,16 @@
   "headline": "Why referral volume alone may not reveal your best referral sources",
   "summary": "This Dental Economics article argues that practices need to think carefully about how referrals are measured and quantified. It is presented as a guide to what dentists should know and look for when evaluating referral sources.",
   "why": "Practice owners who rank referral sources only by how many patients they send may be missing which sources actually contribute most to the practice."
+ },
+ {
+  "id": "39db94cf0a1e",
+  "url": "https://orthodonticproductsonline.com/treatment-products/aligners/december-2026-orthodontic-product-news-roundup/",
+  "source": "Orthodontic Products",
+  "published": "2026-12-18T19:46:45+00:00",
+  "added": "2026-12-18T22:09:01.971994+00:00",
+  "category": "products",
+  "headline": "Monthly Roundup Covers New Orthodontic AI Imaging, Aligner Material and X-ray Tools",
+  "summary": "A monthly roundup from Orthodontic Products highlights recent product releases and regulatory milestones. It includes DEXIS receiving FDA 510(k) clearance for panoramic AI features in DTX Studio Clinic, slated for an early 2027 launch, and Angelalign receiving FDA clearance for its SuperElastic tri-layer clear aligner material. It also covers SOTA Cloud's Smart Detect AI software for dental X-ray analysis.",
+  "why": "Orthodontists and general dentists may want to track new AI imaging and clear aligner materials that could change how they analyze radiographs and plan aligner cases."
  }
 ]
