@@ -1,38 +1,5 @@
 [
  {
-  "id": "79bdbed35013",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43046270/",
-  "source": "J Prosthodont",
-  "published": "2026-11-18T11:19:17.543064+00:00",
-  "added": "2026-11-18T11:19:17.543064+00:00",
-  "category": "research",
-  "headline": "Food-simulating liquids alter Martens parameters of heat-cured, milled and printed denture resins",
-  "summary": "An in vitro study compared heat-polymerized, subtractively manufactured (milled) and additively manufactured (printed) denture base resins after immersion in artificial saliva, citric acid or ethanol for 24 and 168 hours at 37°C. Material type, liquid type and time all significantly affected the Martens parameters measured by instrumented indentation. Milled resins showed the highest hardness and indentation modulus, printed resins had the lowest baseline hardness, and ethanol reduced hardness and modulus at 168 hours.",
-  "why": "Suggests that the manufacturing method of a denture base affects how well it resists indentation and that ethanol exposure can degrade heat-cured resins over time, which may matter when choosing materials for denture fabrication."
- },
- {
-  "id": "149aa7d7de09",
-  "url": "https://www.dentistrytoday.com/dandy-names-angela-winegar-head-of-marketing/",
-  "source": "Dentistry Today",
-  "published": "2026-11-18T14:44:30+00:00",
-  "added": "2026-11-18T15:15:56.564644+00:00",
-  "category": "people",
-  "headline": "Dandy Appoints Angela Winegar as Head of Marketing",
-  "summary": "Dandy, a fully digital dental lab, has named Angela Winegar its new Head of Marketing. She joins from Invisible Technologies, where she was Chief Marketing Officer, and previously led growth and fund administration marketing at Carta. Her role includes unifying growth, product marketing, and storytelling across Dandy's U.S. and international markets.",
-  "why": ""
- },
- {
-  "id": "7632c4d9f3c2",
-  "url": "https://www.dentistrytoday.com/straine-expands-to-indiana-with-acquisition-of-indianapolis-dental-practice/",
-  "source": "Dentistry Today",
-  "published": "2026-11-18T14:22:06+00:00",
-  "added": "2026-11-18T15:15:56.564644+00:00",
-  "category": "business",
-  "headline": "Straine Acquires Indianapolis Practice, Entering Indiana as Its 18th State",
-  "summary": "Dentist-owned DSO Straine has acquired Washington Street Dentistry in Indianapolis, led by Dr. Matthew Church. The deal marks Straine's entry into Indiana and brings its national network to 58 practices across 18 states. The practice offers implants, full-arch restorations, Invisalign, sedation, and general, cosmetic, pediatric, and emergency care.",
-  "why": "It signals continued DSO consolidation in the Midwest, and the practice's emphasis on implants and full-arch work shows how acquired practices may be positioned within a larger network."
- },
- {
   "id": "914de8afedc1",
   "url": "https://www.dentistrytoday.com/colgate-palmolive-executives-to-participate-in-fireside-chat/",
   "source": "Dentistry Today",
@@ -6508,5 +6475,38 @@
   "headline": "General anesthesia and sedation for dental care in Rett syndrome patients found safe",
   "summary": "A retrospective chart review at one tertiary medical center examined dental treatment for 12 females with Rett syndrome between 1991 and 2023. Twenty-two procedures were done under general anesthesia and twelve under minimal-to-moderate sedation, with patients averaging 24.9 years old. The only recorded complication was one episode of desaturation during recovery from general anesthesia, which resolved quickly with supplemental oxygen.",
   "why": "For dentists treating patients with Rett syndrome, this suggests that dental work under general anesthesia or moderate sedation can be done safely when performed in a tertiary center with experienced staff, though the study is small and single-center."
+ },
+ {
+  "id": "bf56c3e640d7",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43207246/",
+  "source": "J Dent Res",
+  "published": "2026-12-18T12:58:37.346847+00:00",
+  "added": "2026-12-18T12:58:37.346847+00:00",
+  "category": "research",
+  "headline": "Periodontitis Speeds Skeletal Muscle Aging in Mice, Most Strongly in Middle Age",
+  "summary": "In a mouse study, periodontitis induced by ligature and Porphyromonas gingivalis raised transcriptomic aging scores and predicted biological age in both young and middle-aged males, with a larger effect in the middle-aged group. Affected muscle in middle-aged mice showed fibrosis, impaired nuclear envelope integrity, capillary and satellite cell changes, and higher p16/p21 senescence markers, without overt myofiber atrophy. Single-cell gingival and muscle transcriptomic analyses pointed to TNF-α as a key circulating mediator, and TNF-α neutralization partially reversed several of these muscle aging changes.",
+  "why": "Suggests periodontitis may contribute to age-related muscle decline, particularly in middle-aged patients, though these findings come from mice and do not yet establish the same effect in people."
+ },
+ {
+  "id": "870df4af0ff1",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43207180/",
+  "source": "Clin Oral Implants Res",
+  "published": "2026-12-18T12:58:37.346847+00:00",
+  "added": "2026-12-18T12:58:37.346847+00:00",
+  "category": "research",
+  "headline": "Adding enamel matrix derivative to peri-implantitis surgery shows no clear benefit at 3 years",
+  "summary": "A randomized trial of 40 patients (44 implants) compared reconstructive surgery for peri-implantitis with and without adjunctive enamel matrix derivative (EMD). At 36 months, implant survival was 89.5% in the control group and 100% in the EMD group, and probing depth reductions and other secondary measures did not differ significantly between groups. Both groups improved clinically and radiographically, but treatment success stayed low at about 24% to 26%.",
+  "why": "Surgical reconstruction of peri-implantitis helps patients, but adding EMD did not produce a statistically significant advantage over 3 years, and fewer than third of cases met treatment success criteria, so practitioners should set realistic expectations and emphasize maintenance visits."
+ },
+ {
+  "id": "fc8b33514153",
+  "url": "https://www.dental-tribune.com/news/digital-endodontics-better-planning-can-make-treatment-safer-and-faster-for-patients/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-18T08:59:57+00:00",
+  "added": "2026-12-18T12:58:37.346847+00:00",
+  "category": "clinical",
+  "headline": "Digital tools could improve endodontic treatment planning and workflow",
+  "summary": "An interview with two endodontists, Drs Jon Cowie and Luca Moranzoni, covers how digital technologies can support anatomically driven endodontics. They were speakers at Dentsply Sirona's DS World UK event in Birmingham in October. The discussion focuses on where these tools add clinical value, including case assessment, dentine preservation, restorative planning and patient communication.",
+  "why": "For practices that offer root canal treatment, the piece suggests digital planning may help make endodontic care more efficient and support better communication with patients, though the excerpt gives no specific outcomes."
  }
 ]
