@@ -1,27 +1,5 @@
 [
  {
-  "id": "f71654038fc0",
-  "url": "https://www.dental-tribune.com/news/laser-treatment-may-help-children-recover-faster-after-dental-anaesthesia/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-19T08:23:07+00:00",
-  "added": "2026-11-19T10:25:23.617451+00:00",
-  "category": "research",
-  "headline": "Low-level laser may shorten numbness in children after dental anaesthesia",
-  "summary": "Researchers in India ran a randomised split-mouth clinical trial testing low-level laser therapy on how quickly older children recover from oral numbness after local anaesthesia. The findings add to earlier work in younger children, suggesting photo-biomodulation can shorten the period when children are at risk of accidental soft-tissue injury such as lip or cheek biting.",
-  "why": ""
- },
- {
-  "id": "5c6b39c787f6",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43053639/",
-  "source": "J Prosthodont",
-  "published": "2026-11-19T12:16:10.561637+00:00",
-  "added": "2026-11-19T12:16:10.561637+00:00",
-  "category": "research",
-  "headline": "Narrative review of rotational path removable partial denture design concepts",
-  "summary": "This narrative review and case report covers the rotational path removable partial denture (RPRPD), described as a viable option for restoring esthetics and function in Kennedy Class III and IV partially edentulous patients. It reviews the basic concept's indications, contraindications, advantages and disadvantages, moving from analog to digital workflow. Two clinical cases are described in detail.",
-  "why": "Dentists treating Kennedy Class III or IV partially edentulous patients may find this a reference for considering RPRPD as a treatment option, along with its limits and digital workflow steps."
- },
- {
   "id": "938d2f2cdf4d",
   "url": "https://www.dental-tribune.com/news/researchers-test-ai-for-identifying-those-at-high-risk-of-caries/",
   "source": "Articles – Dental Tribune",
@@ -6516,5 +6494,16 @@
   "headline": "Scoping review finds tooth regeneration promising in animals but unproven in humans",
   "summary": "This scoping review charted 79 studies from 2002 to 2026 on approaches to regenerating teeth, including molecular induction, whole-tooth bioengineering, bio-root replacement, and rescue of retained teeth. Most evidence came from small-animal in vivo models, with only one human pilot, which revitalized existing immature teeth rather than replacing missing ones. The authors conclude that reproducible de novo human tooth replacement remains unproven and that translation requires anatomical control, reproducible manufacturing, and long-term safety and function data.",
   "why": "Patients should not expect lab-grown replacement teeth in routine care; current regenerative options that matter to practice are mainly for saving existing immature teeth, so conventional replacement options still apply."
+ },
+ {
+  "id": "c6713b6dc11c",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212739/",
+  "source": "Int J Paediatr Dent",
+  "published": "2026-12-19T14:18:50.276989+00:00",
+  "added": "2026-12-19T14:18:50.276989+00:00",
+  "category": "research",
+  "headline": "Specific Lactobacilli Species Linked to Early Childhood Caries in Preschoolers",
+  "summary": "A cross-sectional study of 500 children aged 3 to 5 in Shanghai examined which lactobacilli species are associated with early childhood caries (ECC). About 43% of the children had ECC, and those with the disease had higher plaque index scores and higher proportions of L. acidophilus, L. rhamnosus, and L. salivarius than caries-free children. Machine learning models identified L. rhamnosus as the species contributing most to classifying ECC status.",
+  "why": "For dentists, this suggests certain lactobacilli species may be tied to ECC risk in young children, though the cross-sectional design shows association rather than cause and the findings do not yet change caries assessment or treatment."
  }
 ]
