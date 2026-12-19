@@ -1,43 +1,5 @@
 [
  {
-  "id": "30cb03276e73",
-  "hidden": true,
-  "added": "2026-11-18T23:09:32.367169+00:00"
- },
- {
-  "id": "19a006334bd3",
-  "url": "https://www.dentistrytoday.com/exocad-dentalcad/",
-  "source": "Dentistry Today",
-  "published": "2026-11-18T20:57:23+00:00",
-  "added": "2026-11-18T23:09:32.367169+00:00",
-  "category": "products",
-  "headline": "exocad DentalCAD named a 2026 Readers' Choice Top 50 technology product",
-  "summary": "Dentistry Today's 2026 Readers' Choice awards listed exocad DentalCAD among its Top 50 technology products. The CAD software is marketed to dental labs and in-house labs for designing crowns, bridges, veneers, implant work, dentures and other restorations, and it now includes a reworked Implant Module, a split denture workflow and AI-enabled design tools.",
-  "why": ""
- },
- {
-  "id": "9b6ee3386fc4",
-  "url": "https://www.dentistrytoday.com/rodin-chroma-flash/",
-  "source": "Dentistry Today",
-  "published": "2026-11-18T20:57:22+00:00",
-  "added": "2026-11-18T23:09:32.367169+00:00",
-  "category": "products",
-  "headline": "Pac-Dent's Rodin Chroma Flash post-curing system named a 2026 Readers' Choice top product",
-  "summary": "Pac-Dent's Rodin Chroma Flash was selected for Dentistry Today's 2026 Readers' Choice Top 50 Technology Products list. The post-curing system uses xenon flash light across 280–950 nm with material-specific profiles for 3D-printed restorations and appliances, and it needs no external nitrogen supply for validated materials.",
-  "why": ""
- },
- {
-  "id": "3911362139d3",
-  "url": "https://www.dentistrytoday.com/i-max-3d-xpro/",
-  "source": "Dentistry Today",
-  "published": "2026-11-18T20:57:21+00:00",
-  "added": "2026-11-18T23:09:32.367169+00:00",
-  "category": "products",
-  "headline": "Owandy's I-Max 3D XPRO CBCT adds AI segmentation and named a 2026 Readers' Choice pick",
-  "summary": "Owandy Radiology's I-Max 3D XPRO was named to Dentistry Today's 2026 Readers' Choice Top 50 Technology Products. The compact CBCT system uses AI to automatically isolate jaws, individual teeth, the mandibular canal, roots, and fillings, and its imaging chain includes a sensor that raises MTF by 30% and deep-learning noise reduction. It offers 70-µm resolution, fields of view from 5 x 5 to 16 x 11 cm, and a footprint under 10 sq ft, and it will be shown at Booth 3614 at the Greater New York Dental Meeting.",
-  "why": "Automated segmentation and a smaller footprint could speed up 3D treatment planning and case explanations for practices that are considering a CBCT upgrade, though the excerpt is promotional and no independent performance data is given."
- },
- {
   "id": "7ddcbdf6a237",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43051268/",
   "source": "J Oral Maxillofac Surg",
@@ -6532,5 +6494,27 @@
   "headline": "Monthly Roundup Covers New Orthodontic AI Imaging, Aligner Material and X-ray Tools",
   "summary": "A monthly roundup from Orthodontic Products highlights recent product releases and regulatory milestones. It includes DEXIS receiving FDA 510(k) clearance for panoramic AI features in DTX Studio Clinic, slated for an early 2027 launch, and Angelalign receiving FDA clearance for its SuperElastic tri-layer clear aligner material. It also covers SOTA Cloud's Smart Detect AI software for dental X-ray analysis.",
   "why": "Orthodontists and general dentists may want to track new AI imaging and clear aligner materials that could change how they analyze radiographs and plan aligner cases."
+ },
+ {
+  "id": "f98c50eaa180",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43211040/",
+  "source": "J Prosthodont",
+  "published": "2026-12-19T01:23:49.307069+00:00",
+  "added": "2026-12-19T01:23:49.307069+00:00",
+  "category": "research",
+  "headline": "Printing angle and printer choice shift fit accuracy of 3D-printed resin crowns",
+  "summary": "An in vitro study compared two manufacturer-specific 3D printing workflows (Primeprint and SprintRay Pro95S) at four build orientations (0°, 25°, 70°, and 90°) for resin crowns, measuring intaglio surface trueness by RMS deviation. Primeprint kept deviations roughly between 38 and 45 µm across all angles, while SprintRay deviations rose sharply at higher angles, reaching about 127 to 133 µm at 70° and 90°. The two workflows did not differ at 0°, but Primeprint was significantly more accurate at 25°, 70°, and 90°.",
+  "why": "For clinicians ordering or printing resin crowns in-house, the printer, resin, and build angle can meaningfully change internal fit accuracy, so workflow choice and orientation matter for crown quality."
+ },
+ {
+  "id": "cbcf33c26d07",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43210979/",
+  "source": "J Dent Educ",
+  "published": "2026-12-19T01:23:49.307069+00:00",
+  "added": "2026-12-19T01:23:49.307069+00:00",
+  "category": "research",
+  "headline": "Race and LGBTQ+ identity shape dental students' views of school climate and belonging",
+  "summary": "Using 2022 ADEA Climate Survey responses from nearly 4,000 dental and about 2,700 dental hygiene students in the U.S. and Canada, researchers examined how race/ethnicity and LGBTQ+ identity together relate to perceived institutional climate. Climate perceptions differed by racial/ethnic group and between LGBTQ+ and non-LGBTQ+ students, with the widest gaps among American Indian/Indigenous and Black students. The interaction of race/ethnicity and LGBTQ+ identity was significant for sense of belonging, with American Indian and Black LGBTQ+ students reporting lower belonging than their non-LGBTQ+ peers, while Hispanic/Latinx students showed no difference.",
+  "why": "Dental schools may need to look beyond group averages and consider overlapping identities when assessing whether students feel they belong and are safe from harassment and discrimination."
  }
 ]
