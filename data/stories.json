@@ -1,71 +1,5 @@
 [
  {
-  "id": "7ddcbdf6a237",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43051268/",
-  "source": "J Oral Maxillofac Surg",
-  "published": "2026-11-19T06:19:44.506680+00:00",
-  "added": "2026-11-19T06:19:44.506680+00:00",
-  "category": "research",
-  "headline": "FIXED: CAD/CAM tooth-bonded device for intermaxillary fixation in clear aligner orthognathic patients",
-  "summary": "Researchers describe FIXED, a CAD/CAM-designed device that is planned from intraoral scans, 3D-printed in biocompatible resin, and cemented to buccal enamel before surgery to provide anchorage for wires and elastics. The device was used in 3 patients with Class II or Class III malocclusion undergoing orthognathic surgery during clear aligner therapy, one of them with a surgery-first protocol. Intraoperative fixation was achieved as planned in all cases, with no device-related complications during the perioperative period.",
-  "why": ""
- },
- {
-  "id": "64b8c9d60f4c",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43052001/",
-  "source": "Clin Oral Implants Res",
-  "published": "2026-11-19T06:19:44.506680+00:00",
-  "added": "2026-11-19T06:19:44.506680+00:00",
-  "category": "research",
-  "headline": "Intraoral photogrammetry matches conventional impressions for complete-arch implant frameworks in pilot trial",
-  "summary": "A pilot randomized controlled trial compared intraoral photogrammetry (IPG) with conventional impressions for complete-arch implant-supported prostheses, enrolling 26 arches from 17 patients. IPG was non-inferior to conventional impressions for passive fit of the titanium framework, with accuracy values reported as clinically acceptable. Patients rated IPG as more comfortable, less anxiety-provoking and less nauseating, and operators reported fewer disruptions from patient reactions and greater fluency with IPG.",
-  "why": "For complete-arch implant cases, this small pilot suggests digital photogrammetry can be an alternative to conventional impressions without losing framework fit, while improving patient comfort and workflow, though the study is small and limited."
- },
- {
-  "id": "e6d71771e521",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43051137/",
-  "source": "J Clin Periodontol",
-  "published": "2026-11-19T06:19:44.506680+00:00",
-  "added": "2026-11-19T06:19:44.506680+00:00",
-  "category": "research",
-  "headline": "Non-surgical therapy improves narrow and wide intrabony defects in short-term study",
-  "summary": "A retrospective analysis looked at clinical results of non-surgical periodontal therapy in intrabony defects, grouped by narrow or wide radiographic angle. Both groups showed significant clinical improvement at 3 months, with no statistically significant difference in probing depth change or pocket closure between them. Baseline radiographic angle did not affect outcomes, though the short follow-up and lack of wide or deep defects limit generalisation.",
-  "why": "It suggests non-surgical therapy can help certain intrabony defects regardless of angle, but the short follow-up and limited defect types mean surgical decisions for deeper defects should not rely on these findings alone."
- },
- {
-  "id": "6e802b15af6b",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43052161/",
-  "source": "J Prosthet Dent",
-  "published": "2026-11-19T06:19:44.506680+00:00",
-  "added": "2026-11-19T06:19:44.506680+00:00",
-  "category": "research",
-  "headline": "Polishing after speed-sintering gives smoothest zirconia; biofilm levels similar across finishes",
-  "summary": "An in vitro study compared how different finishing protocols affected surface roughness and early Streptococcus mutans biofilm formation on enamel and dentin layers of two multilayer speed-sintered zirconia materials intended for in-office use. Polishing after sintering produced the smoothest surfaces, while glazing increased roughness. Biofilm accumulation was minimal across all groups, with no significant differences by material, layer, or finishing method.",
-  "why": "For in-office milled zirconia restorations, polishing after speed-sintering appears to give the smoothest surface, but the tested finishes did not change early bacterial adhesion, so finishing choice may rest on other factors."
- },
- {
-  "id": "e7f13114dff6",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43051364/",
-  "source": "J Dent",
-  "published": "2026-11-19T06:19:44.506680+00:00",
-  "added": "2026-11-19T06:19:44.506680+00:00",
-  "category": "research",
-  "headline": "Keyless guided implant system showed smaller linear deviations than drill-key system in vitro",
-  "summary": "An in vitro study compared keyless and drill-key static computer-assisted implant systems using Straumann tissue-level implants of two macro-designs in healed ridges and simulated molar extraction sites. The keyless system produced smaller crestal and vertical deviations and higher precision, while both systems showed comparable trueness. Insertion torque was higher with the drill-key system, and healed ridges gave better accuracy and primary stability than extraction sites.",
-  "why": "In this bench model, keyless guidance placed implants closer to the planned position, but accuracy fell in extraction sites, and the stability values should not be assumed to apply clinically."
- },
- {
-  "id": "63c9a2495aa8",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43052116/",
-  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
-  "published": "2026-11-19T06:19:44.506680+00:00",
-  "added": "2026-11-19T06:19:44.506680+00:00",
-  "category": "research",
-  "headline": "Upward-facing interproximal wedge reduces overlap in bitewing radiographs",
-  "summary": "A clinical study of 100 patients compared two commercial image receptor-holding devices with two modified versions whose interproximal wedge faced either upward or downward. Two oral radiologists judged proximal surface overlap on digital images, and questionnaires captured operator perception and patient comfort. The modified device with the upward-facing wedge showed significantly less overlap than the other devices across regions and arches, and the modified devices scored higher for comfort.",
-  "why": "For clinicians taking bitewings, wedge orientation on a receptor-holding device may reduce overlapping proximal surfaces and improve patient comfort, though this is a single study and its findings should be confirmed before changing routine technique."
- },
- {
   "id": "f71654038fc0",
   "url": "https://www.dental-tribune.com/news/laser-treatment-may-help-children-recover-faster-after-dental-anaesthesia/",
   "source": "Articles – Dental Tribune",
@@ -6516,5 +6450,71 @@
   "headline": "Race and LGBTQ+ identity shape dental students' views of school climate and belonging",
   "summary": "Using 2022 ADEA Climate Survey responses from nearly 4,000 dental and about 2,700 dental hygiene students in the U.S. and Canada, researchers examined how race/ethnicity and LGBTQ+ identity together relate to perceived institutional climate. Climate perceptions differed by racial/ethnic group and between LGBTQ+ and non-LGBTQ+ students, with the widest gaps among American Indian/Indigenous and Black students. The interaction of race/ethnicity and LGBTQ+ identity was significant for sense of belonging, with American Indian and Black LGBTQ+ students reporting lower belonging than their non-LGBTQ+ peers, while Hispanic/Latinx students showed no difference.",
   "why": "Dental schools may need to look beyond group averages and consider overlapping identities when assessing whether students feel they belong and are safe from harassment and discrimination."
+ },
+ {
+  "id": "45390eeafebb",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187037/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-19T08:03:22.133060+00:00",
+  "added": "2026-12-19T08:03:22.133060+00:00",
+  "category": "research",
+  "headline": "Higher Postoperative Hemoglobin Linked to Less Skeletal Shift After Jaw Surgery in Thalassemia",
+  "summary": "A retrospective cohort study of 25 patients with β-thalassemia major who had bimaxillary orthognathic surgery between 2014 and 2024 examined how average postoperative hemoglobin related to jaw position changes over 12 months. After adjustment for age, sex, and initial movement size, each 1 g/dL higher mean hemoglobin was associated with smaller absolute horizontal and vertical displacement at Points A and B. Larger initial surgical movements were associated with greater maxillary shifts over the same period.",
+  "why": "For dentists treating patients with thalassemia who need orthognathic surgery, postoperative hemoglobin may be relevant to long-term skeletal stability, though the study is small, observational, and does not prove cause."
+ },
+ {
+  "id": "fa9d2c47ca99",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180210/",
+  "source": "Angle Orthod",
+  "published": "2026-12-19T08:03:22.133060+00:00",
+  "added": "2026-12-19T08:03:22.133060+00:00",
+  "category": "research",
+  "headline": "3D-printed esthetic brackets show slot accuracy comparable or better than ceramic brackets in vitro",
+  "summary": "An in vitro study compared slot height accuracy, symmetry, and slot wall parallelism across 240 esthetic brackets, 80 per group, with a nominal 0.022-inch slot. Measurements were taken from magnified images and checked against DIN 13971-2 tolerance limits. LightForce 3D-printed brackets came closest to nominal slot height with good symmetry and minimal wall divergence, Braces on Demand brackets were slightly oversized with some asymmetry, and 3M Clarity ceramic brackets showed the largest deviations.",
+  "why": "It suggests bracket quality varies noticeably by manufacturer and printing method, which may matter when choosing esthetic brackets, though the findings come from a lab study rather than clinical outcomes."
+ },
+ {
+  "id": "a2d00a7d1c62",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212177/",
+  "source": "J Prosthet Dent",
+  "published": "2026-12-19T08:03:22.133060+00:00",
+  "added": "2026-12-19T08:03:22.133060+00:00",
+  "category": "research",
+  "headline": "Dynamic navigation guides zygomatic implant flap reconstruction after maxillary resection",
+  "summary": "A clinical report describes a zygomatic implant perforated (ZIP) flap reconstruction for a Brown Class IIa maxillary defect. The technique combines a microvascular free flap for soft tissue closure with early loaded zygomatic implants. Dynamic computer-assisted implant surgery guided the placement of two zygomatic implants and one conventional implant, supporting early restoration.",
+  "why": "It shows how real-time guided implant placement can make complex zygomatic implant reconstruction after maxillary resection safer and allow earlier restoration, though this is a single case report."
+ },
+ {
+  "id": "94679e34b593",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212176/",
+  "source": "J Prosthet Dent",
+  "published": "2026-12-19T08:03:22.133060+00:00",
+  "added": "2026-12-19T08:03:22.133060+00:00",
+  "category": "research",
+  "headline": "Fully digital workflow with reverse scan bodies for implant complete-arch prostheses",
+  "summary": "A technique article in the Journal of Prosthetic Dentistry describes a streamlined, fully digital method for making a mandibular complete-arch implant-supported fixed prosthesis. The approach uses reverse scan bodies and requires fewer clinical appointments.",
+  "why": "Dentists restoring full arches with implants may find a digital pathway that cuts the number of chairside visits, though the excerpt gives no outcome data on accuracy or patient results."
+ },
+ {
+  "id": "bfc2e5dae02e",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212175/",
+  "source": "J Prosthet Dent",
+  "published": "2026-12-19T08:03:22.133060+00:00",
+  "added": "2026-12-19T08:03:22.133060+00:00",
+  "category": "research",
+  "headline": "Tracker wand tilt may affect accuracy of true horizontal plane registration",
+  "summary": "An in vitro study examined how the orientation of the tracker wand on an optical jaw tracking system (Modjaw) affects the accuracy of recording the true horizontal plane for transferring a maxillary cast to a virtual articulator. The wand was set with anteroposterior inclinations (perpendicular, anterior, posterior) and mesiodistal inclinations (straight, mesial, distal), and results were compared against a reference scan of a mounted typodont. The excerpt ends before the findings are reported.",
+  "why": "Because the excerpt does not include results, the study's findings are unknown; it does suggest that how the clinician positions the jaw tracker wand may influence the accuracy of virtual articulator mounting, which is worth considering when using such systems."
+ },
+ {
+  "id": "9f429f314331",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212005/",
+  "source": "J Dent",
+  "published": "2026-12-19T08:03:22.133060+00:00",
+  "added": "2026-12-19T08:03:22.133060+00:00",
+  "category": "research",
+  "headline": "Scoping review finds tooth regeneration promising in animals but unproven in humans",
+  "summary": "This scoping review charted 79 studies from 2002 to 2026 on approaches to regenerating teeth, including molecular induction, whole-tooth bioengineering, bio-root replacement, and rescue of retained teeth. Most evidence came from small-animal in vivo models, with only one human pilot, which revitalized existing immature teeth rather than replacing missing ones. The authors conclude that reproducible de novo human tooth replacement remains unproven and that translation requires anatomical control, reproducible manufacturing, and long-term safety and function data.",
+  "why": "Patients should not expect lab-grown replacement teeth in routine care; current regenerative options that matter to practice are mainly for saving existing immature teeth, so conventional replacement options still apply."
  }
 ]
