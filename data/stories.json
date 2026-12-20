@@ -6417,5 +6417,49 @@
   "headline": "Specific Lactobacilli Species Linked to Early Childhood Caries in Preschoolers",
   "summary": "A cross-sectional study of 500 children aged 3 to 5 in Shanghai examined which lactobacilli species are associated with early childhood caries (ECC). About 43% of the children had ECC, and those with the disease had higher plaque index scores and higher proportions of L. acidophilus, L. rhamnosus, and L. salivarius than caries-free children. Machine learning models identified L. rhamnosus as the species contributing most to classifying ECC status.",
   "why": "For dentists, this suggests certain lactobacilli species may be tied to ECC risk in young children, though the cross-sectional design shows association rather than cause and the findings do not yet change caries assessment or treatment."
+ },
+ {
+  "id": "affa31c12b6b",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43216854/",
+  "source": "Int J Oral Maxillofac Surg",
+  "published": "2026-12-20T06:33:55.303146+00:00",
+  "added": "2026-12-20T06:33:55.303146+00:00",
+  "category": "research",
+  "headline": "Dental rehabilitation after free bone flap mandibular reconstruction: retrospective review of 206 patients",
+  "summary": "A retrospective study from Peking University School of Stomatology reviewed 206 patients who had segmental mandibulectomy and reconstruction with fibula free flaps or iliac crest flaps between 2015 and 2021. Only 22.3% of patients received dental rehabilitation, with poor intraoral conditions the most common barrier to prosthodontic treatment. Benign lesions and iliac crest reconstruction were linked to higher odds of rehabilitation, and iliac crest flaps were associated with better denture function scores for anterior defects.",
+  "why": "It suggests that intraoral condition and the choice of reconstruction flap affect whether patients can receive prosthetic rehabilitation, so planning with the surgical team early may improve denture outcomes for these patients."
+ },
+ {
+  "id": "029ba2523b55",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43216853/",
+  "source": "Dent Mater",
+  "published": "2026-12-20T06:33:55.303146+00:00",
+  "added": "2026-12-20T06:33:55.303146+00:00",
+  "category": "research",
+  "headline": "Ten-year trial finds three all-ceramic posterior crown types perform acceptably",
+  "summary": "A 10-year follow-up of a multicenter randomized trial compared monolithic lithium disilicate, monolithic translucent zirconia, and translucent zirconia with a partial buccal veneer for posterior single crowns placed by general dentists. Estimated 10-year survival was 88.7% and complication-free success was 77.4%, with no significant difference among the crown types. Surface ratings differed among the types at 10 years and declined over time in all groups.",
+  "why": "It supports all three crown materials as viable long-term options for posterior teeth when placed by general dentists, though surface quality worsened over time in every group."
+ },
+ {
+  "id": "962835a61b0e",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43216852/",
+  "source": "Dent Mater",
+  "published": "2026-12-20T06:33:55.303146+00:00",
+  "added": "2026-12-20T06:33:55.303146+00:00",
+  "category": "research",
+  "headline": "3D pulp cell model shows how in-office bleaching gel affects gene activity",
+  "summary": "Researchers tested a 35% hydrogen peroxide in-office bleaching gel on human dental pulp cells grown in a 3D collagen matrix within an artificial pulp chamber on bovine enamel/dentin discs. The bleaching raised reactive oxygen species and reduced cell viability, with inflammatory and pain-related genes up-regulated early and returning to baseline by day 7. Oxidative stress markers stayed elevated throughout, and mineralization-related genes shifted later in the study period.",
+  "why": "The study offers a laboratory platform for assessing how bleaching agents affect pulp tissue, which may help inform future evaluations of bleaching safety, though it is an in vitro study and does not directly change clinical guidance."
+ },
+ {
+  "id": "7fef64cf08f8",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43216008/",
+  "source": "Int J Paediatr Dent",
+  "published": "2026-12-20T06:33:55.303146+00:00",
+  "added": "2026-12-20T06:33:55.303146+00:00",
+  "category": "research",
+  "headline": "Caregiver oral health literacy rose in both arms of a Brazilian paediatric trial",
+  "summary": "A randomized trial at two southern Brazilian university paediatric dentistry clinics tested four educational videos on children's oral health for caregivers. Oral health literacy scores, measured with the BOHLAT-P at baseline and two months later, improved in both the video group and the control group. The videos did not produce a statistically significant gain over standard professional oral health guidance.",
+  "why": "For practices, this suggests that caregiver education videos alone may not improve oral health literacy more than routine chairside advice, though literacy scores improved in all caregivers over the study period."
  }
 ]
