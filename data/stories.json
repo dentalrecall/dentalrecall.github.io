@@ -1,16 +1,5 @@
 [
  {
-  "id": "f7dc6ced2df9",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43065121/",
-  "source": "Clin Oral Implants Res",
-  "published": "2026-11-21T16:13:20.957588+00:00",
-  "added": "2026-11-21T16:13:20.957588+00:00",
-  "category": "research",
-  "headline": "Metabolic study links ferroptosis and lipid changes to periodontitis and peri-implantitis in type 2 diabetes",
-  "summary": "This cross-sectional metabolomics study of 30 patients analyzed gingival and peri-implant crevicular fluid to compare metabolic profiles in type 2 diabetes with periodontitis versus with peri-implantitis. The authors report lipid metabolism dysregulation linked to type 2 diabetes and suggest ferroptosis, a form of cell death, as a possible common pathway in diabetes-related oral tissue destruction. The candidate metabolite findings were exploratory and did not remain statistically significant after FDR correction.",
-  "why": "It is early, hypothesis-generating work with no proven clinical application, so it should not change diagnosis or treatment yet, though it adds to understanding of why diabetic patients may lose periodontal and implant support."
- },
- {
   "id": "0822df1dcfd3",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43067542/",
   "source": "J Dent",
@@ -6126,5 +6115,60 @@
   "headline": "Full-mouth rehabilitation case using Amber Mill wins CAED clinician-technician award",
   "summary": "A full-mouth rehabilitation case by Dr Gu Sen of Yahe dental practice in Nanjing and technician Wu Jinlian of Lanjing dental laboratory took first place in the joint clinician-technician category at the 12th annual meeting of the Chinese Academy of Esthetic Dentistry, held in Shenzhen in November. The judges recognised the case for combining functional stability with a favourable aesthetic result.",
   "why": "Dentists may note that this kind of collaborative clinician-lab work, aimed at both function and aesthetics, is being recognised at national meetings, though the excerpt gives no detail on techniques or materials beyond the product named in the title."
+ },
+ {
+  "id": "d62c134c17e5",
+  "url": "https://www.dentistrytoday.com/how-we-earn-trust-back/",
+  "source": "Dentistry Today",
+  "published": "2026-12-21T15:22:32+00:00",
+  "added": "2026-12-21T20:18:37.801488+00:00",
+  "category": "clinical",
+  "headline": "Part 3 of Series Urges Dentists to Rebuild Patient Trust Through Practice",
+  "summary": "Part 3 of a Dentistry Today series by Dr. Alan Stern argues that trust should be shown in how dentists practice rather than treated as a marketing tool. The column suggests that financial pressure to fill every chair and accept every plan can weaken clinical judgment. It also recounts a case in which the author referred a high-risk patient to a prosthodontist after listening to the patient's concerns and coordinating with that office.",
+  "why": "The piece suggests that financial breathing room and referring patients to a more suitable specialist when needed can help build patient trust and sound clinical decisions."
+ },
+ {
+  "id": "354ab992f270",
+  "url": "https://www.dentistrytoday.com/andau-medical-and-ids-spa-partnership-brings-blancones-innovative-whitening-system-to-the-u-s/",
+  "source": "Dentistry Today",
+  "published": "2026-12-21T15:06:09+00:00",
+  "added": "2026-12-21T20:18:37.801488+00:00",
+  "category": "business",
+  "headline": "Andau Medical to distribute BlancOne Click+ whitening system in the U.S.",
+  "summary": "Andau Medical Inc., known for Admetec ergonomic loupes and lights, has signed an exclusive U.S. distribution deal for BlancOne's patented Click+ professional whitening system. The company says the system activates whitening in minutes and can fit into routine hygiene appointments, with little to no sensitivity and no gingival barrier needed.",
+  "why": "For practices, this offers a possible add-on whitening service that runs during hygiene visits without much extra chair time, though the excerpt provides no clinical outcome data or pricing."
+ },
+ {
+  "id": "170481930568",
+  "url": "https://www.dentistrytoday.com/parkell-introduces-predicta-sealant-for-newly-erupted-molars/",
+  "source": "Dentistry Today",
+  "published": "2026-12-21T15:04:22+00:00",
+  "added": "2026-12-21T20:18:37.801488+00:00",
+  "category": "products",
+  "headline": "Parkell Launches Predicta Sealant for Newly Erupted Molars",
+  "summary": "Parkell has launched Predicta Sealant, a new product aimed at protecting newly erupted molars, which have deep pits and fissures that are vulnerable from the start. The company says the sealant flows deep into fissures, bonds to etched enamel, and releases and recharges calcium and fluoride ions. It can also restore small enamel defects, often without a separate bonding agent.",
+  "why": "For practitioners, this sealant may reduce procedural steps and chair time when treating young patients, since it can both seal fissures and restore minor enamel defects, though the excerpt is a manufacturer announcement with no clinical outcome data."
+ },
+ {
+  "id": "b50aacce4fb8",
+  "url": "https://www.dentistrytoday.com/pediatric-dental-anesthesia-longer-procedures-linked-to-complications/",
+  "source": "Dentistry Today",
+  "published": "2026-12-21T15:03:25+00:00",
+  "added": "2026-12-21T20:18:37.801488+00:00",
+  "category": "research",
+  "headline": "Longer Pediatric Dental Procedures Under General Anesthesia Linked to More Complications",
+  "summary": "A study in Anesthesia Progress by researchers at Ohu University School of Dentistry in Japan compared children who had dental treatment under intubated general anesthesia lasting over 2 hours with those finishing within 2 hours. The 244 patients studied over five years showed that postoperative complications were roughly four times as likely in the longer-procedure group, which had 65.5% incidence.",
+  "why": "Dentists planning pediatric treatment under general anesthesia may need to weigh procedure length against complication risk and the downsides of repeated anesthesia exposure."
+ },
+ {
+  "id": "991ac56a0c2b",
+  "url": "https://www.dentistrytoday.com/dentsply-sirona-supports-dental-care-initiative-in-brazil/",
+  "source": "Dentistry Today",
+  "published": "2026-12-21T14:45:09+00:00",
+  "added": "2026-12-21T20:18:37.801488+00:00",
+  "category": "clinical",
+  "headline": "Dentsply Sirona Backs One-Day Charity Dental Event in São Paulo",
+  "summary": "Dentsply Sirona supported Natal Sem Dor (Christmas Without Pain), a one-day event run by the Brazilian NGO Project 32 in São Paulo in December. Volunteer dental professionals reportedly completed more than 70 root canals, 40 restorations, and 60 crown procedures, and more than 50 patients received screenings. The event used Dentsply Sirona digital tools, including the Primescan intraoral scanner and CEREC Primemill milling unit.",
+  "why": "It shows how manufacturers and nonprofits are using digital workflows to reach underserved patients, a model that may interest practices considering charity or community care programs."
  }
 ]
