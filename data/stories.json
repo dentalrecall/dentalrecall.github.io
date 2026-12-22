@@ -1,38 +1,5 @@
 [
  {
-  "id": "0822df1dcfd3",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43067542/",
-  "source": "J Dent",
-  "published": "2026-11-22T11:38:35.080432+00:00",
-  "added": "2026-11-22T11:38:35.080432+00:00",
-  "category": "research",
-  "headline": "Bibliometric study maps 25 years of headache research and its small dental interface",
-  "summary": "A bibliometric analysis of PubMed records from 2000 to 2025 mapped primary and secondary headache research, including its links to dentistry. Of 50,825 records, 40,441 formed the core set, with annual output rising from 747 to 2,522 articles, led by the United States, with China growing fastest. Migraine dominated the literature, research moved from triptans toward CGRP therapies, and dental topics such as temporomandibular disorders, bruxism and orofacial pain appeared in only 1.3% of articles.",
-  "why": "Dentists treating patients with temporomandibular disorders, bruxism or orofacial pain may find the study useful for locating core journals, but the authors note that few dental-focused studies address headache and dental aspects appear in the literature."
- },
- {
-  "id": "272e7b1d82ff",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43067541/",
-  "source": "J Dent",
-  "published": "2026-11-22T11:38:35.080432+00:00",
-  "added": "2026-11-22T11:38:35.080432+00:00",
-  "category": "research",
-  "headline": "Modelling study weighs fluoride drinking-water levels in China against caries and fluorosis",
-  "summary": "Researchers built an illustrative decision model linking fluoride intake, skeletal fluoride accumulation, dental outcomes and costs to test drinking-water concentrations in China. At 1.0 mg/L, the modelled bone burden at age 60 was 2,432 ppm, and the model's dental optimum was 1.61 mg/L, reduced to 1.44 mg/L under a 3,500-ppm skeletal limit. The optimum shifted widely depending on assumed fluorosis harm and caries benefit, and the authors stress the results are conditional simulations with illustrative cost inputs.",
-  "why": "It shows that fluoride water-level decisions depend heavily on assumptions about caries benefit versus fluorosis harm, so dentists should not treat modelled optima as clinical safety guarantees, though it may inform discussions on varnish and prevention policy."
- },
- {
-  "id": "3d8473ad9dc2",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43067565/",
-  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
-  "published": "2026-11-22T11:38:35.080432+00:00",
-  "added": "2026-11-22T11:38:35.080432+00:00",
-  "category": "research",
-  "headline": "Preliminary nomogram estimates oral candidiasis risk in type 2 diabetes patients",
-  "summary": "A retrospective cross-sectional study of 314 adults with type 2 diabetes built a clinical nomogram to estimate the probability of oral candidiasis, confirmed by clinical and mycological evaluation. Of the patients, 55.4% had oral candidiasis. Denture wearing, oral hygiene status, fasting blood glucose, age and male sex were selected as predictors, and the model showed moderate discrimination (AUC 0.732) with net clinical benefit across mid-to-high threshold probabilities.",
-  "why": "The tool could help dentists flag diabetic patients at higher risk of oral candidiasis, particularly those who wear dentures or have poorer oral hygiene, but the authors describe it as preliminary and in need of prospective external validation before routine use."
- },
- {
   "id": "0239e42d9b5a",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43068486/",
   "source": "Int J Paediatr Dent",
@@ -6280,5 +6247,60 @@
   "headline": "Systematic review assesses AI-assisted restoration design versus conventional CAD",
   "summary": "A new systematic review and meta-analysis compared AI-assisted restoration design with conventional CAD, looking at design time and accuracy. Individual studies had reported promising results, but it was unclear whether AI reduces overall design time. The findings suggest AI could assist with the initial design, while some features still benefited from a technician's input.",
   "why": "It offers evidence on whether AI design tools may speed up restoration workflows and how much technician involvement remains necessary, which matters for lab and chairside planning."
+ },
+ {
+  "id": "8e7d032a9405",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43226721/",
+  "source": "J Am Dent Assoc",
+  "published": "2026-12-22T18:00:42.634156+00:00",
+  "added": "2026-12-22T18:00:42.634156+00:00",
+  "category": "research",
+  "headline": "Stigma shapes health care experiences of transgender and gender-diverse young people and guardians",
+  "summary": "A qualitative study interviewed 30 participants, 22 transgender or gender-diverse young people aged 15 to 24 and 8 of their guardians, recruited at Boston Children's Hospital. Using inductive content analysis, researchers identified stigma as a central theme across process, experience, and location domains that shaped how participants navigated care. The authors concluded that stigma may contribute to self-reported poorer health or avoidance of care.",
+  "why": "Dentists may see transgender and gender-diverse young patients who avoid care because of stigma, so inclusive, affirming office environments and provider training may matter for building trust and keeping these patients engaged."
+ },
+ {
+  "id": "d1f9bf2d88a8",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43224863/",
+  "source": "Int Endod J",
+  "published": "2026-12-22T18:00:42.634156+00:00",
+  "added": "2026-12-22T18:00:42.634156+00:00",
+  "category": "research",
+  "headline": "Higher pulpal SCN9A expression linked to failed inferior alveolar nerve blocks",
+  "summary": "In a prospective observational study of 144 adults with symptomatic irreversible pulpitis in a mandibular molar, patients received an inferior alveolar nerve block with lidocaine and epinephrine. Failure occurred in 64.6% of patients, and pulp tissue from the failure group showed higher SCN9A expression and higher IL-6 levels than the success group, while TNF-α and IL-1β did not differ. SCN9A was the only biomarker independently associated with failure, but discrimination was modest.",
+  "why": "Anaesthetic failure in irreversible pulpitis remains common, but this study suggests SCN9A is at most one contributing factor, with poor predictive accuracy, so it does not yet change how clinicians should predict or manage block failure."
+ },
+ {
+  "id": "5b2027b11258",
+  "url": "https://www.dentistrytoday.com/dentalcorp-announces-new-financing-to-support-north-american-growth/",
+  "source": "Dentistry Today",
+  "published": "2026-12-22T15:23:22+00:00",
+  "added": "2026-12-22T18:00:42.634156+00:00",
+  "category": "business",
+  "headline": "Dentalcorp Secures New Financing, Growth Capital Tops C$700 Million",
+  "summary": "Dentalcorp, a dental support organization, announced new financing from funds managed by Blue Owl Capital and a group of global financial institutions to fund growth in Canada and the United States. With the new capital, its total available growth capital exceeds C$700 million. The company says it now supports more than 675 practices and entered the U.S. market in 2026.",
+  "why": "For dentists considering a DSO partnership, this signals a well-capitalized network that is actively recruiting practices on both sides of the border."
+ },
+ {
+  "id": "6cc21f5808d9",
+  "url": "https://www.dentistrytoday.com/three-leadership-appointments-position-orthobrain-for-growth/",
+  "source": "Dentistry Today",
+  "published": "2026-12-22T15:22:44+00:00",
+  "added": "2026-12-22T18:00:42.634156+00:00",
+  "category": "people",
+  "headline": "orthobrain Adds Terry Kiwala as COO and Two Board Members",
+  "summary": "orthobrain, an orthodontist-led company that helps general dentists and DSOs offer orthodontics, has named Terry Kiwala as Chief Operating Officer. The company also added Mark Censoprano to its Board of Directors and Blueprint Smiles CEO Dr. Dipesh Patel as a Board Observer. The company says the changes support its national expansion and its investment in infrastructure, technology, and clinical resources.",
+  "why": "For dentists considering in-house orthodontic programs, the leadership changes signal that orthobrain is growing its support infrastructure, though the appointments themselves do not change how care is delivered."
+ },
+ {
+  "id": "2b9add159931",
+  "url": "https://www.dentistrytoday.com/suri-highlights-clinical-results-for-electric-toothbrushes/",
+  "source": "Dentistry Today",
+  "published": "2026-12-22T15:02:15+00:00",
+  "added": "2026-12-22T18:00:42.634156+00:00",
+  "category": "products",
+  "headline": "SURI Cites Clinical Data for Its Electric Toothbrushes",
+  "summary": "SURI is promoting clinical research on its electric toothbrushes, including the SURI Pro 2.0, for gum health, plaque removal, and tooth sensitivity management. The company cited a 30-day study of 94 adults in which SURI Pro 2.0 users saw greater reductions in gum bleeding, gumline plaque, and gum inflammation than manual toothbrush users. A separate single-session study of 80 adults also found greater plaque reduction with the SURI Pro 2.0 than with a manual brush.",
+  "why": "Dentists fielding patient questions about electric toothbrushes may find these company-cited results useful, though they come from the manufacturer's promotion and should be weighed against independent evidence."
  }
 ]
