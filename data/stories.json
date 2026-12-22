@@ -6181,5 +6181,104 @@
   "headline": "Dr. Bob Unflavored Toothpaste Aims to Offer a Gentler Brushing Option",
   "summary": "A South Miami pediatric dentist, Dr. Christopher Bob, created an unflavored, fragrance-free, SLS-free fluoride toothpaste after failing to find one his sensory-sensitive patients could tolerate. The product, which contains fluoride and xylitol and is low-foaming, has spread mostly by word of mouth and is reported to help some adults, including those undergoing chemotherapy, those with autoimmune diseases, and people sensitive to fragrance. It contains 1,100 ppm sodium fluoride.",
   "why": "Dentists treating patients with sensory sensitivities, fragrance reactions, or medical conditions affecting the mouth may find this an alternative to flavored toothpastes, though the excerpt is promotional and includes no clinical study data."
+ },
+ {
+  "id": "e437a68a2c64",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212286/",
+  "source": "Br Dent J",
+  "published": "2026-12-22T10:27:57.733676+00:00",
+  "added": "2026-12-22T10:27:57.733676+00:00",
+  "category": "research",
+  "headline": "Obituary-style profile of Leslie Hardwick, children's and preventive dentistry leader",
+  "summary": "This historical profile recalls James Leslie Hardwick (1913-2004), a children's dentistry clinician and preventive dentistry researcher who worked in Birmingham and Manchester. It describes his research on cariology and fluorides, his outreach teaching in community clinics, and his role in founding study and teaching societies for children's dentistry.",
+  "why": "It offers a look at how UK children's and preventive dentistry teaching and clinical standards were built, and at the mentoring of junior staff who later became professors."
+ },
+ {
+  "id": "0bca19c9396b",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43223721/",
+  "source": "Int J Oral Maxillofac Surg",
+  "published": "2026-12-22T10:27:57.733676+00:00",
+  "added": "2026-12-22T10:27:57.733676+00:00",
+  "category": "research",
+  "headline": "Tissue stiffness assumptions can shift predicted facial outcomes in orthognathic simulation",
+  "summary": "An in silico study of 30 bimaxillary orthognathic surgery patients compared finite element soft-tissue simulations run under two extreme but plausible stiffness settings. The median share of the surgically involved facial surface deviating by more than 1 mm was 1.01%, though this varied widely between patients, with 7% of patients exceeding 10%.",
+  "why": "Physics-based surgical planning software that assumes uniform soft-tissue properties may produce predictions that differ noticeably for some patients, so clinicians should be aware that material assumptions can influence simulated outcomes."
+ },
+ {
+  "id": "7a8f4c988eae",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43223523/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-22T10:27:57.733676+00:00",
+  "added": "2026-12-22T10:27:57.733676+00:00",
+  "category": "research",
+  "headline": "Case report: facial trauma with spreading air under the skin and into the chest",
+  "summary": "A case report describes a 48-year-old man with fractures of both zygomaticomaxillary complexes who developed air trapped under the skin of the face and neck, extending into the mediastinum, without pneumothorax. A multidisciplinary team (ENT, pulmonology, gastroenterology, anesthesiology) evaluated him to rule out visceral injury, and conservative care resolved the pneumomediastinum before delayed open reduction and internal fixation. The authors highlight early CT and a structured interdisciplinary workflow.",
+  "why": "For dentists and oral surgeons treating midface fractures, this case shows why subcutaneous emphysema spreading toward the mediastinum should prompt imaging and specialist input before definitive surgery."
+ },
+ {
+  "id": "e076e27522ca",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43223801/",
+  "source": "J Prosthet Dent",
+  "published": "2026-12-22T10:27:57.733676+00:00",
+  "added": "2026-12-22T10:27:57.733676+00:00",
+  "category": "research",
+  "headline": "Custom white balance with a gray card gave the most accurate shade images under cross-polarization",
+  "summary": "This in vitro study photographed 16 VITA Classical shade tabs under cross-polarized conditions using three in-camera white balance settings (flash, automatic, and custom with a gray reference card) and two post-capture calibrations. Colors were compared against spectrophotometer readings taken from the same marked area of each tab. The custom white balance group had the smallest total color difference, and it was the only group whose mean value fell below the clinically acceptable threshold.",
+  "why": "For dentists who take shade photos for restorations or lab communication, setting a custom white balance with a gray reference card may improve color accuracy compared with flash or automatic modes."
+ },
+ {
+  "id": "946067253633",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43223773/",
+  "source": "Dent Mater",
+  "published": "2026-12-22T10:27:57.733676+00:00",
+  "added": "2026-12-22T10:27:57.733676+00:00",
+  "category": "research",
+  "headline": "PAH-ACP/MXene combination boosts dentin remineralization under ultrasound and curbs bacteria",
+  "summary": "Researchers combined polyallylamine-stabilized amorphous calcium phosphate with Ti3C2Tx MXene to test dentin remineralization and antibacterial effects. In lab tests, dentin stiffness after 7 days was highest with the combined material plus ultrasound, and bacterial recovery of S. mutans, S. aureus and E. coli was sharply reduced compared with the material alone under ultrasound. A preliminary intraoral study with three samples per group and 14-day organ histology were also reported, with major-organ architecture preserved.",
+  "why": "Suggests a possible future approach to remineralizing dentin while suppressing bacteria, but the work is in vitro and preliminary, so it has no direct clinical application yet."
+ },
+ {
+  "id": "835b32d82d84",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43223772/",
+  "source": "Dent Mater",
+  "published": "2026-12-22T10:27:57.733676+00:00",
+  "added": "2026-12-22T10:27:57.733676+00:00",
+  "category": "research",
+  "headline": "Silicon-based nanoparticles boost whitening of low-peroxide bleaching gel in lab study",
+  "summary": "Researchers synthesized dual-phase amorphous Si/SiO2-x nanoparticles and added them at 1 wt% to a gel containing 8% carbamide peroxide and 5% carboxymethyl cellulose. On tea- and coffee-stained bovine teeth, the gel reached ΔEab values of 15.3 and 14.7 after 60 minutes, beating an 8% control by about twofold and matching or outperforming a 16% peroxide gel. The gel kept HGF-1 cell viability above 95% in vitro, and enamel hardness stayed comparable to untreated enamel.",
+  "why": "If these results hold in clinical use, a lower-peroxide formulation with nanoparticle additives could offer whitening comparable to stronger gels with less enamel impact, though this is a bovine-tooth, in vitro study and not yet evidence for patient treatment."
+ },
+ {
+  "id": "b5533a3621f1",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43223761/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-22T10:27:57.733676+00:00",
+  "added": "2026-12-22T10:27:57.733676+00:00",
+  "category": "research",
+  "headline": "Lower dental visit adherence linked to higher mortality in oral and oropharyngeal cancer",
+  "summary": "A retrospective cohort of 1,329 patients with oral cavity or oropharyngeal squamous cell carcinoma, treated 2013 to 2021, found that 76.9% had high adherence to scheduled dental visits. Adherence fell from 88.3% in stage I disease to 73.9% in stage IV. Moderate and low adherence were each associated with higher mortality than high adherence, and toxicity patterns after treatment differed across adherence groups.",
+  "why": "It supports the value of keeping cancer patients on schedule for dental care before, during, and after treatment, since missed visits track with worse survival."
+ },
+ {
+  "id": "4ea1fe23fe68",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43223760/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-22T10:27:57.733676+00:00",
+  "added": "2026-12-22T10:27:57.733676+00:00",
+  "category": "research",
+  "headline": "Global consensus sets a core oral medicine curriculum for predoctoral dental students",
+  "summary": "An international expert panel used a modified Delphi process, with consensus defined as at least 90% agreement, to build a core oral medicine curriculum for predoctoral dental students. The resulting 50 statements span six domains: history taking, clinical examination, diagnosis, management, documentation and communication, and additional student learning experiences. Eleven statements reached strong consensus, with emphasis on intraoral soft tissue examination, early recognition and referral of oral cancer and potentially malignant disorders, accurate lesion description, and documentation.",
+  "why": "It offers a first global reference for what every graduating dentist should be able to do in oral medicine, though the study also found that clinical exposure in training lagged behind didactic teaching."
+ },
+ {
+  "id": "8874c2f43620",
+  "url": "https://www.dental-tribune.com/news/ai-restoration-design-accuracy-and-efficiency-reviewed/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-22T07:18:25+00:00",
+  "added": "2026-12-22T10:27:57.733676+00:00",
+  "category": "research",
+  "headline": "Systematic review assesses AI-assisted restoration design versus conventional CAD",
+  "summary": "A new systematic review and meta-analysis compared AI-assisted restoration design with conventional CAD, looking at design time and accuracy. Individual studies had reported promising results, but it was unclear whether AI reduces overall design time. The findings suggest AI could assist with the initial design, while some features still benefited from a technician's input.",
+  "why": "It offers evidence on whether AI design tools may speed up restoration workflows and how much technician involvement remains necessary, which matters for lab and chairside planning."
  }
 ]
