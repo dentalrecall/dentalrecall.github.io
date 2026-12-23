@@ -1,16 +1,5 @@
 [
  {
-  "id": "07f7a3131c63",
-  "url": "https://orthodonticproductsonline.com/practice-management/business-development/speed-efficiency-orthodontic-practices/",
-  "source": "Orthodontic Products",
-  "published": "2026-11-23T08:01:10+00:00",
-  "added": "2026-11-23T09:12:07.573691+00:00",
-  "category": "business",
-  "headline": "Orthodontist argues speed drives volume and profit in practice operations",
-  "summary": "An opinion piece by orthodontist Roger P. Levin, DDS, argues that orthodontic practices are volume-based businesses where faster workflows boost revenue. He says practices reaching $3 million per orthodontist must get many operational areas right, from referral marketing to assistant speed. He compares orthodontic offices to manufacturing lines, where faster processes produce more output.",
-  "why": "Dentists running orthodontic or multi-chair practices may find the case for workflow speed, chair alignment, and staff efficiency relevant to their own revenue and patient flow."
- },
- {
   "id": "3fae6da86d2e",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43069543/",
   "source": "J Dent Res",
@@ -6291,5 +6280,192 @@
   "headline": "SURI Cites Clinical Data for Its Electric Toothbrushes",
   "summary": "SURI is promoting clinical research on its electric toothbrushes, including the SURI Pro 2.0, for gum health, plaque removal, and tooth sensitivity management. The company cited a 30-day study of 94 adults in which SURI Pro 2.0 users saw greater reductions in gum bleeding, gumline plaque, and gum inflammation than manual toothbrush users. A separate single-session study of 80 adults also found greater plaque reduction with the SURI Pro 2.0 than with a manual brush.",
   "why": "Dentists fielding patient questions about electric toothbrushes may find these company-cited results useful, though they come from the manufacturer's promotion and should be weighed against independent evidence."
+ },
+ {
+  "id": "d1deb8e980a6",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43218160/",
+  "source": "Br J Oral Maxillofac Surg",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "Free flap mandible reconstruction for osteoradionecrosis: complications and swallowing recovery",
+  "summary": "A retrospective single-centre case series of eight patients who had segmental mandibulectomy with immediate free flap reconstruction for mandibular osteoradionecrosis between 2015 and 2023 was reviewed. Five of the eight patients had postoperative complications, including fistulas, partial flap necrosis, surgical site infection and plate exposure, with no total flap loss. Median Functional Oral Intake Scale scores dropped after surgery and recovered to 5.5 at 3 months and 6.0 at 12 months, and seven of eight patients resumed oral intake by 3 months.",
+  "why": "Complications were frequent in this small series, and swallowing dipped early before most patients recovered, which can inform preoperative counselling and rehabilitation planning for patients with irradiated jaws."
+ },
+ {
+  "id": "66dd8590f3e6",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228098/",
+  "source": "J Endod",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "MMP-9 and MMP-2 play opposing roles in osteoclast formation during root resorption",
+  "summary": "An in vitro periodontal ligament fibroblast-macrophage coculture study and a rat delayed tooth replantation model examined how MMP-2 and MMP-9 affect osteoclastogenesis in external inflammatory root resorption. Selective MMP-9 inhibition suppressed osteoclast formation under inflammatory, resorptive, and combined conditions, while MMP-2 inhibition increased osteoclast formation under unstimulated and combined conditions. In the rat model, MMP-9 was elevated at resorption sites and dropped after nanoparticle treatment, whereas MMP-2 levels did not change.",
+  "why": "It points to MMP-9 as a possible future therapeutic target for external inflammatory root resorption, which could matter for managing replanted teeth, though the findings are preclinical and not yet applicable to patient care."
+ },
+ {
+  "id": "2a94032cec22",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228658/",
+  "source": "Dent Mater",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "UV photofunctionalization of thermally oxidized titanium reduces bacterial adhesion in lab study",
+  "summary": "Researchers thermally oxidized grade 2 titanium discs at 450, 550, 650, and 800°C for 24 hours, then applied 10 minutes of UV light. Higher oxidation temperatures increased surface oxygen and oxide thickness, and crystalline rutile TiO2 formed. The 650°C plus UV group showed the strongest methylene blue decolorization among treated groups and the largest reduction in Streptococcus sanguinis recovery, at 89% versus untreated titanium.",
+  "why": "For dentists, this is early laboratory work suggesting a simple surface treatment might limit early bacterial colonization of titanium implants, but it has not been tested clinically."
+ },
+ {
+  "id": "86b6665a677e",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228657/",
+  "source": "Dent Mater",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "Lab study tests polyhydroxybutyrate as a possible pulp-capping material",
+  "summary": "Researchers produced polyhydroxybutyrate (PHB) and compared its structure and biological behavior with two commercial pulp-capping materials, TheraCal LC and Biodentine. PHB stayed structurally intact after thermal cycling while the commercial materials showed surface degradation, and PHB kept cell viability similar to control with a low inflammatory response. The authors state that long-term in vitro and in vivo studies are needed before clinical use in vital pulp therapy.",
+  "why": "This is early laboratory work only, so PHB is not yet a clinical option, but it hints at a future alternative to current pulp-capping materials that may be less inflammatory."
+ },
+ {
+  "id": "1ce0e944136b",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228648/",
+  "source": "J Prosthet Dent",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "Remote reference method aligns preoperative digital waxing for implant complete-arch prostheses",
+  "summary": "A video article in the Journal of Prosthetic Dentistry describes \"remote reference,\" a digital alignment technique for complete arch implant-supported prostheses. A mandibular digital waxing is designed during planning and articulated to the unchanged maxillary arch, then aligned to the postoperative maxillary scan so the waxing transfers onto the dataset containing implant and soft tissue information. The authors say this sequence reduces redesign time and supports immediate fabrication of the interim restoration.",
+  "why": "Designing the interim prosthesis before surgery, rather than after postoperative scanning, could shorten digital processing time and speed delivery of implant-supported restorations."
+ },
+ {
+  "id": "f8e3d87ee0c9",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228092/",
+  "source": "J Dent",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "Acidic oral conditions affect denture base resins differently by fabrication method",
+  "summary": "A systematic review and meta-analysis of 11 in vitro studies (five included in the meta-analysis) examined how intrinsic oral acidity affects conventional, 3D-printed, and milled denture base resins. Acidic conditions reduced color stability, gloss, and wettability, and milled resins lost hardness while conventional and 3D-printed resins lost flexural strength. Surface roughness showed no significant acid-induced change for any resin type, and 3D-printed resins were rougher than the other types under acidic conditions.",
+  "why": "Denture patients with acidic intraoral conditions may see material-dependent changes in denture durability and appearance, so the choice of fabrication method may matter, though the authors call for clinical studies before drawing firm conclusions."
+ },
+ {
+  "id": "d7650a827e2c",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228091/",
+  "source": "J Dent",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "A proposed four-class framework for classifying complete-arch digital implant impressions",
+  "summary": "This conceptual paper in the Journal of Dentistry proposes the RICP framework to classify complete-arch digital implant impression methods by their main source of spatial information. The four classes are optical reconstruction, mechanical indexing, metrological calibration and photogrammetric positioning, with optical reconstruction subdivided into five geometric strategies. The authors state it is a narrative synthesis, not a systematic review or formal consensus, and that its reproducibility and clinical usefulness have not yet been tested.",
+  "why": "It gives clinicians a mechanism-based way to read accuracy studies and manufacturer claims, though a reproducible scan alone does not confirm accurate implant coordinates or passive fit."
+ },
+ {
+  "id": "7edbfc5f7ec0",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228090/",
+  "source": "J Dent",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "Motivational interviewing improves mothers' oral health habits and preschooler plaque in Thailand study",
+  "summary": "A quasi-experimental study of 60 mothers of 3- to 5-year-olds in Pattani Province, Thailand, compared a motivational interviewing-based oral health education program with a comparison group over 12 weeks. The intervention group, which received six weeks of MI-based counseling, showed significant gains in maternal knowledge, attitude and practice scores, and their children's median plaque score fell from 2.83 to 0.92, while the comparison group showed no significant plaque change. The authors caution that the non-randomized design, with one district per condition, calls for confirmation in larger randomized trials.",
+  "why": "This suggests that motivational interviewing could be a useful way to engage caregivers in preventing early childhood caries, though the evidence is preliminary and comes from a non-randomized design."
+ },
+ {
+  "id": "3d2559728a80",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228089/",
+  "source": "J Dent",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "Tooth loss and scanner choice affect accuracy of full-arch intraoral scans",
+  "summary": "An in-vitro study compared five intraoral scanners on maxillary casts representing one fully dentate and twelve partially edentulous scenarios, using zirconia gauge spheres as reference points. Trueness and precision varied by scanner and by the pattern of missing teeth. The authors found that AoralScan Elite and i900 performed best for trueness, and that extensive posterior and anterior tooth loss reduced trueness.",
+  "why": "Clinicians should expect that the number and location of missing teeth, together with the scanner used, can lower digital impression accuracy, so the absence of two or more teeth may warrant extra checking of scans."
+ },
+ {
+  "id": "78ddef5a1044",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228088/",
+  "source": "J Dent",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "ScanLogiQ scan bodies improve complete-arch implant scan accuracy in straight configurations",
+  "summary": "An in vitro study tested the ScanLogiQ centrally oriented scan body system on three edentulous casts with DEXIS Imprevo and iTero Lumina scanners, comparing it with conventional scan bodies. ScanLogiQ markedly reduced inter-marker distance errors in the straight maxillary model and improved accuracy in the mandibular model, but gave no consistent benefit in the tilted maxillary model. The authors call it promising and say clinical validation is still needed.",
+  "why": "For dentists taking digital implant impressions of full arches, this suggests the scan body system may improve accuracy for straight implants, though results depended on implant angulation and need clinical confirmation before routine use."
+ },
+ {
+  "id": "eb1119439b9f",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228087/",
+  "source": "J Dent",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "Resin-bonded monolithic zirconia occlusal veneers show favourable medium-term results in tooth wear",
+  "summary": "A retrospective study of 220 veneer records in 28 patients treated for tooth wear between 2014 and 2023 evaluated resin-bonded monolithic zirconia occlusal veneers placed with increased occlusal vertical dimension and splints. Median follow-up was 48 months, with recorded success of 99.5% (219 of 220) and one root fracture; no debonding or zirconia fracture was documented. One patient failed (3.6%), and the authors call for prospective confirmation.",
+  "why": "Suggests monolithic zirconia occlusal veneers may be a conservative option for selected posterior teeth with limited residual enamel, though the evidence is retrospective and based on a small cohort."
+ },
+ {
+  "id": "fcd2d6bfcfc1",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228086/",
+  "source": "J Dent",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "Review of systematic reviews finds most deep caries management studies in primary teeth are low quality",
+  "summary": "Researchers mapped and appraised systematic reviews and meta-analyses on managing deep caries in vital primary teeth. After searching databases, dissertations, Google Scholar and reference lists, and a two-stage screening, 47 reviews were included and assessed with the AMSTAR-2 tool. Most of these reviews were rated critically low in quality.",
+  "why": "Clinicians treating deep caries in children's primary teeth have limited reliable evidence syntheses to guide decisions, so this study helps identify which data are most trustworthy."
+ },
+ {
+  "id": "da7d956e0c86",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228610/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "Patient focus groups reveal broad impact of burning mouth syndrome",
+  "summary": "A qualitative study gathered patient perspectives on burning mouth syndrome (BMS) to identify treatment outcomes that matter most to patients, as part of work toward core outcome sets for future clinical trials. Thirty-one patients from three dental sites took part in six focus groups, and reflexive thematic analysis produced eight themes. The themes covered sensory disturbance, unpredictability, social isolation, emotional distress, frustration with treatment, and a sense of being failed by clinicians and the health care system.",
+  "why": "Patients describe BMS as affecting function, emotions, relationships, and their experience of care, so clinicians may need to consider these wider effects alongside oral symptoms, and future trials may measure more patient-relevant outcomes."
+ },
+ {
+  "id": "4a4d5fd97f2d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228611/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "Consensus sets seven core outcomes for burning mouth syndrome clinical trials",
+  "summary": "An international consensus study, run within the World Workshop on Oral Medicine IX, developed a core outcome set for future burning mouth syndrome trials. It combined a systematic review, patient focus groups, and clinician and researcher voting at the WWOM IX, AAOM and EAOM joint meeting in 2025. Of 13 outcome domains evaluated, seven were retained: symptoms, salivary production, time to respond to treatment, psychological status, quality of life, patient satisfaction, and treatment-related side effects.",
+  "why": "Dentists treating burning mouth patients may eventually see more consistent trial results to compare when judging which interventions work, though the set itself does not change current treatment."
+ },
+ {
+  "id": "be5a12d482a7",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228612/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "Deep learning model shows moderate skill segmenting radiopaque jaw lesions on CBCT",
+  "summary": "Researchers further trained an existing deep learning model, originally built for radiolucent jaw lesions, to segment lesions with radiopacities or mixed appearance. The model was trained on 218 retrospective CBCT volumes from two institutions, with lesions manually annotated and diagnoses confirmed histopathologically or radiographically, and was then tested on 78 volumes. At an IoU threshold of 0.1, by-volume sensitivity and specificity were about 0.7 and 0.737, while by-lesion sensitivity was 0.578 and PPV was 0.4.",
+  "why": "The model finds lesions in roughly the right location but struggles with their shape and extent, so it is not yet reliable as a standalone aid for dentists reading CBCT scans of radiopaque jaw lesions."
+ },
+ {
+  "id": "9f87257c2622",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43202851/",
+  "source": "Spec Care Dentist",
+  "published": "2026-12-23T11:37:34.021546+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "Neuroticism Linked to Dental Fear in Japanese Sedation Patients, but Not Independently",
+  "summary": "A single-center cross-sectional study of 291 Japanese patients preparing for intravenous sedation examined how Big Five personality traits relate to dental fear rated by clinicians. Neuroticism was nominally associated with fear before adjustment for demographics, but the link lost statistical significance after controlling for age and sex. Younger age and female sex were more consistently associated with dental fear, and the Modified Dental Anxiety Scale remained strongly linked to clinician-rated fear.",
+  "why": "Younger age and female sex may be the more reliable markers of dental fear in sedation candidates, while personality scores alone add little independent information for chairside assessment."
+ },
+ {
+  "id": "cb8e331f26d4",
+  "url": "https://www.dental-tribune.com/news/floss-based-device-shows-promise-for-oral-and-systemic-health-monitoring/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-23T06:40:44+00:00",
+  "added": "2026-12-23T11:37:34.021546+00:00",
+  "category": "research",
+  "headline": "Dental floss device could monitor oral and systemic health from gum fluid",
+  "summary": "Researchers at The Hong Kong University of Science and Technology built a non-invasive floss-based device that collects crevicular fluid from the gingival crevice. The device measures glucose, uric acid, pH and hydrogen peroxide. The fluid has long been studied for biomarkers, but its small volume has limited clinical use.",
+  "why": "Such a tool could allow clinicians to track metabolic markers alongside gum inflammation, which may help in managing patients with both oral and systemic disease."
  }
 ]
