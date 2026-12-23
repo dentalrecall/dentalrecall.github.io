@@ -6467,5 +6467,59 @@
   "headline": "Dental floss device could monitor oral and systemic health from gum fluid",
   "summary": "Researchers at The Hong Kong University of Science and Technology built a non-invasive floss-based device that collects crevicular fluid from the gingival crevice. The device measures glucose, uric acid, pH and hydrogen peroxide. The fluid has long been studied for biomarkers, but its small volume has limited clinical use.",
   "why": "Such a tool could allow clinicians to track metabolic markers alongside gum inflammation, which may help in managing patients with both oral and systemic disease."
+ },
+ {
+  "id": "f9c8c9f138e4",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43230724/",
+  "source": "J Dent Educ",
+  "published": "2026-12-23T19:07:07.388799+00:00",
+  "added": "2026-12-23T19:07:07.388799+00:00",
+  "category": "research",
+  "headline": "Dental school overhauls promotion and tenure framework using change management",
+  "summary": "After a 2021 faculty survey found dissatisfaction with unclear criteria and limited mentoring at the University of Mississippi School of Dentistry, leadership revised its promotion and tenure framework through an inclusive, multi-phase process guided by Kotter's and Lewin's models. The revised framework was approved unanimously and implemented in 2022. After three review cycles, 12 faculty were promoted, three non-tenure track faculty moved to tenure-track roles, and survey results showed better perceived clarity and consistency.",
+  "why": "For dental school faculty, transparent and consistently applied promotion and tenure rules can improve satisfaction and retention, and this study offers a model other academic dental programs could adapt."
+ },
+ {
+  "id": "ab3d34ccaa64",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43230714/",
+  "source": "J Dent Educ",
+  "published": "2026-12-23T19:07:07.388799+00:00",
+  "added": "2026-12-23T19:07:07.388799+00:00",
+  "category": "research",
+  "headline": "VR-haptic simulation matches typodont training for novice students' cavity preparation",
+  "summary": "A randomized crossover study compared virtual reality haptic simulation with conventional typodont training in 62 first-year dental students with no clinical experience, who prepared Class I resin composite cavities using both methods. No significant differences were found in preparation scores or completion time, though statistical power was low, and 81% of students rated the VR-haptic system as easy to use and effective for learning. The authors noted that equivalence could not be established but considered VR-haptic simulation a promising adjunct to preclinical operative training.",
+  "why": "For dental educators, VR-haptic simulation appears to be a viable supplement to typodont-based preclinical training, though the study's limited power means it cannot yet be treated as a full replacement."
+ },
+ {
+  "id": "e37ceb35efe6",
+  "hidden": true,
+  "added": "2026-12-23T19:07:07.388799+00:00"
+ },
+ {
+  "id": "c3c83a7c4157",
+  "url": "https://www.dentistrytoday.com/aae-wins-2026-award-for-worth-saving-campaign/",
+  "source": "Dentistry Today",
+  "published": "2026-12-23T15:21:16+00:00",
+  "added": "2026-12-23T19:07:07.388799+00:00",
+  "category": "people",
+  "headline": "AAE Honored with 2026 Association Insights CommImpact Award for Worth Saving",
+  "summary": "The American Association of Endodontists won the 2026 Association Insights CommImpact Award for Best Media Relations Campaign. The honor recognizes its Worth Saving public awareness campaign and its annual Save Your Tooth Month initiative, which promote saving natural teeth and the care endodontists provide. AAE President W. Craig Noblett, DDS, MS, said the recognition reflects the goal of helping patients get accurate, evidence-based oral health information.",
+  "why": "The recognition highlights the AAE's public education push on saving natural teeth and the role of endodontists, which may shape how patients view root canal treatment and specialist referrals."
+ },
+ {
+  "id": "01529ed6c6d5",
+  "url": "https://www.dentistrytoday.com/mediaplanet-launches-the-future-of-oral-health-campaign/",
+  "source": "Dentistry Today",
+  "published": "2026-12-23T15:17:21+00:00",
+  "added": "2026-12-23T19:07:07.388799+00:00",
+  "category": "products",
+  "headline": "Mediaplanet Launches Future of Oral Health Campaign in USA Today",
+  "summary": "Mediaplanet has launched \"The Future of Oral Health,\" a campaign published in USA Today and online at FutureofPersonalHealth.com. It covers preventive oral care, the risks of plaque and gum inflammation, the role of dental hygienists, and the science behind toothpaste and toothbrush products. The lead feature is a cover story with Samuel St. John, Ph.D., of Procter & Gamble, about the mentor-mentee work that led to a new toothpaste ingredient, and the campaign includes perspectives from groups such as the American Dental Association and the Academy of General Dentistry.",
+  "why": "The sponsored-looking campaign spotlights consumer oral health messaging and product ingredient science, which may shape what patients ask about when choosing toothpaste and brushes."
+ },
+ {
+  "id": "047afdb7707a",
+  "hidden": true,
+  "added": "2026-12-23T19:07:07.388799+00:00"
  }
 ]
