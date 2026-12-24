@@ -6422,5 +6422,93 @@
   "headline": "SpotitEarly Receives USPTO Notice of Allowance for Breath-Based Cancer Detection Patent",
   "summary": "SpotitEarly announced that the USPTO issued a Notice of Allowance for its patent application covering AI and trained animals used to detect disease. The allowed claims cover core parts of its LUCID 2.0 platform, which pairs trained detection dogs and sensors with machine learning to find disease-linked molecular signatures in biological samples. The company also cited a prospective, double-blind clinical study of 1,386 participants published in Scientific Reports.",
   "why": "This is a company-announced patent milestone for a breath-based cancer screening technology and does not yet change clinical practice; dentists should treat it as early-stage industry news rather than a diagnostic tool."
+ },
+ {
+  "id": "4984f42eecf8",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43235776/",
+  "source": "J Prosthodont",
+  "published": "2026-12-24T14:54:44.950956+00:00",
+  "added": "2026-12-24T14:54:44.950956+00:00",
+  "category": "research",
+  "headline": "AI digital smile design platform shows reliable preliminary designs versus faculty-approved exocad",
+  "summary": "Researchers validated an AI digital smile design platform by comparing 25 paired cases against faculty-approved exocad designs, using image similarity and landmark-based morphologic measurements. Full-face similarity was higher than smile-region similarity, and smile width and incisal curve depth differed between the two methods, while midline and symmetry did not. Examiner reliability was high for smile width, and 18 users rated the platform's clinical output and educational value favorably.",
+  "why": "Suggests generative AI may help dentists produce early smile design visuals for patient communication, but localized esthetic features varied and still need clinician review before definitive restorative planning."
+ },
+ {
+  "id": "e90cbedc57b7",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43235773/",
+  "source": "J Prosthodont",
+  "published": "2026-12-24T14:54:44.950956+00:00",
+  "added": "2026-12-24T14:54:44.950956+00:00",
+  "category": "research",
+  "headline": "Antagonist material and surface finish shape wear of a 3D-printed hybrid resin",
+  "summary": "Researchers tested how a 3D-printed hybrid resin (VarseoSmile Crown Plus) wears under a chewing simulator when opposed by different materials, with polished or glazed surfaces. Wear was highest against IPS Empress CAD (LEU), and lower when the resin was opposed by its own material (R3D). Glazing reduced vertical wear but increased surface roughness after the wear simulation, and the resin contained about 33% inorganic filler by thermogravimetric analysis.",
+  "why": "Clinicians placing 3D-printed resin restorations should note that the opposing tooth or restoration material and the surface finish both affect how fast the material wears, which bears on material choice and occlusal adjustment."
+ },
+ {
+  "id": "923b7df6076e",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43235769/",
+  "source": "J Prosthodont",
+  "published": "2026-12-24T14:54:44.950956+00:00",
+  "added": "2026-12-24T14:54:44.950956+00:00",
+  "category": "research",
+  "headline": "Full-mouth digital implant rehabilitation in a patient with mucous membrane pemphigoid",
+  "summary": "This case report describes full-mouth digital implant rehabilitation in a 71-year-old woman with oral-predominant mucous membrane pemphigoid and several systemic conditions. After disease activity was stabilized and the team coordinated care, treatment proceeded in stages, including atraumatic extractions, platelet-rich fibrin bone grafting, and implant-supported full-arch prostheses placed with a fully digital immediate loading protocol. Temporary restorations were followed by definitive monolithic zirconia prostheses, and the patient had healing without disease flare and reported better comfort, function, and quality of life.",
+  "why": "It shows that implant full-arch treatment with digital workflows may be feasible in patients with autoimmune mucosal disease when disease control and gentle surgery come first, though the authors stress long-term peri-implant monitoring is still needed."
+ },
+ {
+  "id": "0b5a1583be41",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43235758/",
+  "source": "J Prosthodont",
+  "published": "2026-12-24T14:54:44.950956+00:00",
+  "added": "2026-12-24T14:54:44.950956+00:00",
+  "category": "research",
+  "headline": "Resin 3-unit inlay-retained bridges: DLP-printed group resisted fracture best",
+  "summary": "An in vitro study compared 3-unit mandibular inlay-retained fixed dental prostheses replacing a second premolar, made from three resin-based workflows: SLA-printed, DLP-printed, and milled resin-matrix ceramic. After adhesive cementation and 10,000 thermal cycles, the DLP-printed group had the highest mean and characteristic fracture loads, while the milled group showed the highest numerical Weibull modulus, though the Weibull moduli did not differ significantly. The SLA-printed group had the lowest fracture loads.",
+  "why": "For clinicians considering resin-based inlay-retained bridges, the fabrication workflow may affect fracture resistance, but the authors caution the results apply only to the workflows tested and do not show one technology is inherently better."
+ },
+ {
+  "id": "2dca8824197f",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43236303/",
+  "source": "Case Rep Anesthesiol",
+  "published": "2026-12-24T14:54:44.950956+00:00",
+  "added": "2026-12-24T14:54:44.950956+00:00",
+  "category": "research",
+  "headline": "Volatile- and propofol-free anesthesia protocol used in child of Venezuelan ancestry for dental work",
+  "summary": "A case report describes a 4-year-old boy with maternal Venezuelan ancestry who had full-mouth dental rehabilitation under general anesthesia without volatile agents or propofol, using ketamine and dexmedetomidine with EEG depth monitoring. The procedure finished without complications, recovery returned to baseline, and the child had a positive Frankl score at three weeks. The authors note that ancestry was found only through a direct verbal question, since it was missing from the standard written health history form, and that genetic testing was not available at their institution.",
+  "why": "Dentists treating children under general anesthesia may need to ask directly about maternal Venezuelan lineage, since standard intake forms may not capture this risk, and anesthesia plans may need to change accordingly."
+ },
+ {
+  "id": "4ddf737b2dc6",
+  "url": "https://www.dentistrytoday.com/silent-night-hardly-what-holiday-snoring-tells-dentists-about-the-airway/",
+  "source": "Dentistry Today",
+  "published": "2026-12-24T12:00:00+00:00",
+  "added": "2026-12-24T14:54:44.950956+00:00",
+  "category": "clinical",
+  "headline": "Holiday Snoring Can Signal Airway Problems Dentists Should Screen For",
+  "summary": "An article from Dentistry Today argues that snoring, silent breathing pauses, and gasping noticed during shared holiday stays can point to real airway concerns rather than online breathing hype. It lists daytime symptoms such as dry mouth on waking, morning headaches, and fatigue that alongside those night signs can suggest obstructive sleep apnea. It also notes that open-mouth sleeping is often a workaround for nasal blockage from causes like allergic rhinitis, a deviated septum, or enlarged tonsils and adenoids.",
+  "why": "Patients returning from holiday stays may report nighttime breathing observations from family members, giving dentists a prompt to ask about snoring, daytime symptoms, and nasal obstruction during hygiene visits."
+ },
+ {
+  "id": "fcb723b21ef2",
+  "url": "https://www.dentistrytoday.com/perry-lowe-discusses-periostom-and-bioarmor-at-premier-dental/",
+  "source": "Dentistry Today",
+  "published": "2026-12-24T11:11:00+00:00",
+  "added": "2026-12-24T14:54:44.950956+00:00",
+  "category": "products",
+  "headline": "Premier Dental CEO Discusses PerioStōm Distribution Deal and BioArmor Technology",
+  "summary": "In a Dentistry Today podcast, Senior Managing Editor Stan Goff interviews Perry Lowe, CEO of Premier Dental Products Company. They cover Premier's exclusive U.S. distribution partnership with Forward Science for PerioStōm, a non-drug oral wound dressing used after periodontal procedures, along with Premier's BioArmor antimicrobial composite technology.",
+  "why": "Dentists who perform periodontal procedures may learn about a new non-drug post-surgical wound dressing option and a new antimicrobial composite technology entering the U.S. market through Premier."
+ },
+ {
+  "id": "f1354c239dc2",
+  "url": "https://www.dental-tribune.com/news/study-explores-links-between-lifestyle-habits-antidepressant-use-and-bruxism/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-24T08:09:21+00:00",
+  "added": "2026-12-24T14:54:44.950956+00:00",
+  "category": "research",
+  "headline": "Study links lifestyle, antidepressant use and anxiety to bruxism signs",
+  "summary": "Researchers in Turkey studied how lifestyle habits, antidepressant use and anxiety relate to individual signs and symptoms potentially linked to bruxism. The participants were adults with no prior bruxism or temporomandibular disorder (TMD) diagnosis. The authors concluded that these factors are best considered together, since the interplay between behavioural, pharmacological and psychological influences makes causes hard to identify.",
+  "why": "Dentists assessing patients for bruxism-related signs may need to take habits, medication use and anxiety into account together rather than in isolation."
  }
 ]
