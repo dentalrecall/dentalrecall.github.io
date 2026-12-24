@@ -1,71 +1,5 @@
 [
  {
-  "id": "b27a7e2aff67",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43073110/",
-  "source": "Int J Oral Maxillofac Surg",
-  "published": "2026-11-24T06:08:24.597765+00:00",
-  "added": "2026-11-24T06:08:24.597765+00:00",
-  "category": "research",
-  "headline": "Tooth-registered surgical guides proposed for minimally invasive Le Fort I osteotomy",
-  "summary": "A technical note in the International Journal of Oral and Maxillofacial Surgery describes a CAD/CAM surgical guide system for Le Fort I osteotomy. The guides register on the maxillary incisors and canine on one side and are inserted independently on each side, which reduces guide size and the surgical exposure needed. The design combines osteotomy trajectory, fixation-hole predrilling and three-dimensional plate positioning in one device, but its reproducibility and accuracy have not yet been evaluated.",
-  "why": "For dentists involved in orthognathic planning, this offers a possible route to guided maxillary surgery with less skeletal exposure, though the authors say clinical accuracy is still unproven."
- },
- {
-  "id": "51a8edc4a8ea",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43073109/",
-  "source": "Int J Oral Maxillofac Surg",
-  "published": "2026-11-24T06:08:24.597765+00:00",
-  "added": "2026-11-24T06:08:24.597765+00:00",
-  "category": "research",
-  "headline": "Rare branchial cleft cyst extending behind the sternum removed through neck incision",
-  "summary": "A case report describes a 60-year-old woman with a three-month history of a painless swelling in the midline front of the neck. Imaging showed a large well-defined cyst below the hyoid bone that extended down behind the sternum, and it was completely excised through a neck approach without chest surgery. The authors note that this rare condition should be considered in the differential diagnosis of neck masses, and that early, thorough removal helps prevent recurrence.",
-  "why": "Although uncommon, a midline neck swelling can be a branchial cleft cyst with deep extension, so clinicians evaluating neck masses should keep it in the differential."
- },
- {
-  "id": "bccf9468f8e3",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43072730/",
-  "source": "Clin Implant Dent Relat Res",
-  "published": "2026-11-24T06:08:24.597765+00:00",
-  "added": "2026-11-24T06:08:24.597765+00:00",
-  "category": "research",
-  "headline": "In vitro study compares navigation, haptic robotic, and optical robotic implant systems",
-  "summary": "Researchers compared three proprietary computer-assisted implant systems: a dynamic navigation system, a haptic-feedback robotic system, and an optical guided robotic system. They placed 480 implants across 120 jaw models, covering partially and fully edentulous cases, and measured angle, platform, and apex deviations along with surgical time. Both robotic systems were significantly more accurate than the navigation system, while the haptic system was the fastest overall, and all three were judged clinically acceptable within the study's in vitro limits.",
-  "why": "Robotic guidance may offer more precise implant placement than dynamic navigation, though these in vitro results apply only to the specific systems tested and do not establish clinical outcomes."
- },
- {
-  "id": "bb23f4a3c128",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43073219/",
-  "source": "J Prosthodont",
-  "published": "2026-11-24T06:08:24.597765+00:00",
-  "added": "2026-11-24T06:08:24.597765+00:00",
-  "category": "research",
-  "headline": "Virtual occlusal records differ from clinical records for single implant crowns",
-  "summary": "A clinical study compared occlusal schemes for 25 single implant-retained monolithic crowns and their adjacent teeth, using intraoral scanning-based virtual registration against conventional articulating-paper records. Implant crowns showed significantly different numbers and quality of contacts between the virtual and clinical methods, while adjacent teeth had similar contact counts with some quality differences.",
-  "why": ""
- },
- {
-  "id": "51d7c537335d",
-  "url": "https://www.dental-tribune.com/news/adf-2026-learning-innovating-and-caring-together/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-24T06:07:22+00:00",
-  "added": "2026-11-24T06:08:24.597765+00:00",
-  "category": "events",
-  "headline": "ADF congress 2026 set to bring together French dental community",
-  "summary": "The French Dental Association has issued a welcome message for its 2026 annual congress, which it describes as the flagship event for the French dental profession. The congress draws more than 25,000 participants and around 300 exhibitors each year, including practitioners, assistants, technicians, students and industry representatives.",
-  "why": "For dentists, this is a large annual gathering where clinicians, staff, students and suppliers meet, offering a venue for continuing learning and networking with industry."
- },
- {
-  "id": "b4727399c247",
-  "url": "https://www.dentistrytoday.com/quick-technique-deep-caries-treatment/",
-  "source": "Dentistry Today",
-  "published": "2026-11-23T22:30:02+00:00",
-  "added": "2026-11-24T06:08:24.597765+00:00",
-  "category": "clinical",
-  "headline": "Case-based guide to treating deep caries while preserving tooth vitality",
-  "summary": "Dr. Joseph Pelerin walks through a case of extensive deep caries on teeth Nos. 20 and 30, covering evaluation, isolation, dentin handling and the final bite. He describes using Hemaseal & Cide dentin treatment to improve bonding and reduce postoperative sensitivity, with tooth No. 30 restored first using a core and crown. The excerpt is cut off before the full procedure and outcome are described.",
-  "why": "It offers a practical clinical workflow for deciding whether a deep lesion can be restored without endodontic treatment, though the excerpt provides only part of the technique."
- },
- {
   "id": "ca632c926d78",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43076837/",
   "source": "J Am Dent Assoc",
@@ -6312,5 +6246,181 @@
   "id": "047afdb7707a",
   "hidden": true,
   "added": "2026-12-23T19:07:07.388799+00:00"
+ },
+ {
+  "id": "3b2e89e6ab09",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212285/",
+  "source": "Br Dent J",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "Practical strategies for cultural humility in everyday dental practice",
+  "summary": "A narrative article in the British Dental Journal argues that cultural humility, an ongoing process of reflection and awareness of bias, is increasingly important for equitable dental care. It identifies six approaches for dental teams: embedding cultural humility across the patient pathway, communicating well and using interpreters, valuing diverse teams, engaging with local communities, creating inclusive clinical settings, and monitoring with feedback.",
+  "why": "The six strategies offer a concrete framework for reviewing how a practice communicates with patients, supports staff diversity, and tracks patient experience, and they tie into General Dental Council standards for the dental team."
+ },
+ {
+  "id": "918c7d7fec91",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212284/",
+  "source": "Br Dent J",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "Survey finds patient complaints weigh heavily on resident dentists in Yorkshire and the Humber",
+  "summary": "A Br Dent J survey of resident dentists in specialty training in secondary care in Yorkshire and the Humber received 32 responses from 75 invited, a 43% response rate. Of these respondents, 12 had received at least one patient complaint, and all rated their associated stress between 6 and 10 on a 1-10 scale. Respondents also reported inconsistent handling of how complaints were communicated to them and mixed views on the support they received.",
+  "why": "Complaints can take a real toll on newer clinicians, so practices and training programs may need consistent, structured support and open communication when a complaint arises."
+ },
+ {
+  "id": "058e51364daa",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212283/",
+  "source": "Br Dent J",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "Pilot chatbot answers dental trainee questions 24/7 and cuts routine emails",
+  "summary": "A three-month feasibility pilot in 2025 tested askTPD, a rules-based chatbot providing round-the-clock answers to common training questions, with 30 dental core trainees in the East of England. Engagement was high, feedback from all participants was positive, and routine training-related emails fell by about 56% compared with the same period before implementation.",
+  "why": "Automated first-line answers to routine training queries may reduce administrative workload for programme directors, though wider use would need clear content ownership, regular review and reliable escalation to human staff."
+ },
+ {
+  "id": "0947e4c44c05",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212282/",
+  "source": "Br Dent J",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "Finnish study finds clear aligner therapy linked to orthodontic malpractice claims",
+  "summary": "Researchers reviewed orthodontic injury claim decisions issued by Finland's Patient Insurance Centre from 2014 to 2025, finding 150 positive and 267 negative decisions. The most common complaints were unsatisfactory outcomes, unnoticed impacted canines, root resorption and relapse, with a deficient treatment plan the leading primary cause. Clear aligner therapy was identified as a predictor of this type of malpractice claim (odds ratio 10.4).",
+  "why": "Dentists providing clear aligner or other orthodontic treatment should prioritize accurate diagnosis and carefully considered treatment plans, since deficient planning drove the most claims in this dataset."
+ },
+ {
+  "id": "af660706f084",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234665/",
+  "source": "Int J Oral Maxillofac Surg",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "Scoping review maps preoperative optimization and risk tools for orthognathic surgery recovery",
+  "summary": "A scoping review of 21 studies covering 3,999 patients examined how nutritional status, laboratory values and anthropometric measures relate to enhanced recovery after orthognathic surgery. It was part of the FORCE initiative, which aims to produce the first evidence- and consensus-based enhanced recovery guideline for this procedure. The authors found the evidence overall to be of low to very low certainty.",
+  "why": "It suggests that checking and correcting anemia or iron deficiency and offering nutritional support before jaw surgery may help reduce complications, while routine coagulation tests alone may add little for otherwise healthy patients."
+ },
+ {
+  "id": "50c671d2f8dd",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234664/",
+  "source": "Int J Oral Maxillofac Surg",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "In-house 3D-printed splints match outsourced splints in reproducing planned occlusion",
+  "summary": "An in vitro retrospective study at Virginia Commonwealth University compared in-house 3D-printed splints with outsourced splints for orthognathic surgery, using 15 patients operated on in 2023 and 2024. Both splint types reproduced the virtually planned occlusion with a mean root mean square deviation of 0.19 mm, and equivalence testing confirmed the two workflows performed within a ±0.2 mm margin. The authors describe in-house fabrication as a viable alternative, while calling for further clinical validation.",
+  "why": "Practices or surgical teams that make splints in-house may be able to rely on that workflow for orthognathic cases without losing occlusal accuracy, though the findings are from a small in vitro study and still need clinical confirmation."
+ },
+ {
+  "id": "4d80b9ceef01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43216847/",
+  "source": "Br J Oral Maxillofac Surg",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "Same-day discharge after orthognathic surgery appears feasible, but evidence is limited",
+  "summary": "A systematic review of eight studies examined outpatient discharge on the day of orthognathic surgery. Same-day discharge was achieved in 95.9% of patients across day-case cohorts, with low rates of readmission (0.5%) and return to theatre (1.1%). The authors noted one serious intracranial haemorrhage linked to venous sinus thrombosis, that no study reported a calculable airway-complication rate, and that the included studies were observational with inconsistent protocols and outcome reporting.",
+  "why": "For dentists referring or co-managing orthognathic patients, the findings suggest same-day discharge can work in carefully selected patients, but the evidence base is weak and prospective standardised studies are still needed before it becomes routine."
+ },
+ {
+  "id": "f32df32e4fe3",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234714/",
+  "source": "J Prosthet Dent",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "Presurgical digital workflow for milled interim implant-supported crowns",
+  "summary": "A J Prosthet Dent video article describes a digital protocol in which the interim implant-supported crown is designed before surgery rather than after implant placement. Superimposition of files links the planned implant position to the restorative design, allowing a screw-retained crown on a titanium base to be designed in advance. The authors say the approach is meant to simplify immediate interim placement and reduce steps during the surgical visit.",
+  "why": "Designing the interim restoration before surgery may shorten the surgical appointment and reduce reliance on chairside fabrication, though the excerpt does not report outcome data."
+ },
+ {
+  "id": "94b1a0a19b9d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234707/",
+  "source": "Dent Mater",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "Mixed-powder ultrafast sintering yields translucent 5 mol% yttria-stabilized zirconia",
+  "summary": "Researchers mechanically mixed zirconia and yttria powders and sintered green bodies using ultrafast high-temperature sintering with a carbon felt heater, followed by a brief air anneal. The process produced crack-free, nearly fully dense 5 mol% YSZ within minutes, with translucency above the study's threshold and a mix of fine and coarse grains. The mixed powders preserved an uneven yttria distribution that produced a blend of strength-contributing and translucent zirconia phases.",
+  "why": "If the approach holds up, it could point toward faster zirconia sintering for dental restorations without sacrificing translucency, though this is an early materials study rather than a clinical finding."
+ },
+ {
+  "id": "9780734e4a01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234706/",
+  "source": "Dent Mater",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "Ultra-high irradiance 3 s curing of bulk-fill composites: conversion and delay compared",
+  "summary": "Researchers compared 3-second ultra-high irradiance exposures (from a Monet diode laser or an LED unit) with longer, lower-irradiance LED exposures on three bulk-fill composites, Tetric PowerFill, Opus Bulk Fill and Aura Bulk Fill. They measured degree of conversion at the bottom of 4-mm specimens over 12 minutes, the maximum polymerization rate, the onset delay, and temperature rise. The 3-second ultra-high exposures raised polymerization rate in all three materials and lowered 12-minute conversion in Aura Bulk Fill and Opus Bulk Fill compared with the longer LED exposures, while Tetric PowerFill conversion did not differ significantly. Polymerization onset at the bottom was longest for Aura Bulk Fill.",
+  "why": "Curing protocol and material choice affect how fully the bottom of a bulk-fill restoration cures and how long polymerization takes to begin, so clinicians should check manufacturer guidance before using rapid 3-second protocols."
+ },
+ {
+  "id": "ecbad780ebee",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234143/",
+  "source": "J Dent",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "Longer restoration delays and weaker endodontic or restorative quality linked to poorer root canal outcomes",
+  "summary": "This retrospective cohort of 689 teeth in 546 patients studied how the time to a permanent full-coverage restoration and the quality of root canal and restorative work relate to outcomes after primary nonsurgical root canal treatment. Overall success was 67.9%, and success was highest when both phases were graded sound (81.2%) and lowest when both were poor (36.1%). A longer restorative interval was independently associated with lower odds of success, and a preoperative periapical index of 3 or higher was also linked to poorer outcomes.",
+  "why": "It suggests that prompt placement of a well-sealed definitive restoration and attention to both endodontic and restorative quality may matter for retaining treated teeth, though the study is associative and the interim restoration was not recorded."
+ },
+ {
+  "id": "c0a3f37f3604",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234142/",
+  "source": "J Dent",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "Averaged digital closure records reduced chairside adjustment of posterior CAD/CAM restorations",
+  "summary": "In a clinical study of 12 patients with bilateral posterior occlusal support loss, two ways of recording centric relation were compared using paired maxillary posterior CAD/CAM restorations. The method using a customized anterior plateau and jaw-motion tracking, with a target position averaged from repeated digital closures, required less projected occlusal surface adjustment (median 6.6 vs 23.0 mm²) and a lower composite adjustment score than bimanual manipulation with a wax record and intraoral bite scan. Assessors were blinded and the sets were evaluated in randomized order.",
+  "why": "For dentists rehabilitating patients with posterior occlusal collapse, the averaged digital jaw-tracking workflow may mean less chairside grinding of CAD/CAM restorations, though the study is small and compares complete workflows rather than isolating individual steps."
+ },
+ {
+  "id": "30cf310b8097",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234669/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "Systematic review finds wide variation in saliva flow testing for dry mouth trials",
+  "summary": "A systematic review mapped how sialometry (salivary flow measurement) was done in 228 interventional dry mouth studies from 37 countries, published between 2001 and 2023. Unstimulated whole saliva collection was the most common method, followed by stimulated whole saliva collection, with absorbent device methods and gland-specific measurements used less often. The authors found substantial differences in collection protocols, participant instructions, stimulus types, and how procedures were reported.",
+  "why": "Because saliva flow tests are inconsistently performed and reported across studies, comparing dry mouth treatment results is difficult, and the authors call for standardized protocols and a minimum reporting checklist."
+ },
+ {
+  "id": "530fa20065cd",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234670/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "Ultrasonography matches CBCT for measuring inflammatory and cystic jaw lesions",
+  "summary": "A retrospective study compared lesion depth measurements from ultrasonography with cone-beam CT in 50 patients with inflammatory or cystic jaw lesions confirmed by histopathology. Three patients were excluded because thick cortical bone blocked ultrasound visibility, leaving 47 lesions for comparison. The two methods agreed closely, with a very strong positive correlation between their measurements, and the authors suggest ultrasound can complement CBCT when cortical bone is thinned or perforated.",
+  "why": "For clinicians, this suggests ultrasound may be a useful adjunct to CBCT for assessing intraosseous jaw lesions, particularly where the cortical plate is thin or breached, though it is a single retrospective study and ultrasound was not visible through thick cortical bone."
+ },
+ {
+  "id": "cf159b6e1b3c",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234668/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-24T06:20:57.398619+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "research",
+  "headline": "Physiologic oral pigmentation in Latin America: multicenter cross-sectional study",
+  "summary": "A cross-sectional study across seven oral medicine services in seven Latin American countries, enrolling participants from 2022 to 2025, examined physiologic oral pigmentation (POP), a common benign mucosal variation. Among 280 analyzed participants, 117 had POP, with the gingiva the most commonly affected site (63.2% of those with POP). Higher Fitzpatrick skin phototypes (IV-VI) were strongly associated with POP, while increasing age was inversely associated and sex was not.",
+  "why": "Dentists examining gingival pigmentation in patients with darker skin tones can recognize POP as a benign variant, which helps avoid mistaking it for a pigmented lesion that needs workup."
+ },
+ {
+  "id": "fc6e66d33463",
+  "url": "https://www.dentistrytoday.com/spotitearly-patent-strengthens-breath-based-early-cancer-detection/",
+  "source": "Dentistry Today",
+  "published": "2026-12-24T05:52:00+00:00",
+  "added": "2026-12-24T06:20:57.398619+00:00",
+  "category": "business",
+  "headline": "SpotitEarly Receives USPTO Notice of Allowance for Breath-Based Cancer Detection Patent",
+  "summary": "SpotitEarly announced that the USPTO issued a Notice of Allowance for its patent application covering AI and trained animals used to detect disease. The allowed claims cover core parts of its LUCID 2.0 platform, which pairs trained detection dogs and sensors with machine learning to find disease-linked molecular signatures in biological samples. The company also cited a prospective, double-blind clinical study of 1,386 participants published in Scientific Reports.",
+  "why": "This is a company-announced patent milestone for a breath-based cancer screening technology and does not yet change clinical practice; dentists should treat it as early-stage industry news rather than a diagnostic tool."
  }
 ]
