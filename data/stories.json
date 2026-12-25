@@ -1,38 +1,5 @@
 [
  {
-  "id": "de79e8cfaa9f",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43077486/",
-  "source": "Clin Exp Dent Res",
-  "published": "2026-11-25T02:34:47.322599+00:00",
-  "added": "2026-11-25T02:34:47.322599+00:00",
-  "category": "research",
-  "headline": "Sedation need index and patient-desired awareness during dental care are related but distinct",
-  "summary": "A single-center cross-sectional study of 153 Chinese adult dental patients compared Indicator of Sedation Need (IOSN) categories with the level of consciousness patients said they wanted during treatment. Using multinomial logistic regression, higher dental treatment complexity and higher dental anxiety scores were linked to uncertainty and deeper sedation preferences, while prior treatment experience was linked to lower odds of wanting to be drowsy but unaware of the process. The authors caution that the \"Uncertain\" group was small and its estimates imprecise.",
-  "why": "The findings suggest the IOSN should not be treated as a substitute for asking patients what level of awareness they want, and it should be used alongside a formal pre-sedation safety assessment."
- },
- {
-  "id": "0ee89932e7d2",
-  "url": "https://www.dentistrytoday.com/which-alien-beanie-landed-in-your-dental-lab/",
-  "source": "Dentistry Today",
-  "published": "2026-11-24T21:24:47+00:00",
-  "added": "2026-11-25T02:34:47.322599+00:00",
-  "category": "products",
-  "headline": "Alien Milling Technologies launches online archive of its Alien Beanie editions",
-  "summary": "Alien Milling Technologies has opened an Official Editions archive cataloging every official Alien Beanie by year, so owners can match their hat to its edition. The site also offers a designer where users can customize a beanie's crown, cuff, logo, and tag, with more than 250 yarn colors available. The beanies, first made in 2021 for dental lab technicians attending LMT Lab Day Chicago, have mostly been handed out at lab trade shows.",
-  "why": ""
- },
- {
-  "id": "1a595b2b8d47",
-  "url": "https://orthodonticproductsonline.com/practice-products/software/practice-management-software/orthofi-greyfinch-integration-practice-management/",
-  "source": "Orthodontic Products",
-  "published": "2026-11-24T20:27:26+00:00",
-  "added": "2026-11-25T02:34:47.322599+00:00",
-  "category": "tech",
-  "headline": "OrthoFi and Greyfinch to Integrate Financial and Practice Management Platforms",
-  "summary": "OrthoFi has announced an upcoming integration between its financial platform and Greyfinch's cloud-based practice management system. The goal is a unified digital workflow for orthodontic practices, from the initial consultation through ongoing payment management. The companies say the integration will sync patient information, appointments, and financial records automatically and show live payment statuses on patient profiles.",
-  "why": "Orthodontic practices using either system could see less duplicate data entry and earlier visibility of overdue patient balances, though the excerpt does not give a release date or pricing."
- },
- {
   "id": "96704dcd6a6a",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43079929/",
   "source": "J Dent Res",
@@ -6356,5 +6323,137 @@
   "headline": "Travis Rodgers Joins The Dentisphere as Co-Founder and President",
   "summary": "Dental technology veteran Travis Rodgers has joined The Dentisphere, an online marketplace linking dental professionals with events, vendors, speakers, and consultants, as co-founder and president. He will lead brand, marketing, and demand generation, working alongside CEO Alicia Dieujuste. The platform reports more than 450 events, 600 vendors, 85 speakers, and over 1,800 dental professionals as members.",
   "why": "For dentists, the platform offers one place to find continuing education events and compare vendors, and its growth may give practices a more direct route to newer dental products."
+ },
+ {
+  "id": "9c6acdbde2e7",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212278/",
+  "source": "Br Dent J",
+  "published": "2026-12-25T09:10:22.062541+00:00",
+  "added": "2026-12-25T09:10:22.062541+00:00",
+  "category": "research",
+  "headline": "Peripheral calcifying odontogenic cyst in an older adult: case report and literature review",
+  "summary": "This British Dental Journal article describes a peripheral calcifying odontogenic cyst (PCOC), the soft tissue counterpart of the intraosseous form, found on the gingiva near a maxillary molar in a 63-year-old man. The authors also reviewed previously published cases in older adults. Based on that review, PCOCs in geriatric patients seem more likely to occur on edentulous gingiva, show underlying bone saucerisation, recur more often, and warrant at least three years of post-operative follow-up compared with other age groups.",
+  "why": "Clinicians examining older patients should consider PCOC in gingival lesions, especially on edentulous ridges, and plan longer surveillance after removal because of its higher recurrence rate."
+ },
+ {
+  "id": "0829747b42f7",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212277/",
+  "source": "Br Dent J",
+  "published": "2026-12-25T09:10:22.062541+00:00",
+  "added": "2026-12-25T09:10:22.062541+00:00",
+  "category": "research",
+  "headline": "Dentistry needs clinical assurance before routine use of large language models",
+  "summary": "An article in the British Dental Journal argues that large language models are entering dental practice faster than the evidence needed to judge them. It notes that many evaluations rely on benchmark or retrospective accuracy rather than prospective clinical validation. The author contends that LLM errors are dangerous because they can sound clinically convincing, and that proportionate assurance scaled to risk should precede routine chairside use.",
+  "why": "Dentists using AI tools for treatment planning, documentation or patient communication should expect that plausible but wrong LLM output could affect decisions, records and patient understanding, so verification matters before relying on these tools."
+ },
+ {
+  "id": "220deebb3f03",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241199/",
+  "source": "Dent Mater",
+  "published": "2026-12-25T09:10:22.062541+00:00",
+  "added": "2026-12-25T09:10:22.062541+00:00",
+  "category": "research",
+  "headline": "Endodontic sealers' effect on multispecies biofilms fades after setting",
+  "summary": "An in vitro study tested four root canal sealers (AH Plus, BioRoot RCS, GuttaFlow 2 and GuttaFlow Bioseal) at several setting stages against early and mature 10-species biofilms grown on their surfaces. AH Plus and BioRoot RCS reduced early biofilm counts when freshly mixed and initially set, and AH Plus also did so at 1 and 28 days, though its effect weakened over time. Only freshly mixed and initially set AH Plus reduced mature 64-hour biofilms, and the GuttaFlow sealers had no effect on biofilm formation.",
+  "why": "Sealer antimicrobial claims based on freshly mixed material tested against single bacterial species may overstate how well sealers perform against established biofilms in a canal."
+ },
+ {
+  "id": "9e0a900e06cb",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241198/",
+  "source": "Dent Mater",
+  "published": "2026-12-25T09:10:22.062541+00:00",
+  "added": "2026-12-25T09:10:22.062541+00:00",
+  "category": "research",
+  "headline": "MMP-8-responsive hydrogel releases antimicrobial peptide to kill oral biofilms",
+  "summary": "Researchers built an injectable, light-cured hydrogel using a peptide linker designed to break down in the presence of MMP-8, an enzyme, and loaded it with the antimicrobial peptide DJK-5. The hydrogel degraded faster in MMP-8 than in PBS, releasing more DJK-5, and higher MMP-8 concentrations produced faster release. DJK-5 released in MMP-8 killed significantly more bacteria in dental plaque and Porphyromonas gingivalis biofilms than release in PBS.",
+  "why": "This is early laboratory work suggesting a future drug-delivery approach that releases antimicrobial treatment on demand in response to disease-related enzyme activity, but it has not yet been tested clinically in patients."
+ },
+ {
+  "id": "10164682700f",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43240785/",
+  "source": "J Dent",
+  "published": "2026-12-25T09:10:22.062541+00:00",
+  "added": "2026-12-25T09:10:22.062541+00:00",
+  "category": "research",
+  "headline": "Intraoral scan registration matches CBCT registration accuracy in robotic implant surgery",
+  "summary": "A retrospective study of 78 partially edentulous patients who received 124 implants with robotic computer-assisted implant surgery compared intraoral scan-based and cone-beam CT-based preoperative registration. Placement accuracy for coronal, apical, and angular deviations, as well as fiducial registration error, showed no statistically significant difference between the two methods. The authors noted that equivalence or non-inferiority was not formally established, so the findings need confirmation in prospective trials and other systems.",
+  "why": "For selected patients with stable remaining teeth using the evaluated system, an intraoral scan could possibly replace a preoperative CBCT scan for robotic implant planning, though broader validation is still needed."
+ },
+ {
+  "id": "7f8f4b6fc88c",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43240784/",
+  "source": "J Dent",
+  "published": "2026-12-25T09:10:22.062541+00:00",
+  "added": "2026-12-25T09:10:22.062541+00:00",
+  "category": "research",
+  "headline": "Printer model and build angle affect accuracy of 3D-printed overlay restorations",
+  "summary": "Researchers compared four DLP printers (Asiga Max, Photon D2, Photon Ultra, and SEGA) building overlay restorations at 0°, 45°, and 90° from the same CAD file and resin. Trueness and precision were measured against the reference design across the whole restoration surface, the intaglio surface, and four sections. Printer choice and build angle both significantly influenced deviations, with Asiga Max and Photon D2 generally performing more consistently than SEGA and Photon Ultra.",
+  "why": "Printer selection and build orientation can change how well printed overlays fit, so practices using in-house DLP printing should consider both when choosing equipment and workflows, though price did not predict accuracy."
+ },
+ {
+  "id": "2a95cea32dff",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43240783/",
+  "source": "J Dent",
+  "published": "2026-12-25T09:10:22.062541+00:00",
+  "added": "2026-12-25T09:10:22.062541+00:00",
+  "category": "research",
+  "headline": "Chewing difficulty and weaker bite force linked to higher mortality risk in review",
+  "summary": "A systematic review and meta-analysis of longitudinal studies pooled data from 16 studies on masticatory function and death. Self-reported chewing dysfunction was associated with a 25% higher risk of all-cause mortality, and people in the lowest tertile of maximum bite force had a 56% higher risk than those in the highest tertile. Subjective chewing dysfunction was also linked to cardiovascular mortality, though with substantial heterogeneity between studies.",
+  "why": "Simple, non-invasive chewing and bite force assessments may help dentists flag older patients at higher mortality risk during routine check-ups, though the authors call for more large prospective studies."
+ },
+ {
+  "id": "5abb48c958dd",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241156/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-25T09:10:22.062541+00:00",
+  "added": "2026-12-25T09:10:22.062541+00:00",
+  "category": "research",
+  "headline": "Dexamethasone-soaked gelatin sponge lowers pain after third molar surgery in split-mouth trial",
+  "summary": "In a randomized split-mouth trial of 22 participants (44 surgical sites), placing a dexamethasone-impregnated absorbable gelatin sponge after bilateral mandibular third molar removal reduced pain compared with a plain sponge on Days 2 and 7. Facial swelling, measured as facial distances, decreased more between Days 2 and 7 at the dexamethasone sites. The authors note the small single-center sample, short 7-day follow-up, and lack of preoperative facial measurements as limits on generalizability.",
+  "why": "For dentists who perform third molar extractions, this suggests a dexamethasone-loaded gelatin sponge may help control postoperative pain and swelling, though the small, single-center study warrants caution before routine use."
+ },
+ {
+  "id": "bbd0129de806",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241155/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-25T09:10:22.062541+00:00",
+  "added": "2026-12-25T09:10:22.062541+00:00",
+  "category": "research",
+  "headline": "Systematic review finds wide variation in outcomes used in burning mouth syndrome trials",
+  "summary": "Researchers reviewed interventional studies on burning mouth syndrome published from 1994 to 2025, identifying 144 studies with 7,623 participants, mostly from Europe and Asia. The 340 outcomes they found were grouped mainly as physiological or clinical measures and life impact, with symptom burden the most common domain. No single outcome domain was reported in every study, which the authors attribute to differing outcome choices across research.",
+  "why": "Because trials on burning mouth syndrome measure very different things, it is hard to compare treatment results, and the work supports a standard core outcome set that could make future evidence clearer for clinicians."
+ },
+ {
+  "id": "1b83bd03ea3e",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241158/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-25T09:10:22.062541+00:00",
+  "added": "2026-12-25T09:10:22.062541+00:00",
+  "category": "research",
+  "headline": "Consensus picks two outcome instruments for oral lichen planus trials",
+  "summary": "An international workshop reviewed 356 studies and identified 220 outcome measurement instruments for oral lichen planus, narrowing them to eight for consensus voting. The REU score was chosen to measure lesion severity and the Pain Numerical Rating Scale was chosen for symptoms. No suitable instruments were found for the other nine domains of the core outcome set.",
+  "why": "Dentists treating oral lichen planus may see more standardized outcome reporting in future trials, but most of the core outcome set still lacks validated tools for measuring results."
+ },
+ {
+  "id": "e4a8ff7561f3",
+  "url": "https://www.dental-tribune.com/news/dynamic-virtual-patient-in-full-mouth-rehabilitation-using-a-3d-printed-multifunctional-intra-oral-device/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-25T07:46:01+00:00",
+  "added": "2026-12-25T09:10:22.062541+00:00",
+  "category": "clinical",
+  "headline": "Combining scan and jaw-tracking data into a dynamic virtual patient for full-mouth rehabilitation",
+  "summary": "Digital full-mouth rehabilitation often uses several separate datasets, such as intra-oral scans or impressions, facial scans, jaw relation records and jaw tracking data. The article describes aligning these datasets in one 3D environment to build a \"dynamic virtual patient.\" This lets the planned treatment be assessed against the dental arches, facial appearance and mandibular movement together.",
+  "why": "For clinicians planning complex rehabilitations, this approach offers a way to check a proposed prosthetic plan against both the bite and the patient's face and jaw movement before treatment begins."
+ },
+ {
+  "id": "c29dd5b50037",
+  "url": "https://www.dentistrytoday.com/jobley-earns-g2-recognition-as-dental-hiring-grows-fivefold/",
+  "source": "Dentistry Today",
+  "published": "2026-12-25T07:03:00+00:00",
+  "added": "2026-12-25T09:10:22.062541+00:00",
+  "category": "business",
+  "headline": "Jobley Earns G2 Recognition as Dental Hiring Through the Platform Grows Fivefold",
+  "summary": "Jobley, a U.S. hiring platform for dental and healthcare professionals, was named a Leader in G2's Winter 2027 Job Search Sites report for the fourth straight quarter and a Momentum Leader for the first time. Its average monthly dental hires grew more than fivefold in the first 11 months of 2026 compared with full-year 2025, and its hiring success rate nearly doubled. The platform's network also expanded to 1.6 times as many dental practices and 2.7 times as many dental professionals as at the start of the year.",
+  "why": "For practices struggling to fill roles, a growing pool of dental practices and professionals on a hiring platform may offer more recruiting options, though the excerpt is promotional-leaning and its G2 rankings rely on user reviews and market data rather than independent hiring outcomes."
  }
 ]
