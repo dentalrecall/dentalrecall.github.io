@@ -1,104 +1,5 @@
 [
  {
-  "id": "5ca053336a94",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43094320/",
-  "source": "J Dent Res",
-  "published": "2026-11-26T15:26:06.364618+00:00",
-  "added": "2026-11-26T15:26:06.364618+00:00",
-  "category": "research",
-  "headline": "Periodontal Links to Other Diseases May Reflect a Broader Pattern, Not Specific Ties",
-  "summary": "Using data from the US Population Assessment of Tobacco and Health cohort, researchers tested 24 baseline exposures, four periodontal and 20 nonperiodontal, against 23 self-reported incident diseases. Most of the 526 models showed positive associations, and periodontal exposures looked similar to nonperiodontal ones. The authors conclude that single-exposure, single-outcome periodontal-systemic associations should be interpreted cautiously.",
-  "why": ""
- },
- {
-  "id": "b87a80ea6502",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43086588/",
-  "source": "Clin Implant Dent Relat Res",
-  "published": "2026-11-26T15:26:06.364618+00:00",
-  "added": "2026-11-26T15:26:06.364618+00:00",
-  "category": "research",
-  "headline": "Zirconia crown on titanium base: marginal gap and bacteria at the cement margin",
-  "summary": "An in vitro study tested anterior monolithic zirconia crowns cemented with resin cement onto titanium base abutments and screwed to implants, before and after fatigue loading. Specimens were exposed to Streptococcus mutans and Aggregatibacter actinomycetemcomitans, with or without saliva, and examined by scanning electron microscopy. Fatigue loading did not produce a statistically significant change in marginal gap size, though gaps ranged from 13 to 240 μm, and bacteria accumulated at the cement margin in all groups.",
-  "why": "Bacteria gathering at the cement margin within the transmucosal zone, plus wide gap variation, suggests cementation technique and margin placement may matter for peri-implant health with implant-supported zirconia crowns."
- },
- {
-  "id": "d63c81bd9481",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43094432/",
-  "source": "Int J Paediatr Dent",
-  "published": "2026-11-26T15:26:06.364618+00:00",
-  "added": "2026-11-26T15:26:06.364618+00:00",
-  "category": "research",
-  "headline": "Dental general anaesthesia for children in Latvia quadrupled from 2005 to 2020",
-  "summary": "A retrospective study of records from Latvia's main national provider tracked paediatric dental treatment under general anaesthesia (DGA) over 2005 to 2020. Sessions rose fourfold, from 395 to 1,627, even though the child population fell, with children getting older, receiving fewer treated teeth per session after 2011, and returning more often. Private payment grew sharply before falling again by 2020, and most of the increase came from children without disability.",
-  "why": "It suggests that rising reliance on GA for child caries may reflect a lower threshold for care rather than worse disease, supporting a shift toward preventive and minimally invasive treatment in general practice."
- },
- {
-  "id": "26aa5fabd6eb",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43094184/",
-  "source": "Int J Risk Saf Med",
-  "published": "2026-11-26T15:26:06.364618+00:00",
-  "added": "2026-11-26T15:26:06.364618+00:00",
-  "category": "research",
-  "headline": "Oral midazolam at 0.5 mg/kg balances sedation and recovery in pediatric dental trial",
-  "summary": "A randomized controlled trial of 30 children aged 4 to 9 compared oral midazolam at 0.25, 0.5, and 0.75 mg/kg for dental procedures. Sedation depth rose with dose, while the 0.5 mg/kg group showed the best anxiolysis, cooperation, and recovery, and the 0.75 mg/kg group had deeper sedation and significantly longer recovery.",
-  "why": "The findings suggest a 0.5 mg/kg oral midazolam dose may offer the best trade-off between effective sedation and quick recovery for young pediatric dental patients, though the small sample of 30 limits how far this can be generalized."
- },
- {
-  "id": "e0b93c2d3826",
-  "url": "https://www.dental-tribune.com/news/upcoming-roots-symposium-to-explore-advances-in-contemporary-endodontics/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-26T12:25:49+00:00",
-  "added": "2026-11-26T15:26:06.364618+00:00",
-  "category": "events",
-  "headline": "roots Symposium 2026 to cover advances in contemporary endodontics",
-  "summary": "Dental Tribune International is hosting the roots Symposium 2026, a free online event on endodontics, on its DT Study Club platform. The symposium is scheduled for 4 December and will focus on endodontic materials, technologies and treatment strategies. Organizers say it will offer evidence-based insights and practical clinical guidance.",
-  "why": "Dentists who want to keep up with endodontic materials and techniques can attend this free online program to get current, practical guidance for root canal and tooth-preservation work."
- },
- {
-  "id": "2b3405403590",
-  "url": "https://www.dentistrytoday.com/curve-dental-to-launch-integrated-phone-system-curve-voice/",
-  "source": "Dentistry Today",
-  "published": "2026-11-26T11:11:00+00:00",
-  "added": "2026-11-26T15:26:06.364618+00:00",
-  "category": "products",
-  "headline": "Curve Dental to Launch Curve Voice, a Phone System Built Into Its Practice Software",
-  "summary": "Curve Dental has announced an upcoming launch of Curve Voice, a dental office phone system that works natively within its all-in-one practice management software. The system combines calls, voicemail, texting, and call analytics with patient records and office workflows, and it offers 24/7 coverage and an AI Receptionist.",
-  "why": "Practices using separate phone systems may find that a phone tied directly to patient records reduces duplicate data entry, missed follow-ups, and after-hours coverage gaps."
- },
- {
-  "id": "f11468472334",
-  "url": "https://www.dental-tribune.com/news/exocad-launches-exoplan-3-3-chemnitz-with-expanded-guide-design-options/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-26T08:54:22+00:00",
-  "added": "2026-11-26T15:26:06.364618+00:00",
-  "category": "products",
-  "headline": "Exocad releases exoplan 3.3 Chemnitz with expanded surgical guide options",
-  "summary": "Exocad, an Align Technology company, has released exoplan 3.3 Chemnitz, the newest version of its implant planning software. The update adds features for designing stackable and bone-supported surgical guides, along with workflow changes meant to speed up implant planning. A new guide composer and automation tools let users customize guides to each patient's anatomy and cut planning time.",
-  "why": ""
- },
- {
-  "id": "19f1b964acbd",
-  "url": "https://www.dental-tribune.com/news/addressing-oral-health-inequalities-why-a-life-course-approach-matters/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-26T08:30:47+00:00",
-  "added": "2026-11-26T15:26:06.364618+00:00",
-  "category": "research",
-  "headline": "Life-course approach could strengthen efforts to reduce oral health inequalities",
-  "summary": "A recent review examines how a life-course perspective can be combined with established public health strategies to prevent oral disease and inform policy. The authors use caries as an example to show how prevention can be coordinated across life stages and at individual, community and population levels. The article notes that interventions often focus on oral health education and individual behaviour change, even though socio-economic causes of inequalities are well known.",
-  "why": "It suggests that preventive care may work better when planned across a patient's lifetime and across community and policy levels, not only through individual education and behaviour advice."
- },
- {
-  "id": "671ee3506b11",
-  "url": "https://www.dentistrytoday.com/ktr-crowns-rebrands-and-launches-new-website/",
-  "source": "Dentistry Today",
-  "published": "2026-11-26T06:06:00+00:00",
-  "added": "2026-11-26T15:26:06.364618+00:00",
-  "category": "products",
-  "headline": "KTR Crowns Rebrands as Kids Tooth Restoration with New Ordering Website",
-  "summary": "KTR Crowns, a supplier of preformed pediatric crowns for primary teeth, has rebranded as Kids Tooth Restoration and moved its full catalog to ktrcrowns.com. The crowns themselves are unchanged, and practices that previously bought through Pediatric Dental Resource can now order directly, with account pricing, order history, and downloadable invoices. The site also offers sizing tools, preparation guides, sizing charts, and free samples.",
-  "why": "Offices that currently buy pediatric zirconia or stainless steel crowns can switch to ordering directly from the supplier, with no change to the product itself, and can use the new site's sizing resources and samples when evaluating crown systems."
- },
- {
   "id": "7e77b20fa856",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43096961/",
   "source": "Am J Orthod Dentofacial Orthop",
@@ -6059,5 +5960,16 @@
   "headline": "Enduring Ventures Acquires Avēsis; Lukas Ruecker Named CEO",
   "summary": "An affiliate of Enduring Ventures, a long-term holding company, has completed its acquisition of Avēsis, a vision and dental benefits company serving health plans, employers, and their members. Lukas Ruecker, formerly President of EyeMed Vision Care and past Chairman of the National Association of Vision Care Plans, will become CEO effective December 2026. Avēsis says it will keep its existing brands and service channels, and its leadership team will continue to run day-to-day operations.",
   "why": "For dentists, the ownership change and new leadership at a dental benefits company may affect how plan-based patient coverage and provider services are administered, though the company says current contacts and service channels will remain in place."
+ },
+ {
+  "id": "9838c58168af",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43242353/",
+  "source": "Clin Implant Dent Relat Res",
+  "published": "2026-12-26T16:29:57.326376+00:00",
+  "added": "2026-12-26T16:29:57.326376+00:00",
+  "category": "research",
+  "headline": "Ridge preservation at multiple adjacent extraction sites: survival similar, fewer later augmentations",
+  "summary": "This retrospective cohort study compared implants placed at multiple adjacent extraction sites that received alveolar ridge preservation (ARP) with sites that healed spontaneously, using propensity score matching to balance patient and site characteristics. Implant survival and annual peri-implant marginal bone loss did not differ significantly between the two groups, with seven implant failures overall (2 ARP, 5 SH). ARP was, however, associated with lower odds of later bone augmentation, particularly vertical augmentation, though the authors urge caution given the retrospective design and possible residual confounding.",
+  "why": "For clinicians planning implants after multiple adjacent extractions, ARP did not show a measurable survival or bone loss benefit here, but it was linked to fewer secondary augmentation procedures, a possible factor in treatment planning and case cost, pending stronger evidence."
  }
 ]
