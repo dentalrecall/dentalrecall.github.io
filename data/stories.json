@@ -1,27 +1,5 @@
 [
  {
-  "id": "7e77b20fa856",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43096961/",
-  "source": "Am J Orthod Dentofacial Orthop",
-  "published": "2026-11-27T00:39:14.593313+00:00",
-  "added": "2026-11-27T00:39:14.593313+00:00",
-  "category": "research",
-  "headline": "Localized 50-Hz vibration cut orthodontic root resorption more than quadrant-wide 30-Hz vibration",
-  "summary": "A split-mouth study of 58 maxillary first premolars from 29 orthodontic patients compared two vibration protocols during 28 days of a 150 g buccal force. Localized single-tooth vibration at 50 Hz for 10 minutes daily significantly reduced root resorption, particularly on palatal and mesial surfaces and in the apical third, while quadrant-wide 30-Hz vibration for 20 minutes daily did not significantly reduce it. Micro-CT measurements showed the localized protocol produced a greater reduction than the quadrant-wide one.",
-  "why": "This suggests that the vibration device and its settings may matter for limiting orthodontically induced root resorption, though the findings come from one split-mouth study and need confirmation before changing clinical protocols."
- },
- {
-  "id": "4bee9f213d6a",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43096054/",
-  "source": "J Dent Educ",
-  "published": "2026-11-27T00:39:14.593313+00:00",
-  "added": "2026-11-27T00:39:14.593313+00:00",
-  "category": "research",
-  "headline": "Image-based PBL workshop improves dental students' ICDAS caries detection",
-  "summary": "A study of 43 third-year dental students tested a low-resource, active learning workshop using clinical images to teach ICDAS caries classification and treatment planning. Students' diagnostic accuracy rose from 51% to 76% across six cases coded ICDAS 0-6, and all ICDAS 6 lesions were identified correctly after training. Confidence dipped slightly, which the authors suggest may reflect a more reflective approach, while intermediate codes ICDAS 3 and 4 remained hardest to classify.",
-  "why": "It offers a cheap, non-digital teaching model for caries diagnosis and minimally invasive treatment planning that dental educators and clinicians could adapt for training."
- },
- {
   "id": "152a6cfa4029",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
   "source": "J Clin Periodontol",
