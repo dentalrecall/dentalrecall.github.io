@@ -5949,5 +5949,115 @@
   "headline": "Ridge preservation at multiple adjacent extraction sites: survival similar, fewer later augmentations",
   "summary": "This retrospective cohort study compared implants placed at multiple adjacent extraction sites that received alveolar ridge preservation (ARP) with sites that healed spontaneously, using propensity score matching to balance patient and site characteristics. Implant survival and annual peri-implant marginal bone loss did not differ significantly between the two groups, with seven implant failures overall (2 ARP, 5 SH). ARP was, however, associated with lower odds of later bone augmentation, particularly vertical augmentation, though the authors urge caution given the retrospective design and possible residual confounding.",
   "why": "For clinicians planning implants after multiple adjacent extractions, ARP did not show a measurable survival or bone loss benefit here, but it was linked to fewer secondary augmentation procedures, a possible factor in treatment planning and case cost, pending stronger evidence."
+ },
+ {
+  "id": "e68adf60fa3a",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43243084/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-27T07:22:28.069712+00:00",
+  "added": "2026-12-27T07:22:28.069712+00:00",
+  "category": "research",
+  "headline": "Uprighting outperforms autotransplantation for eruption-disturbed mandibular molars",
+  "summary": "A retrospective cohort study from a single oral and maxillofacial surgery practice in Munich compared two surgical treatments for mandibular molars with eruption disturbances, treated between 2004 and 2018. Of 103 molars in 87 patients, those that were surgically uprighted had higher survival than those that were autotransplanted (98.6% vs 81.3%), and composite clinical success was also higher after uprighting. The authors note that treatment was chosen during surgery, so the comparison may be confounded, and they suggest autotransplantation is best considered a salvage option.",
+  "why": "For dentists managing impacted or ectopically erupting lower molars, the findings suggest uprighting may offer better long-term tooth survival than autotransplantation, though the single-center, non-randomized design limits how far this can be generalized."
+ },
+ {
+  "id": "7f63e1f1cc22",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43243083/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-27T07:22:28.069712+00:00",
+  "added": "2026-12-27T07:22:28.069712+00:00",
+  "category": "research",
+  "headline": "Dyspnea and multiple fascial space involvement linked to mediastinal spread of jaw infections",
+  "summary": "A case-control study of 50 patients at two referral hospitals in Makassar, Indonesia, examined factors tied to odontogenic infections from mandibular molars spreading to the mediastinum. Dyspnea and a greater number of involved fascial spaces were more common in patients with mediastinal spread in unadjusted analyses. After statistical adjustment, however, no single variable was significantly associated, and the estimates were imprecise.",
+  "why": "Dyspnea and the extent of fascial space involvement may signal when a patient with a lower molar infection needs prompt neck and chest imaging, though the authors say these markers need validation before clinical use."
+ },
+ {
+  "id": "990cf670f63e",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43243082/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-27T07:22:28.069712+00:00",
+  "added": "2026-12-27T07:22:28.069712+00:00",
+  "category": "research",
+  "headline": "BRAF inhibitors may shrink surgical scope for BRAF V600E ameloblastoma, review finds",
+  "summary": "A systematic review pooled 13 publications covering 31 patients with BRAF V600E-mutated ameloblastoma treated with BRAF-targeted drugs, with or without MEK inhibitors. Most subjects responded to therapy, and most patients who were planned for resection instead had a less extensive procedure while preserving mandibular continuity. Local persistence occurred in 2 of 20 subjects, and the evidence was rated low to very low certainty, mostly from case-level reports.",
+  "why": "For dentists and oral surgeons, this suggests targeted drug therapy might let some patients with large BRAF-mutated ameloblastomas avoid extensive jaw resection, though the evidence is limited and largely from case reports."
+ },
+ {
+  "id": "939d997d2e21",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43243081/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-27T07:22:28.069712+00:00",
+  "added": "2026-12-27T07:22:28.069712+00:00",
+  "category": "research",
+  "headline": "Intrasocket melatonin may ease pain three days after impacted third molar removal",
+  "summary": "A small open-label randomized trial in Egypt compared 3 mg melatonin in a hydroxyethyl cellulose gel placed in the extraction socket with no socket treatment after removal of impacted mandibular third molars. Of 20 enrolled patients (10 per group), those receiving melatonin reported significantly lower pain on day 3, but the day-7 pain difference, the day-3 mouth-opening difference, facial edema, and bone density changes were not statistically significant after adjustment. The authors call the findings preliminary and say larger trials are needed.",
+  "why": "Preliminary evidence from a very small trial suggests intrasocket melatonin might reduce early pain after third molar surgery, but it does not yet support routine use in practice."
+ },
+ {
+  "id": "e676f0928abb",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43243080/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-27T07:22:28.069712+00:00",
+  "added": "2026-12-27T07:22:28.069712+00:00",
+  "category": "research",
+  "headline": "Submucosal dexamethasone eases pain and swelling after mandible fracture surgery",
+  "summary": "A systematic review and meta-analysis of four randomized trials (288 participants) found that submucosal dexamethasone reduced pain at 24 and 72 hours after open reduction and internal fixation of mandibular fractures. It significantly reduced edema at 72 hours but not at 24 hours, and 4 mg and 8 mg doses did not differ for pain. Evidence certainty was moderate for pain and low to very low for edema.",
+  "why": "Dentists and oral surgeons treating mandible fractures may consider submucosal dexamethasone as a way to manage postoperative pain and swelling, though the evidence on swelling is weak and based on few trials."
+ },
+ {
+  "id": "30dd483ca3da",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43243085/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-27T07:22:28.069712+00:00",
+  "added": "2026-12-27T07:22:28.069712+00:00",
+  "category": "research",
+  "headline": "Tooth-bone-borne guide matches wafer accuracy in Le Fort I maxillary repositioning",
+  "summary": "A cohort study at the National Dental Centre Singapore compared a simplified tooth-bone-borne (TBB) repositioning guide with a conventional intermediate wafer for maxillary movement in bimaxillary orthognathic surgery. Accuracy was judged by 3D discrepancies between planned and one-week postoperative landmark positions. The TBB guide showed clinically acceptable accuracy with no statistically significant difference from wafers, while wafer cases had more large discrepancies, mostly vertical, and TBB cases had longer operative times.",
+  "why": "A TBB guide may offer a way to transfer virtual surgical plans in Le Fort I cases without relying on mandibular positioning, though the sample was small and the vertical-control advantage is only hypothesis-generating and needs further study."
+ },
+ {
+  "id": "726e67fa39a2",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43243196/",
+  "source": "J Endod",
+  "published": "2026-12-27T07:22:28.069712+00:00",
+  "added": "2026-12-27T07:22:28.069712+00:00",
+  "category": "research",
+  "headline": "Rheumatoid arthritis linked to more teeth with apical periodontitis than osteoarthritis",
+  "summary": "A retrospective cross-sectional study compared 61 rheumatoid arthritis patients with 62 osteoarthritis controls, using a periapical index score of 3 or higher to define apical periodontitis. Patient-level prevalence did not differ significantly between groups, but RA patients had more affected teeth and higher cumulative periapical scores. The excess tooth-level burden was most pronounced in patients with low alveolar bone loss and in seropositive RA, particularly rheumatoid factor-positive cases.",
+  "why": "Dentists treating patients with rheumatoid arthritis may find that periapical disease is more extensive at the tooth level, and that bone loss levels and serologic status could help guide how they assess that risk, though the findings still need prospective confirmation."
+ },
+ {
+  "id": "f0c749e2db42",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43243112/",
+  "source": "J Dent",
+  "published": "2026-12-27T07:22:28.069712+00:00",
+  "added": "2026-12-27T07:22:28.069712+00:00",
+  "category": "research",
+  "headline": "Graphene-coated 3D-printed titanium implants show biofilm disruption and cell compatibility in lab study",
+  "summary": "Researchers coated 3D-printed Ti-6Al-4V scaffolds with brushite containing graphene quantum dots at several concentrations and tested them in the lab. Biofilm-associated Raman signals fell as coating concentration rose, and the highest-concentration coating (0.5%) gave the best endothelial cell proliferation at 48 hours and showed a two-phase exosome release through day 28. The authors concluded that the 0.5% formulation offered favourable biocompatibility and surface characteristics.",
+  "why": "This is preclinical work on implant surfaces, not clinical evidence, but it points to a possible future approach for reducing biofilm on dental titanium implants that dentists may eventually see in product development."
+ },
+ {
+  "id": "f47b10805ce9",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43243111/",
+  "source": "J Dent",
+  "published": "2026-12-27T07:22:28.069712+00:00",
+  "added": "2026-12-27T07:22:28.069712+00:00",
+  "category": "research",
+  "headline": "Surface finishing affects stain, roughness and bacteria on 3D-printed interim and definitive resins",
+  "summary": "An in vitro study tested how different surface finishing methods affected color change, surface roughness and Streptococcus mutans adhesion on interim and definitive 3D-printed resin discs after extrinsic staining and simulated toothbrushing. Airborne-particle abrasion followed by glaze gave the lowest color change for the definitive resin, while NanoClean primer significantly reduced bacterial adhesion on the interim resin. The authors suggest APA with glaze for esthetic areas and NanoClean near the gingival margin.",
+  "why": "For clinicians choosing finishing protocols for 3D-printed provisional or permanent restorations, the results suggest that the finishing method should match the location, with glaze favored for esthetics and NanoClean considered near the gingiva, though these are lab findings on discs."
+ },
+ {
+  "id": "60ca1c71708c",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43243467/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-27T07:22:28.069712+00:00",
+  "added": "2026-12-27T07:22:28.069712+00:00",
+  "category": "research",
+  "headline": "Prediction models for osteoradionecrosis after head and neck radiotherapy show promise but need validation",
+  "summary": "A systematic review and meta-analysis of 13 studies (13,043 patients, 16.8% with osteoradionecrosis) assessed machine learning and statistical models for predicting this complication in irradiated head and neck cancer patients. Pooled sensitivity was 0.77 and pooled specificity was 0.69, but only four studies used external validation, and none assessed uncertainty quantification. The authors found substantial heterogeneity across populations, inputs, and reporting, and called for stronger validation and calibration reporting before clinical use.",
+  "why": "For dentists treating or referring patients after head and neck radiotherapy, these models may eventually help stratify individual osteoradionecrosis risk, but current evidence is not yet ready for routine clinical use."
  }
 ]
