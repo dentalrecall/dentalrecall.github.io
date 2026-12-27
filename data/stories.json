@@ -1,93 +1,5 @@
 [
  {
-  "id": "152a6cfa4029",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
-  "source": "J Clin Periodontol",
-  "published": "2026-11-27T09:44:22.106549+00:00",
-  "added": "2026-11-27T09:44:22.106549+00:00",
-  "category": "research",
-  "headline": "6-mm dental implants fail more often than matched standard-length implants",
-  "summary": "A retrospective cohort study using electronic health records from a nationwide dental network compared 189 six-millimeter implants with 378 standard-length implants matched by tooth position and smoking status. Five-year survival was 90.0% for short implants versus 97.4% for standard-length implants, and most failures among short implants occurred in the first year. The higher failure risk was statistically significant in the posterior mandible without recorded augmentation but not in augmented mandibular cases, and the maxilla was too small to assess.",
-  "why": "For patients where a short implant is considered, this suggests a higher early failure risk than standard-length implants, particularly in the posterior lower jaw without augmentation, though the subgroup findings are exploratory."
- },
- {
-  "id": "5e5029f86a97",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43098863/",
-  "source": "J Prosthet Dent",
-  "published": "2026-11-27T09:44:22.106549+00:00",
-  "added": "2026-11-27T09:44:22.106549+00:00",
-  "category": "research",
-  "headline": "Implant-crown-supported removable partial dentures show high survival but low complication-free success",
-  "summary": "A retrospective study reviewed records of 26 patients (27 arches, 74 implants) treated with implant-crown-supported removable partial dentures between 2015 and 2021, with a mean follow-up of about 61 months. The 5-year survival rate of the complete system was 100%, but its success rate was 25.7%, while the denture component and implants had success rates of 81.5% and 67.5%. Implant survival was significantly lower in the maxilla than the mandible, and mechanical problems such as fractures were common, along with peri-implant mucositis, peri-implantitis and two implant losses.",
-  "why": "These prostheses stay in function well over the long term but need frequent maintenance and repairs, so practices should plan structured recall and follow-up for patients who receive them, especially in the maxilla."
- },
- {
-  "id": "4d8eff430dcb",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43098475/",
-  "source": "J Dent",
-  "published": "2026-11-27T09:44:22.106549+00:00",
-  "added": "2026-11-27T09:44:22.106549+00:00",
-  "category": "research",
-  "headline": "Portable reflectometer detects early enamel optical changes from erosive-abrasive challenges",
-  "summary": "A short-term randomized clinical trial of 72 participants tested whether the Optipen portable optical reflectometer could detect early enamel changes from combined erosion and abrasion, and how a standard treatment affected them. Participants were split into six groups by treatment (water or Elmex Erosion Protection) and challenge type, and enamel reflectance on maxillary central incisors was measured before and after treatment, after two hours of salivary exposure, and after a final challenge. The erosive-abrasive condition produced the lowest reflectance values after the final challenge regardless of treatment, and Elmex gave higher readings than water immediately after treatment and after the final challenge.",
-  "why": "It suggests a noninvasive optical device may help dentists monitor early enamel wear and assess preventive products in vivo, though it is a research tool and not yet routine clinical practice."
- },
- {
-  "id": "3e0ed9a4b187",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43098474/",
-  "source": "J Dent",
-  "published": "2026-11-27T09:44:22.106549+00:00",
-  "added": "2026-11-27T09:44:22.106549+00:00",
-  "category": "research",
-  "headline": "Study finds dental bioaerosols carry diverse microbes; UV-C helps, HEPA results inconsistent",
-  "summary": "A prospective single-center exploratory study sampled air in three dental operatories, both on clinicians and in the environment, under four conditions. Bacteria grew in most personal samples, mainly Micrococcus, Aeromicrobium, Kocuria and Staphylococcus species, Aspergillus was found in a third, and influenza A/B and SARS-CoV-2 RNA were detected. Continuous HEPA filtration gave no consistent reduction in PM10 or microbial load, while intermittent UV-C applied between patients reduced airborne culturable microbial counts.",
-  "why": "It supports the view that routine procedures create occupational bioaerosol exposure, and suggests UV-C between patients may help reduce airborne microbes, though the authors call for standardized studies before firm protocols are set."
- },
- {
-  "id": "4a61078f764e",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43098817/",
-  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
-  "published": "2026-11-27T09:44:22.106549+00:00",
-  "added": "2026-11-27T09:44:22.106549+00:00",
-  "category": "research",
-  "headline": "Facial skeletal pattern shapes mandibular angle changes after two osteotomy techniques",
-  "summary": "This longitudinal cohort study compared conventional sagittal split osteotomy with anterior oblique osteotomy in orthognathic surgery patients with Class II or Class III skeletal patterns, using tomographic and photographic scans taken at least six months apart. Mandibular angle changes did not differ significantly between the two techniques within either pattern. However, mandibular height responses after sagittal split differed between Class II and Class III patients, and in Class III patients the anterior oblique approach produced greater gonial distance and lateral mandibular angle projection.",
-  "why": "The findings suggest that choice of osteotomy technique may be better tailored to a patient's facial pattern and the intended mandibular movement, which is relevant to surgical planning for orthognathic cases."
- },
- {
-  "id": "cb9cb2cd2863",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43098818/",
-  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
-  "published": "2026-11-27T09:44:22.106549+00:00",
-  "added": "2026-11-27T09:44:22.106549+00:00",
-  "category": "research",
-  "headline": "Facial infiltrating lipomatosis in a 56-year-old woman with longstanding craniofacial involvement",
-  "summary": "This case report describes a 56-year-old woman with a lower lip nodule and right-sided hemifacial asymmetry present since childhood, diagnosed with facial infiltrating lipomatosis (FIL), a rare craniofacial overgrowth condition. Imaging showed fatty infiltration of the masticatory muscles and osteohypertrophy of the temporomandibular joint, and histopathology showed nonencapsulated mature adipose tissue without atypia. The authors also reviewed the literature, identifying 12 previously reported cases in patients older than 30, and chose conservative management with ongoing follow-up.",
-  "why": "FIL can go unrecognized for decades, so dentists seeing long-standing unilateral facial asymmetry or overgrowth should consider it and rely on combined clinical, imaging and histologic assessment before deciding on treatment."
- },
- {
-  "id": "e16fd7f779cc",
-  "url": "https://www.dentistrytoday.com/pds-health-dentists-provide-4000-donated-dental-procedures/",
-  "source": "Dentistry Today",
-  "published": "2026-11-27T08:28:00+00:00",
-  "added": "2026-11-27T09:44:22.106549+00:00",
-  "category": "business",
-  "headline": "PDS Health-Supported Dentists Surpass 4,000 Donated Procedures With DLN",
-  "summary": "PDS Health and Dental Lifeline Network report that supported dentists have provided more than 4,000 donated procedures through their 21-year partnership, valued at $1.7 million. The care, ranging from exams and X-rays to periodontal and restorative treatment, goes to people with disabilities, older adults, and medically fragile patients who cannot otherwise afford it. As of the report, 89 dentists (76 general dentists and 13 specialists) volunteer across 15 states, mostly in Colorado, California, and Arizona.",
-  "why": "It shows a structured model for volunteer dentists to offer donated care through a nonprofit network, and it highlights how Medicare and state Medicaid limits leave some patients without coverage for needed treatment."
- },
- {
-  "id": "2680ca906348",
-  "url": "https://www.dentistrytoday.com/convergent-dental-ceo-to-present-on-laser-dentistry-innovation/",
-  "source": "Dentistry Today",
-  "published": "2026-11-27T07:51:56+00:00",
-  "added": "2026-11-27T09:44:22.106549+00:00",
-  "category": "events",
-  "headline": "Convergent Dental CEO to Present at Piper Sandler Healthcare Conference",
-  "summary": "Convergent Dental, maker of the Solea all-tissue dental laser, announced that CEO Robert L. Gershon will present at the Piper Sandler 38th Annual Healthcare Conference on December 1, 2026, in New York. The invitation-only event brings together hundreds of healthcare and life science companies and investors, and the company will also hold in-person one-on-one meetings with investors that day.",
-  "why": ""
- },
- {
   "id": "7e0e305b87b0",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
   "source": "Int Endod J",
@@ -6059,5 +5971,16 @@
   "headline": "Prediction models for osteoradionecrosis after head and neck radiotherapy show promise but need validation",
   "summary": "A systematic review and meta-analysis of 13 studies (13,043 patients, 16.8% with osteoradionecrosis) assessed machine learning and statistical models for predicting this complication in irradiated head and neck cancer patients. Pooled sensitivity was 0.77 and pooled specificity was 0.69, but only four studies used external validation, and none assessed uncertainty quantification. The authors found substantial heterogeneity across populations, inputs, and reporting, and called for stronger validation and calibration reporting before clinical use.",
   "why": "For dentists treating or referring patients after head and neck radiotherapy, these models may eventually help stratify individual osteoradionecrosis risk, but current evidence is not yet ready for routine clinical use."
+ },
+ {
+  "id": "c8107dbaaec2",
+  "url": "https://www.dentistrytoday.com/osteogen-plug-offers-a-new-approach-to-third-molar-grafting/",
+  "source": "Dentistry Today",
+  "published": "2026-12-27T11:11:00+00:00",
+  "added": "2026-12-27T15:26:19.749940+00:00",
+  "category": "clinical",
+  "headline": "OsteoGen Plug Presented as Graft Option for Third Molar Extraction Sites",
+  "summary": "In a Dentistry Today video interview, implant surgeon Dr. Nabeel Cajee discusses why third molar extraction sites often heal poorly. He covers the roles of blood supply and clot stabilization in socket healing, and how Impladent's OsteoGen Plug, a type I collagen matrix combined with calcium apatite crystals, can be used to graft these sites.",
+  "why": "Dentists who extract third molars may find this a grafting material option to consider for socket healing, though the excerpt is a conversation about the product and offers no outcome data."
  }
 ]
