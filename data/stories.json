@@ -5927,5 +5927,60 @@
   "headline": "OsteoGen Plug Presented as Graft Option for Third Molar Extraction Sites",
   "summary": "In a Dentistry Today video interview, implant surgeon Dr. Nabeel Cajee discusses why third molar extraction sites often heal poorly. He covers the roles of blood supply and clot stabilization in socket healing, and how Impladent's OsteoGen Plug, a type I collagen matrix combined with calcium apatite crystals, can be used to graft these sites.",
   "why": "Dentists who extract third molars may find this a grafting material option to consider for socket healing, though the excerpt is a conversation about the product and offers no outcome data."
+ },
+ {
+  "id": "2df79d2d4aa9",
+  "url": "https://www.dental-tribune.com/news/mi-society-brings-together-international-experts-to-discuss-ontology-in-cariology/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-28T09:50:57+00:00",
+  "added": "2026-12-28T09:56:21.314973+00:00",
+  "category": "events",
+  "headline": "MI Society convenes experts in Munich to address caries classification inconsistencies",
+  "summary": "The International Society for Minimum Intervention Dentistry held a meeting titled \"Ontology in cariology\" on 14 and 15 December at Ludwig-Maximilians University Munich. International experts gathered to tackle inconsistencies among existing systems used to describe, classify and document dental caries. The discussion centered on how cariology concepts are defined, structured and related to each other.",
+  "why": "Consistent caries terminology and classification would make diagnosis and record-keeping more uniform across clinicians, though this meeting itself is a discussion rather than a change in practice."
+ },
+ {
+  "id": "37e7252b517d",
+  "url": "https://www.dental-tribune.com/news/phrozen-dental-introduces-v-cure-for-faster-more-consistent-post-polymerisation/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-28T07:20:19+00:00",
+  "added": "2026-12-28T09:56:21.314973+00:00",
+  "category": "products",
+  "headline": "Phrozen Dental launches V-CURE post-polymerisation unit for 3D-printed dental parts",
+  "summary": "Phrozen Dental has introduced V-CURE, a vacuum-assisted post-polymerisation unit for the final curing step of dental 3D-printing workflows. The system pairs vacuum-assisted curing with adjustable light exposure and validated material profiles to aim for more consistent, efficient results. It has a compact footprint intended for dental clinics, in-house labs and production settings.",
+  "why": "For practices that print their own dental appliances or models, a compact curing unit with preset material profiles could make the final polymerisation step more predictable and easier to fit into limited bench space."
+ },
+ {
+  "id": "7fd24edeffed",
+  "url": "https://www.dentistrytoday.com/dentsply-sironas-ds-core-advances-connected-dentistry/",
+  "source": "Dentistry Today",
+  "published": "2026-12-28T07:11:00+00:00",
+  "added": "2026-12-28T09:56:21.314973+00:00",
+  "category": "tech",
+  "headline": "Dentsply Sirona Discusses DS Core Cloud Platform and AI Support at DS World 2026",
+  "summary": "At Dentsply Sirona World 2026, Dentistry Today's editor-in-chief interviewed two company executives about DS Core, a cloud-based platform that links scanners, mills, imaging and digital workflows. The discussion also covered how artificial intelligence can assist clinicians while leaving treatment decisions in their hands. The excerpt is a video interview transcript and includes the executives' background and roles.",
+  "why": "Dentists using Dentsply Sirona equipment may see DS Core as a way to connect their scanners, mills and imaging, and AI tools are presented as decision support rather than a replacement for clinical judgment."
+ },
+ {
+  "id": "98d190d48100",
+  "url": "https://www.dentistrytoday.com/oral-b-launches-pro-3d-white-clinical-whitening-toothpaste/",
+  "source": "Dentistry Today",
+  "published": "2026-12-28T06:11:00+00:00",
+  "added": "2026-12-28T09:56:21.314973+00:00",
+  "category": "products",
+  "headline": "Oral-B Launches Pro-3D White Clinical Intensive Whitening Toothpaste",
+  "summary": "Procter & Gamble's Oral-B has introduced Pro-3D White Clinical Intensive Whitening toothpaste, which it says is clinically proven to whiten teeth in one day. The product uses ionic technology to loosen and lift surface stains without scrubbing, and it is positioned to help protect against new stains. The company says the enamel-safe formula was developed with dentists and is suitable for sensitive teeth and everyday use.",
+  "why": "For dentists, this is a consumer whitening toothpaste marketed as enamel-safe and suitable for sensitive teeth, so patients may ask about it during holiday-season whitening conversations; the excerpt is promotional and gives no independent trial data."
+ },
+ {
+  "id": "2589d9995a43",
+  "url": "https://www.dentistrytoday.com/south-rampart-pharma-begins-trial-for-non-opioid-dental-pain-treatment/",
+  "source": "Dentistry Today",
+  "published": "2026-12-28T05:45:00+00:00",
+  "added": "2026-12-28T09:56:21.314973+00:00",
+  "category": "research",
+  "headline": "Phase 2 Trial Begins for Non-Opioid, Non-NSAID Dental Pain Drug SRP-001",
+  "summary": "South Rampart Pharma has dosed the first patient in a Phase 2 randomized, double-blind, placebo-controlled trial of SRP-001, an oral non-opioid, non-NSAID analgesic. The study enrolls 130 adults after removal of two or more bone-impacted mandibular third molars, comparing a single 2,000 mg dose with placebo at CenExel in Salt Lake City, Utah. Topline efficacy, safety, and pharmacokinetic results are expected in early Q2 2027.",
+  "why": "For dentists who manage postoperative pain after third molar extractions, this early-stage trial is worth watching as a possible non-opioid option, but no results are available yet and the drug is not approved."
  }
 ]
