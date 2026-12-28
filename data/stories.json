@@ -1,192 +1,5 @@
 [
  {
-  "id": "8f2890d7256c",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43098185/",
-  "source": "J Oral Maxillofac Surg",
-  "published": "2026-11-28T11:58:25.386755+00:00",
-  "added": "2026-11-28T11:58:25.386755+00:00",
-  "category": "research",
-  "headline": "Human amniotic membrane gel after third molar surgery: less swelling and trismus, no clear pain benefit",
-  "summary": "A split-mouth randomized trial at Tabriz Faculty of Dentistry in Iran compared micronized human amniotic membrane gel with a control side after surgical removal of bilateral mesioangular impacted mandibular third molars. Of 25 enrolled patients, 19 completed follow-up. The gel side showed less facial swelling in one measurement and better mouth opening on days 2 and 7, but pain scores did not show a statistically clear analgesic benefit, and no adverse events were recorded.",
-  "why": "For clinicians, the membrane gel may help limit post-extraction swelling and jaw stiffness, but the trial does not support using it for pain control, and its small sample limits how far the results can be generalized."
- },
- {
-  "id": "72e59798c85b",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43085427/",
-  "source": "J Oral Maxillofac Surg",
-  "published": "2026-11-28T11:58:25.386755+00:00",
-  "added": "2026-11-28T11:58:25.386755+00:00",
-  "category": "research",
-  "headline": "Osteomyelitis after lower third molar removal: time to resolution and treatment factors",
-  "summary": "A retrospective cohort study from Kyungpook National University Dental Hospital followed 16 patients who developed osteomyelitis after mandibular third molar extraction between 2020 and 2025. The median time to clinical resolution was 11.0 weeks, and the median follow-up was 8.5 months. Sequestrectomy was associated with a shorter time to resolution than curettage, though the authors urged caution given the small sample and possible confounding by treatment selection.",
-  "why": "Although based on a very small sample, the finding suggests surgical approach may influence how quickly this rare complication resolves, and clinicians should expect recovery to take several weeks to months."
- },
- {
-  "id": "e928a4ebc286",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43103907/",
-  "source": "J Prosthet Dent",
-  "published": "2026-11-28T11:58:25.386755+00:00",
-  "added": "2026-11-28T11:58:25.386755+00:00",
-  "category": "research",
-  "headline": "Lithium disilicate bonds more strongly than zirconia to BioHPP frameworks after aging",
-  "summary": "This in vitro study compared long-term shear bond strength of zirconia and lithium disilicate superstructures bonded to BioHPP frameworks, using 24-hour, 1-year and 3-year thermal aging simulations. Lithium disilicate showed higher bond strength than zirconia, and bond strength was higher after 24 hours than after aging, with no significant difference between 1 and 3 years. Failure analysis showed more resin cement remnants on BioHPP with lithium disilicate and more adhesive failures exposing BioHPP with zirconia.",
-  "why": "For clinicians considering BioHPP frameworks, the choice of superstructure ceramic may affect how well the restoration holds together over time, with lithium disilicate showing the stronger bond in this lab study."
- },
- {
-  "id": "d9bc348b6448",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43103874/",
-  "source": "Dent Mater",
-  "published": "2026-11-28T11:58:25.386755+00:00",
-  "added": "2026-11-28T11:58:25.386755+00:00",
-  "category": "research",
-  "headline": "Zinc-doped bioactive glass in dental composites: polymerization and aging effects",
-  "summary": "A laboratory screening study tested experimental resin composites containing zinc-doped mesoporous bioactive glass nanospheres at varying zinc oxide levels and filler loadings. Degree of conversion stayed similar to or higher than an inert reference composite, but mechanical strength after accelerated aging depended on the zinc level, with the 5 mol% zinc formulation at high loading performing worst.",
-  "why": ""
- },
- {
-  "id": "de6b62f68c6a",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43103734/",
-  "source": "J Dent",
-  "published": "2026-11-28T11:58:25.386755+00:00",
-  "added": "2026-11-28T11:58:25.386755+00:00",
-  "category": "research",
-  "headline": "Bismuth oxide nanoparticles added to 3D-printed denture resin improve radiopacity and antifungal properties",
-  "summary": "Researchers added bismuth oxide nanoparticles at 0.5 to 2.5 wt.% to a 3D-printed denture base resin and tested its properties. Radiopacity rose with concentration and Candida albicans adhesion fell, while flexural strength and surface hardness improved at lower concentrations and declined at 2.5 wt.%. Cell viability of human fibroblasts stayed above 70% in all groups after 72 hours.",
-  "why": "The findings suggest a modified 3D-printed denture material could resist fungal adhesion, show up better on radiographs, and maintain strength at roughly 1.0 to 1.5 wt.% loading, though this is a laboratory study and clinical performance remains untested."
- },
- {
-  "id": "b87237ff66a7",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43103859/",
-  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
-  "published": "2026-11-28T11:58:25.386755+00:00",
-  "added": "2026-11-28T11:58:25.386755+00:00",
-  "category": "research",
-  "headline": "p16 and MTAP staining patterns track CDKN2A deletion in oral dysplasia and cancer",
-  "summary": "Researchers examined 35 oral tissue samples, including oral epithelial dysplasia and oral squamous cell carcinoma, comparing p16 and MTAP immunohistochemical staining patterns with CDKN2A deletion detected by fluorescence in situ hybridization. Loss of MTAP expression had 64.3% sensitivity and 100% specificity for the deletion, and all 18 cases with MTAP loss carried it, most often as a homozygous deletion. Abnormal p16 staining (null or cytoplasmic) had 96.4% sensitivity and 71.4% specificity.",
-  "why": ""
- },
- {
-  "id": "2bcb3882e479",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43103861/",
-  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
-  "published": "2026-11-28T11:58:25.386755+00:00",
-  "added": "2026-11-28T11:58:25.386755+00:00",
-  "category": "research",
-  "headline": "Resorbable and titanium fixation show similar outcomes for zygomaticomaxillary fractures",
-  "summary": "A systematic review and meta-analysis of ten studies involving 621 patients compared resorbable and titanium fixation for zygomaticomaxillary complex fractures. No significant differences were found for infection, wound dehiscence, palpability, or hardware removal, though resorbable fixation was linked to longer operative times. The certainty of evidence was rated low to very low, so the authors did not conclude that either method is superior.",
-  "why": "For dentists and oral surgeons treating midface fractures, the two fixation options appear broadly comparable in complications, but the weak evidence and longer operating time with resorbable plates mean material choice should still rest on case-specific judgment."
- },
- {
-  "id": "cffd159103ff",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43103860/",
-  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
-  "published": "2026-11-28T11:58:25.386755+00:00",
-  "added": "2026-11-28T11:58:25.386755+00:00",
-  "category": "research",
-  "headline": "Low-level laser therapy speeds sensory recovery after orthognathic surgery, meta-analysis finds",
-  "summary": "A systematic review and meta-analysis pooled studies comparing low-level laser therapy with other approaches or no treatment for nerve numbness (paresthesia) after orthognathic surgery. The authors reported that laser therapy significantly improved sensitivity scores and the frequency of sensory recovery at 1 month, with the effects still significant at 2 months. No significant differences were seen at 3 or 6 months.",
-  "why": ""
- },
- {
-  "id": "00bb35d2a860",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43104693/",
-  "source": "J Dent Educ",
-  "published": "2026-11-28T11:58:25.386755+00:00",
-  "added": "2026-11-28T11:58:25.386755+00:00",
-  "category": "research",
-  "headline": "VR-haptic simulator shows partial skill gains in second-year dental students' preclinical prep",
-  "summary": "A study of 22 volunteer second-year dental students compared those taking preclinical courses for the first time with those repeating them. All students completed conventional preclinical training alongside sessions on a VR-haptic simulator, performing cavity preparations at the beginning, middle and end of the term. Surgery time, accuracy and outside volume improved partially over the term, while drilling time, target progress and target volume did not change significantly.",
-  "why": ""
- },
- {
-  "id": "2c3e629b0aa7",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43104691/",
-  "source": "J Dent Educ",
-  "published": "2026-11-28T11:58:25.386755+00:00",
-  "added": "2026-11-28T11:58:25.386755+00:00",
-  "category": "research",
-  "headline": "Dental Students Find Two-Tier Typodont With Simulated Caries Educationally Valuable",
-  "summary": "A pilot study surveyed 61 second- through fourth-year dental students after a standardized Class II preparation on a Frasaco typodont tooth with simulated caries. Most students said the artificial caries helped them identify caries and felt more prepared to treat real lesions, with no significant differences found across training years. The authors describe the findings as descriptive perceptions, not measures of learning gain or comparative effectiveness.",
-  "why": "Simulated caries on two-tier typodont teeth may be a useful training tool for preclinical students, though the evidence reflects student perceptions rather than proven skill improvement."
- },
- {
-  "id": "4fde5530bcfc",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43104684/",
-  "source": "J Dent Educ",
-  "published": "2026-11-28T11:58:25.386755+00:00",
-  "added": "2026-11-28T11:58:25.386755+00:00",
-  "category": "research",
-  "headline": "Mexican final-year dental students overrate their minimally invasive dentistry knowledge",
-  "summary": "A cross-sectional study of 483 final-year dental students in Mexico compared how well they thought they knew caries management under minimally invasive dentistry (MID) principles with how they scored on an objective test. Most rated their knowledge as good or excellent, yet the mean objective score was 5.9 out of 10, and only about one-third correctly identified nonoperative management for inactive caries lesions. Male students were nearly twice as likely as female students to rate their own knowledge highly, and public university students scored higher in the unadjusted analysis, though that link disappeared after adjustment.",
-  "why": "It suggests that new dentists may overestimate their preparedness in conservative caries management, reinforcing the value of continued training in MID after graduation."
- },
- {
-  "id": "8dfac01cef68",
-  "url": "https://www.dentistrytoday.com/pearl-launches-practice-intelligence-dental-ai-in-canada/",
-  "source": "Dentistry Today",
-  "published": "2026-11-28T07:09:36+00:00",
-  "added": "2026-11-28T11:58:25.386755+00:00",
-  "category": "products",
-  "headline": "Pearl Brings Practice Intelligence Dental AI Platform to Canada",
-  "summary": "Pearl has launched its Practice Intelligence platform in Canada, linking AI findings from dental x-rays with treatment plans, patient histories, and appointment data. The tool is designed to help teams move from spotting a potential need to clinical review, scheduling, and follow-up through completion. It supports Canadian procedure codes, tooth numbering, and practice-specific fee schedules.",
-  "why": "Dental teams in Canada gain a way to track AI-flagged treatment needs through scheduling and follow-up, which could help reduce unscheduled or stalled care without adding staff."
- },
- {
-  "id": "75976c68ea30",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43106122/",
-  "source": "J Periodontol",
-  "published": "2026-11-28T20:16:46.803669+00:00",
-  "added": "2026-11-28T20:16:46.803669+00:00",
-  "category": "research",
-  "headline": "Amnion-chorion membrane added to bone graft does not change ridge preservation outcomes at 4 months",
-  "summary": "A randomized controlled trial of 30 patients needing single-rooted tooth extractions compared a collagenated bovine xenograft alone with the same graft plus a bioactive amnion-chorion membrane for alveolar ridge preservation. Bone biopsies taken at 4 months during implant placement showed similar new bone formation, microarchitecture, mineral density, and connective tissue or residual graft between groups. Immunofluorescence for RUNX2 and SOST was similar between groups in a small subset, while VEGF and POSTN could not be statistically analyzed due to limited sample size.",
-  "why": "Adding this membrane to a collagenated bovine graft did not measurably improve the bone formed after socket grafting at 4 months, so it is not clearly worth adding for ridge preservation based on this small study."
- },
- {
-  "id": "e14800204ab9",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43106032/",
-  "source": "J Clin Periodontol",
-  "published": "2026-11-28T20:16:46.803669+00:00",
-  "added": "2026-11-28T20:16:46.803669+00:00",
-  "category": "research",
-  "headline": "Zirconia vs titanium implants in beagles: exploratory gum-response differences",
-  "summary": "A split-mouth study in four beagles compared two-piece bone-level titanium implants with one-piece tissue-level zirconia implants placed in contralateral mandibular premolar sites under functional loading. Exploratory paired analyses found lower probing depth and bleeding on probing around zirconia than titanium during the loading phase. No clear between-system differences were found in implant stability, cytokines, microbiota or bone-to-implant contact, and both materials showed osseointegration.",
-  "why": ""
- },
- {
-  "id": "01c93ee5de18",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43106216/",
-  "source": "Am J Orthod Dentofacial Orthop",
-  "published": "2026-11-28T20:16:46.803669+00:00",
-  "added": "2026-11-28T20:16:46.803669+00:00",
-  "category": "research",
-  "headline": "Higher BMI in adolescents linked to inflammatory marker changes during orthodontic treatment",
-  "summary": "A prospective cohort of 50 adolescents aged 12 to 17, split into normal and increased BMI groups, was followed during fixed orthodontic leveling and alignment for about 9.6 months. Alignment rate did not differ between groups, and bleeding and plaque scores rose during treatment in both. Increased-BMI patients had higher salivary resistin and lower gingival crevicular fluid adiponectin, while baseline crowding best predicted alignment rate.",
-  "why": "Higher BMI did not change how fast incisors aligned or how gums responded to treatment, but it did shift oral inflammatory markers, so clinicians may want to pay close attention to plaque control in all adolescent orthodontic patients."
- },
- {
-  "id": "d1fc33943e2c",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43106215/",
-  "source": "Am J Orthod Dentofacial Orthop",
-  "published": "2026-11-28T20:16:46.803669+00:00",
-  "added": "2026-11-28T20:16:46.803669+00:00",
-  "category": "research",
-  "headline": "Sinus and palate volumes smaller in OSA patients, but not independent predictors",
-  "summary": "This cross-sectional MRI study of 123 polysomnography patients compared nasal cavity, maxillary sinus, and hard palate volumes and surface areas between people with obstructive sleep apnea and non-OSA controls. Nasal cavity volume did not differ between groups, while maxillary sinus and hard palate volumes were reduced in the OSA group. The nasal cavity-palate correlation seen in controls was absent in OSA, and these volumes were not independent predictors of OSA or significantly linked to apnea-hypopnea index.",
-  "why": ""
- },
- {
-  "id": "1ba84f7046a8",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43106073/",
-  "source": "J Dent Educ",
-  "published": "2026-11-28T20:16:46.803669+00:00",
-  "added": "2026-11-28T20:16:46.803669+00:00",
-  "category": "research",
-  "headline": "Pre-dental students show stronger commitment to underserved care than first- and second-year dental students",
-  "summary": "A Journal of Dental Education study surveyed 118 pre-dental, 114 first-year, and 65 second-year dental students between October 2024 and June 2025 about their comfort and willingness to treat nine underserved groups. Pre-dental students reported more volunteering in free clinics and more prior exposure to several underserved populations, and they expressed higher anticipated comfort and willingness to treat, with first-year students rating lowest. Social responsibility scores did not differ among the groups, and the results held after adjusting for age and gender.",
-  "why": "The findings suggest that early exposure to underserved patients may shape dentists' long-term willingness to treat these groups, which is relevant for practices considering community or safety-net care and for dental education programs."
- },
- {
   "id": "6e4717be2244",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43107463/",
   "source": "J Clin Periodontol",
@@ -5982,5 +5795,38 @@
   "headline": "Phase 2 Trial Begins for Non-Opioid, Non-NSAID Dental Pain Drug SRP-001",
   "summary": "South Rampart Pharma has dosed the first patient in a Phase 2 randomized, double-blind, placebo-controlled trial of SRP-001, an oral non-opioid, non-NSAID analgesic. The study enrolls 130 adults after removal of two or more bone-impacted mandibular third molars, comparing a single 2,000 mg dose with placebo at CenExel in Salt Lake City, Utah. Topline efficacy, safety, and pharmacokinetic results are expected in early Q2 2027.",
   "why": "For dentists who manage postoperative pain after third molar extractions, this early-stage trial is worth watching as a possible non-opioid option, but no results are available yet and the drug is not approved."
+ },
+ {
+  "id": "c56a74cbf2b0",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43244857/",
+  "source": "Int Endod J",
+  "published": "2026-12-28T20:53:08.830001+00:00",
+  "added": "2026-12-28T20:53:08.830001+00:00",
+  "category": "research",
+  "headline": "Review proposes neurovascular niche model for dental pulp stem cell behavior",
+  "summary": "This narrative review combines anatomical, single-cell, spatial and functional evidence to examine whether neural, vascular and inflammatory signals shape dental pulp stem cell (DPSC) states. Single-cell studies show marked heterogeneity among native pulp mesenchymal populations and cultured human DPSCs. The authors describe the model as hypothesis-generating, noting that direct evidence linking neural activity to DPSC state changes in mature human pulp is still limited.",
+  "why": "It suggests regenerative endodontic outcomes should be judged by whether a functional, organized pulp is restored, not just by tissue ingrowth or vascularization, though the model remains unproven clinically."
+ },
+ {
+  "id": "b7e4afe37cc4",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43244305/",
+  "source": "Int Endod J",
+  "published": "2026-12-28T20:53:08.830001+00:00",
+  "added": "2026-12-28T20:53:08.830001+00:00",
+  "category": "research",
+  "headline": "Review maps inflammasome checkpoints as a framework for host-response modulation in endodontic disease",
+  "summary": "This translational evidence-mapping review searched PubMed/MEDLINE, Scopus and Web of Science up to May 2026 and included 44 sources out of 390 records. The authors organised inflammasome-related processes in pulpal and periapical inflammation into six putative checkpoints, from priming inhibition to cytokine neutralisation. They note that direct endodontic evidence supports several of these processes, but the link between checkpoints and specific disease stages is an interpretive, hypothesis-generating framework that still needs direct endodontic validation.",
+  "why": "It offers a conceptual model for how future treatments might target host inflammatory responses in pulpitis and apical periodontitis, but it is not yet a basis for changing clinical care."
+ },
+ {
+  "id": "c2337f4005d8",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43244299/",
+  "source": "Int Endod J",
+  "published": "2026-12-28T20:53:08.830001+00:00",
+  "added": "2026-12-28T20:53:08.830001+00:00",
+  "category": "research",
+  "headline": "CBCT rates fewer root canal teeth as healed or successful than periapical radiographs",
+  "summary": "A systematic review and meta-analysis of 10 studies (9 in the pooled analysis) compared cone-beam CT with periapical radiographs for judging outcomes of primary root canal treatment and retreatment. Under strict criteria, CBCT classified about 17 percentage points fewer teeth as successful and healed than periapical radiographs, a gap that narrowed to about 7 points under loose criteria. The certainty of evidence was rated low for strict criteria and very low for loose criteria.",
+  "why": "Outcome assessments of endodontic treatment may look worse on CBCT than on periapical radiographs, so clinicians should consider the imaging modality when interpreting success and healing, though the authors note it is unclear whether all these findings reflect clinically relevant persistent disease."
  }
 ]
