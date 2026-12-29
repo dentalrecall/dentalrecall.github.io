@@ -1,16 +1,5 @@
 [
  {
-  "id": "6e4717be2244",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43107463/",
-  "source": "J Clin Periodontol",
-  "published": "2026-11-29T19:24:04.073864+00:00",
-  "added": "2026-11-29T19:24:04.073864+00:00",
-  "category": "research",
-  "headline": "Systematic review finds no eligible studies on surgical grafts for RT3 gum recession",
-  "summary": "A systematic review searched major databases and grey literature through June 2026 for trials of surgical soft-tissue augmentation in RT3/Miller Class IV gingival recession defects in patients with reduced healthy periodontium. None of the studies met the eligibility criteria, and the 20 full-text reports assessed were all excluded. As a result, no data synthesis or certainty-of-evidence grading was possible.",
-  "why": ""
- },
- {
   "id": "a63a7578aa2d",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43107866/",
   "source": "Clin Oral Implants Res",
@@ -5883,5 +5872,159 @@
   "headline": "Reach Becomes 2027 Presenting Sponsor of The Dental CEO Podcast",
   "summary": "Reach, a provider of remote team members for dental practices, will be the presenting sponsor of Dr. Scott Leune's weekly The Dental CEO Podcast in 2027, starting in January. The partnership centers on front-office staffing and overhead, which the announcement describes as a major challenge for practice owners. Reach offers remote staff who handle calls, insurance verification, revenue cycle management and administrative tasks within a practice's own systems.",
   "why": "Practice owners looking for front-office support or remote administrative help may find this relevant, though the announcement is a sponsorship and promotional in nature."
+ },
+ {
+  "id": "ac5954f4467e",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43250715/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-29T20:51:03.175586+00:00",
+  "added": "2026-12-29T20:51:03.175586+00:00",
+  "category": "research",
+  "headline": "Medicare dental claim denials by oral surgeons fell after 2023 coverage codification",
+  "summary": "A retrospective cohort study of Medicare Part B records from 2011 to 2025 examined dental claims billed by oral and maxillofacial surgeons before and after Medicare codified coverage for dental care inextricably linked to covered medical care. The share of services denied dropped from 90.8% before codification to 84.7% after, and adjusted models showed lower odds of denial. Among extraction services, the largest reduction was in the inpatient setting, and inflation-adjusted average annual payments rose after codification.",
+  "why": "For oral surgeons treating patients who need procedures such as extractions before head and neck radiation, the 2023 policy appears to have made Medicare coverage of linked dental work more reliable, though denials remained high."
+ },
+ {
+  "id": "0f062dfb8fc4",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43250714/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-29T20:51:03.175586+00:00",
+  "added": "2026-12-29T20:51:03.175586+00:00",
+  "category": "research",
+  "headline": "Oral surgery facility fees run far higher at hospital outpatient departments than at ASCs",
+  "summary": "A cross-sectional study using Turquoise Health price transparency data compared commercially negotiated facility fees for 22 oral and maxillofacial surgery procedures across 6 clinical domains. Median fees were $4,068 at hospital outpatient departments versus $1,874 at ambulatory surgery centers, and hospital fees stayed about 112% higher after adjustment for region, urban or rural location, and number of payors.",
+  "why": "Where a procedure is performed can substantially change the negotiated facility cost, so considering ambulatory surgery center options when safe may affect surgical spending for both patients and practices."
+ },
+ {
+  "id": "b6d448b9ebd3",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43250713/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-29T20:51:03.175586+00:00",
+  "added": "2026-12-29T20:51:03.175586+00:00",
+  "category": "research",
+  "headline": "Secondary free flap reconstruction for recurrent head and neck cancer: survival and complications",
+  "summary": "A retrospective cohort of 39 patients at Ajou University Hospital who underwent secondary free flap reconstruction after resection of recurrent head and neck squamous cell carcinoma was analyzed. The 5-year overall survival was 36.5%, and 2-year overall survival was markedly lower in patients with a recurrence of a previously treated tumor (30.7%) than in those with a new primary tumor (71.8%). Flap failure occurred in 7.3% of secondary flaps, and major postoperative complications affected 15.4% of patients.",
+  "why": "For dentists and specialists involved in oral cancer care, these results suggest that the likely outcomes and surgical risks of repeat reconstructive surgery should be explained clearly to patients before salvage operations, since survival depends heavily on whether the tumor is a recurrence or a new primary."
+ },
+ {
+  "id": "f10e94ffd273",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43252517/",
+  "source": "Int Endod J",
+  "published": "2026-12-29T20:51:03.175586+00:00",
+  "added": "2026-12-29T20:51:03.175586+00:00",
+  "category": "research",
+  "headline": "CBCT more accurate than periapical radiographs for detecting cemental tears",
+  "summary": "A retrospective case-control study compared periapical radiographs (PR) and cone-beam CT (CBCT) for detecting cemental tear, using surgical visualisation and histopathology as the reference standard. It included 56 teeth with cemental tear and 56 controls, read by examiners with differing experience levels. CBCT showed sensitivity similar to PR but higher specificity, and overall diagnostic accuracy was higher for CBCT.",
+  "why": "For cases where a cemental tear is suspected, CBCT may offer better diagnostic accuracy than a periapical radiograph, though the study concludes no imaging tool gives a definitive diagnosis and examiner experience matters."
+ },
+ {
+  "id": "f1cd90af1b99",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43252503/",
+  "source": "Int Endod J",
+  "published": "2026-12-29T20:51:03.175586+00:00",
+  "added": "2026-12-29T20:51:03.175586+00:00",
+  "category": "research",
+  "headline": "Liraglutide-loaded injectable hydrogel promotes dental pulp cell mineralization in preclinical study",
+  "summary": "Researchers developed an injectable, temperature-responsive hydrogel loaded with liraglutide to support regeneration of dental pulp after root canal therapy. In lab tests, 100 nM liraglutide boosted mineralization of human dental pulp cells and reduced LPS-induced inflammatory cytokine expression. In nude mice, hydrogels carrying these cells formed more pulp-like tissue with greater vascularization than hydrogels without liraglutide.",
+  "why": "This is early-stage animal and cell work, so it does not change clinical care yet, but it points toward future regenerative options for preserving the pulp-dentine complex and reducing fracture risk in root-filled teeth."
+ },
+ {
+  "id": "ed5fe2540c12",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43250838/",
+  "source": "J Endod",
+  "published": "2026-12-29T20:51:03.175586+00:00",
+  "added": "2026-12-29T20:51:03.175586+00:00",
+  "category": "research",
+  "headline": "Optogenetics as a research tool for ion signaling in endodontic biology",
+  "summary": "A narrative review in the Journal of Endodontics assesses whether optogenetics, which uses light to control membrane potential, ion flux and intracellular calcium in selected cells, can help study ion signaling in dental pulp cells and pulpal nociception. The authors found only three studies that directly examined optogenetic stimulation of dental mesenchymal cell differentiation, while sensory studies in other systems show how selective excitation or silencing can test nociceptor roles. The review stresses that the approach is currently investigative and that evidence does not yet support therapeutic use in endodontics.",
+  "why": "This is laboratory-stage work with no clinical application yet, so it matters to dentists mainly as a sign of where research on pulp biology and tooth pain may head, not as a change in treatment."
+ },
+ {
+  "id": "0c0d603a05ae",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43250837/",
+  "source": "J Endod",
+  "published": "2026-12-29T20:51:03.175586+00:00",
+  "added": "2026-12-29T20:51:03.175586+00:00",
+  "category": "research",
+  "headline": "Simultaneous premolar autotransplantation restores two traumatized incisors in a 10-year-old",
+  "summary": "A case report describes a 10-year-old boy whose two avulsed maxillary incisors developed replacement resorption and ankylosis after delayed replantation. Immature mandibular premolars were transplanted into both sites at the same time, after orthodontic space creation, followed by orthodontic treatment and composite veneers. At five years, both transplanted teeth were functional and asymptomatic with healthy periodontal tissues and no resorption or bone loss on cone-beam CT, although sensibility tests stayed negative.",
+  "why": "It shows that autotransplantation of premolars, combined with orthodontics and restoration, can be a durable option for growing patients with traumatic incisor loss where implants are not suitable."
+ },
+ {
+  "id": "69960acf77bc",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43251032/",
+  "source": "Angle Orthod",
+  "published": "2026-12-29T20:51:03.175586+00:00",
+  "added": "2026-12-29T20:51:03.175586+00:00",
+  "category": "research",
+  "headline": "Laser-modified orthodontic miniscrews: 30 W surface treatment best balances cell response and insertion",
+  "summary": "An in vitro study compared titanium orthodontic miniscrews left machined with versions treated by single-mode MOPA laser at 30 W or 50 W. The 30 W treatment produced moderate roughening and oxide formation, improved early preosteoblast proliferation and osteogenic gene expression, and increased insertion torque when laser lines ran longitudinally, while removal torque was unchanged. The 50 W treatment caused greater surface irregularity without added biological benefit, and the authors say in vivo studies are still needed.",
+  "why": "This suggests that laser surface treatment at a moderate power setting might improve how miniscrews integrate with bone, but these are lab findings only and clinical use is not yet supported."
+ },
+ {
+  "id": "5c0207584b5d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43251410/",
+  "source": "J Prosthet Dent",
+  "published": "2026-12-29T20:51:03.175586+00:00",
+  "added": "2026-12-29T20:51:03.175586+00:00",
+  "category": "research",
+  "headline": "Acellular dermal matrix corrects mild labial ridge concavity after implant GBR in anterior maxilla",
+  "summary": "A clinical study of 30 patients with mild (3 mm or less) Seibert Class I labial ridge concavity after implant placement and simultaneous guided bone regeneration evaluated acellular dermal matrix grafting at second-stage surgery as a less invasive alternative to autogenous grafts. Ridge fullness improved early but contracted over the first 3 months, then stabilized, with considerable variation between individuals. Gingival margin moved coronally over time, total Pink Esthetic Scores rose, and moderate correlations were found between ridge fullness changes and the other measures.",
+  "why": "For implant cases in the anterior maxilla, this suggests a soft-tissue graft option may help correct mild residual ridge depression for esthetics, though outcomes varied widely and the study was limited to 30 patients."
+ },
+ {
+  "id": "c775268763f1",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43251336/",
+  "source": "Dent Mater",
+  "published": "2026-12-29T20:51:03.175586+00:00",
+  "added": "2026-12-29T20:51:03.175586+00:00",
+  "category": "research",
+  "headline": "Isolation method shows little link to amalgam or composite restoration longevity",
+  "summary": "A retrospective cohort study of University of Iowa dental records examined whether cotton roll, rubber dam, or suction-based isolation affected how long direct restorations lasted in adults. Among 10,169 eligible restorations, no significant association was found for amalgam or resin-based composite. For glass ionomer cement, suction-based isolation was linked to a significantly higher hazard of needing further restorative work than cotton roll isolation.",
+  "why": "For glass ionomer restorations, the findings hint that suction-based isolation may shorten longevity compared with cotton rolls, though this retrospective study cannot confirm cause and effect, so it should not yet change routine isolation choices."
+ },
+ {
+  "id": "5812b07eda08",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43250890/",
+  "source": "J Dent",
+  "published": "2026-12-29T20:51:03.175586+00:00",
+  "added": "2026-12-29T20:51:03.175586+00:00",
+  "category": "research",
+  "headline": "National PBRN registry reports baseline data on dental implant outcomes in community practice",
+  "summary": "The National Dental Practice-Based Research Network launched a prospective registry to track dental implant outcomes in community settings, since most prior complication estimates came from retrospective or academic center studies. Between August 2022 and October 2024, 143 dentists across the United States enrolled patients receiving implant restorations, and this report describes the baseline findings. Enrolled patients were medically complex, with hypertension and diabetes common, and most restorations were single-unit, fixed screw-retained, and full zirconia.",
+  "why": "The baseline profile of community-practice implant patients and restorations gives dentists a reference point for comparing their own case mix and treatment approaches."
+ },
+ {
+  "id": "d153b1e6817d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43250889/",
+  "source": "J Dent",
+  "published": "2026-12-29T20:51:03.175586+00:00",
+  "added": "2026-12-29T20:51:03.175586+00:00",
+  "category": "research",
+  "headline": "Root wall thickness shapes periodontal heating during continuous-wave condensation",
+  "summary": "Researchers built a computational fluid dynamics model of continuous-wave condensation and compared its predicted root-surface temperatures with infrared measurements from three trials and static heating tests on one extracted maxillary central incisor. The simulations overestimated measured peak temperatures at each tested working time, and the team tested how wall thickness, heating setting and working time affect periodontal ligament temperature. Root wall thickness accounted for most of the variation in peak PDL temperature across 1.0 to 3.0 mm, and thinner walls magnified the effects of heating setting and working time.",
+  "why": "Thinner root walls may make periodontal heating from condensing pluggers more sensitive to heat setting and working time, though the authors state these simulations cannot define safe operating limits."
+ },
+ {
+  "id": "65f5f98fb270",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43251366/",
+  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+  "published": "2026-12-29T20:51:03.175586+00:00",
+  "added": "2026-12-29T20:51:03.175586+00:00",
+  "category": "research",
+  "headline": "Oncologic status, not AAOMS stage or site, predicts MRONJ healing after amniotic membrane surgery",
+  "summary": "A single-center retrospective study of 102 patients treated with debridement and human amniotic membrane for medication-related osteonecrosis of the jaw (2016-2025) found that pain fell across all measured domains and both AAOMS stages. Overall, 80.4% of patients healed without recurrence at a median follow-up of about 19.5 months. Healing was lower in patients with an oncologic diagnosis than in nononcologic patients, and this was the only independent predictor; the authors note the uncontrolled design cannot isolate the membrane's specific effect.",
+  "why": "For clinicians managing MRONJ, the underlying oncologic diagnosis may matter more than stage or site when setting expectations for surgical healing, though the lack of a control group means the study cannot show whether the membrane itself helps."
+ },
+ {
+  "id": "22ef8aced590",
+  "url": "https://www.dentistrytoday.com/dentimax-flow-software-now-includes-voice-perio-charting/",
+  "source": "Dentistry Today",
+  "published": "2026-12-29T06:56:05+00:00",
+  "added": "2026-12-29T20:51:03.175586+00:00",
+  "category": "tech",
+  "headline": "DentiMax Flow Adds Voice-Driven Perio Charting to All Packages",
+  "summary": "DentiMax has added voice perio charting to every package of its Flow cloud-based practice management platform. The feature was unveiled at the company's Dental Tech Summit and lets the hygienist start and stop a single voice-controlled recording across the perio exam. Flow also includes an AI chat engine that answers natural-language questions, a dashboard flagging visits missing clinical notes, and digital signatures usable from any login.",
+  "why": "Hands-free perio charting could reduce manual data entry and improve documentation for hygiene visits, while the AI and compliance tools may help front and business staff manage charts and insurance codes."
  }
 ]
