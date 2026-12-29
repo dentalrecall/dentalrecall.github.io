@@ -5828,5 +5828,27 @@
   "headline": "CBCT rates fewer root canal teeth as healed or successful than periapical radiographs",
   "summary": "A systematic review and meta-analysis of 10 studies (9 in the pooled analysis) compared cone-beam CT with periapical radiographs for judging outcomes of primary root canal treatment and retreatment. Under strict criteria, CBCT classified about 17 percentage points fewer teeth as successful and healed than periapical radiographs, a gap that narrowed to about 7 points under loose criteria. The certainty of evidence was rated low for strict criteria and very low for loose criteria.",
   "why": "Outcome assessments of endodontic treatment may look worse on CBCT than on periapical radiographs, so clinicians should consider the imaging modality when interpreting success and healing, though the authors note it is unclear whether all these findings reflect clinically relevant persistent disease."
+ },
+ {
+  "id": "7ff00f23bec3",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43245359/",
+  "source": "Clin Oral Implants Res",
+  "published": "2026-12-29T03:45:52.264103+00:00",
+  "added": "2026-12-29T03:45:52.264103+00:00",
+  "category": "research",
+  "headline": "CGF-mediated sticky bone linked to better early graft volume retention after sinus lift",
+  "summary": "A retrospective cohort of 75 patients (79 sinuses, 115 implant sites) compared conventional particulate grafting with concentrated growth factor (CGF)-mediated sticky bone during lateral window sinus floor elevation with simultaneous implant placement. Cone-beam CT at baseline and at a median of 7.3 months showed that sticky-bone sinuses retained a higher proportion of their augmented volume, with an adjusted geometric mean ratio of 1.20 versus nonsticky grafts. Median absolute volume loss did not differ significantly between groups, and implant-site linear changes were similar.",
+  "why": "This suggests CGF-based sticky bone may help sinus grafts hold their volume in the early period, though the study is retrospective, measures only early follow-up, and did not assess long-term graft stability or implant survival."
+ },
+ {
+  "id": "fbbc064a043b",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43245574/",
+  "source": "Int J Clin Pediatr Dent",
+  "published": "2026-12-29T03:45:52.264103+00:00",
+  "added": "2026-12-29T03:45:52.264103+00:00",
+  "category": "research",
+  "headline": "Cinnamon gel vs. benzocaine gel before pediatric injections: split-mouth pilot trial",
+  "summary": "A randomized, double-blinded split-mouth pilot trial in 15 children aged 6 to 10 compared a novel herbal Cinnamomum zeylanicum gel with 20% benzocaine gel before 2% lignocaine infiltration for bilateral maxillary extractions. Pain and anxiety scores did not differ significantly between the two gels, but the cinnamon gel produced smaller rises in heart rate and systolic blood pressure during needle insertion. The authors describe it as a possible natural alternative, pending larger studies.",
+  "why": "If confirmed in larger trials, a plant-based topical anesthetic could offer pediatric patients a option with fewer physiological stress responses, though current evidence is limited to a small pilot."
  }
 ]
