@@ -1,60 +1,5 @@
 [
  {
-  "id": "a63a7578aa2d",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43107866/",
-  "source": "Clin Oral Implants Res",
-  "published": "2026-11-30T11:50:04.893490+00:00",
-  "added": "2026-11-30T11:50:04.893490+00:00",
-  "category": "research",
-  "headline": "3D-printed custom titanium mesh supports bone augmentation in anterior maxilla",
-  "summary": "A retrospective case series of 20 patients (25 sites) assessed guided bone regeneration using a customized 3D-printed titanium mesh in the front upper jaw. By final restoration, the mean vertical bone gain was 5.13 mm and horizontal gain was about 6.3 to 6.65 mm, with some resorption measured over time. Mesh exposure occurred at 4 of 25 sites, and all implants survived.",
-  "why": ""
- },
- {
-  "id": "4c9d5c4933c7",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43107816/",
-  "source": "J Clin Periodontol",
-  "published": "2026-11-30T11:50:04.893490+00:00",
-  "added": "2026-11-30T11:50:04.893490+00:00",
-  "category": "research",
-  "headline": "Salivary vesicle cytokines shift with periodontal disease and non-surgical treatment",
-  "summary": "Researchers studied cytokines carried in salivary extracellular vesicles, collected by low-speed centrifugation, in 60 people with healthy gums, gingivitis, or Stage III/IV periodontitis. Periodontitis patients had higher GM-CSF and TNF-α and lower IL-10 than healthy controls at baseline. After non-surgical periodontal therapy, several cytokines (IFN-α, IL-2, IL-9, TNF-α) dropped at 3 months while GM-CSF rose, and by 6 months only IL-2 remained elevated compared with baseline.",
-  "why": ""
- },
- {
-  "id": "67cb388c6da9",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43107880/",
-  "source": "Int J Paediatr Dent",
-  "published": "2026-11-30T11:50:04.893490+00:00",
-  "added": "2026-11-30T11:50:04.893490+00:00",
-  "category": "research",
-  "headline": "Parent-captured photos detect cavitated caries well but miss early lesions",
-  "summary": "A study of 135 parent or caregiver and child pairs (children aged 1 to 6) tested how accurately images taken by parents detect caries and plaque. Parents were shown an instructional video before photographing five views of each child's teeth, and a paediatric dentist's examination served as the reference. Accuracy for cavitated lesions was better than for early lesions, but most images were of unacceptable or poor quality, and including unassessable teeth lowered accuracy substantially; plaque detection was poor.",
-  "why": ""
- },
- {
-  "id": "4cb6f0bd4622",
-  "url": "https://www.dental-tribune.com/news/dental-manufacturers-report-diverse-results/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-30T09:37:15+00:00",
-  "added": "2026-11-30T11:50:04.893490+00:00",
-  "category": "business",
-  "headline": "Results from the four largest dental manufacturers diverge in third quarter",
-  "summary": "Global dental market conditions were roughly unchanged in the third quarter compared with the first half of the year, but the four largest manufacturers performed very differently. Some posted notable sales gains despite macroeconomic uncertainty and weak US consumer confidence. In China, steadier patient flow and clearer plans for upcoming government-led procurement rounds gave cautious grounds for optimism, and manufacturers continued adjusting strategies, including flexible equipment acquisition models.",
-  "why": "Uneven manufacturer results and new equipment financing models suggest practices may see shifts in supplier pricing, product availability and purchasing options, while China's procurement outlook may affect future product costs."
- },
- {
-  "id": "bc84ac49df38",
-  "url": "https://www.dental-tribune.com/news/shining-3d-and-saremco-bring-restoration-production-chairside/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-11-30T08:44:36+00:00",
-  "added": "2026-11-30T11:50:04.893490+00:00",
-  "category": "products",
-  "headline": "SHINING 3D and SAREMCO partner on chairside restoration printing",
-  "summary": "SHINING 3D Dental and SAREMCO Dental have teamed up to make producing dental restorations easier inside the practice. Their offering pairs SHINING 3D's Ceramix-Nano capsule 3D printer with SAREMCO's CROWNTEC restorative material. The products are presented as supporting a digital workflow from intra-oral scanning through clinical evaluation of the finished restoration.",
-  "why": ""
- },
- {
   "id": "493b3557e4cf",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43109780/",
   "source": "Int J Oral Maxillofac Surg",
@@ -6169,5 +6114,82 @@
   "headline": "Cleaning method alters salivary pellicle on dental implants, study finds",
   "summary": "Researchers at the University of Oslo studied how chemical and mechanical debridement affect the salivary pellicle that forms on implant surfaces. The pellicle's makeup may influence bacterial adhesion and tissue healing. Even when similar amounts of salivary protein remained on treated surfaces, the pellicle's composition differed depending on the cleaning method used.",
   "why": "Implant decontamination may need to consider the protein layer left behind, not just biofilm removal, since the chosen cleaning method can change that layer and potentially affect healing."
+ },
+ {
+  "id": "d222565a515d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254923/",
+  "source": "Clin Oral Implants Res",
+  "published": "2026-12-30T17:45:03.353512+00:00",
+  "added": "2026-12-30T17:45:03.353512+00:00",
+  "category": "research",
+  "headline": "Patients happy with single anterior implants, but clinicians rate esthetics more critically than laypeople",
+  "summary": "This cross-sectional study followed 30 patients with a single implant-supported prosthesis in the maxillary esthetic zone, with an average follow-up of about 11.8 years. Patients reported minimal oral health impact and high satisfaction, while 30 laypeople and 30 clinicians rated intraoral photographs of the outcomes. Laypeople rated esthetic items more favorably and were less likely to recommend more treatment, and clinicians more often favored comprehensive retreatment options.",
+  "why": "It suggests that patient satisfaction alone may not reflect how clinicians judge anterior implant esthetics, so dentists may weigh professional assessment and possible retreatment needs when evaluating their own implant outcomes."
+ },
+ {
+  "id": "ddc39881a277",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43255303/",
+  "source": "Int Endod J",
+  "published": "2026-12-30T17:45:03.353512+00:00",
+  "added": "2026-12-30T17:45:03.353512+00:00",
+  "category": "research",
+  "headline": "European Endodontology Society issues position statement on endodontic disease and systemic disorders",
+  "summary": "The European Society of Endodontology convened an expert committee to review the link between endodontic disease and systemic disorders. The committee noted that many epidemiological studies report associations, but confounding may affect these findings and causal relationships remain unclear. The statement is supported by a companion narrative review covering the systemic disorders most studied, their possible biological mechanisms, and the limits of the evidence.",
+  "why": "Dentists may see this guidance on how to manage patients with endodontic disease who also have systemic conditions, while the statement stresses that causation has not been established."
+ },
+ {
+  "id": "1624b2833d0c",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43255069/",
+  "source": "J Dent Educ",
+  "published": "2026-12-30T17:45:03.353512+00:00",
+  "added": "2026-12-30T17:45:03.353512+00:00",
+  "category": "research",
+  "headline": "Survey finds dental educators struggle to teach clinical attachment loss consistently",
+  "summary": "A cross-sectional survey of 160 U.S. dental educators involved in periodontal teaching examined how clinical attachment loss (CAL) is conceptualized, taught, and documented. Most respondents required students to record gingival margin measurements in electronic health records, and CAL was usually introduced in preclinical or classroom settings without EHR integration, often in the first or second semester. The most common student difficulty was confusion over CAL concepts and terminology, while faculty cited lack of calibration and conceptual confusion; visual teaching resources were the most requested support.",
+  "why": "Inconsistent teaching of CAL suggests new dentists may enter practice with varying skills in periodontal charting and diagnosis, reinforcing the value of standardized terminology and calibrated assessment."
+ },
+ {
+  "id": "a3255a6ad105",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254954/",
+  "source": "J Dent Educ",
+  "published": "2026-12-30T17:45:03.353512+00:00",
+  "added": "2026-12-30T17:45:03.353512+00:00",
+  "category": "research",
+  "headline": "Framework Proposes Treating Workforce Grant Work as Faculty Scholarship",
+  "summary": "A commentary in the Journal of Dental Education proposes a conceptual framework for documenting workforce development grant activities as educational scholarship. It draws on the Consolidated Framework for Implementation Research, Boyer's expanded definition of scholarship, and experience with an HRSA K02 workforce initiative. The authors describe ten operational domains and tools such as Accreditation Compliance Matrices and a Structured Mentorship Matrix to turn grant-funded work into dossier-ready academic products.",
+  "why": "For dental faculty, grant-funded teaching and clinical work may be recognized for promotion if it is systematically documented, evaluated, and peer reviewed, which could help address tension between grant duties and academic advancement."
+ },
+ {
+  "id": "3cb9889f2b5d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254953/",
+  "source": "J Dent Educ",
+  "published": "2026-12-30T17:45:03.353512+00:00",
+  "added": "2026-12-30T17:45:03.353512+00:00",
+  "category": "research",
+  "headline": "Dental students rate PBL faculty traits similarly in person and on Zoom",
+  "summary": "A study at USC's Herman Ostrow School of Dentistry compared student evaluations of faculty in problem-based learning sessions held in person and on synchronous Zoom. Across 1,152 students and 20 faculty facilitators, none of the 18 rated traits differed between the two formats. Faculty gender and years of facilitation experience were not significantly associated with the ratings.",
+  "why": "For schools considering virtual small-group teaching, the findings suggest online PBL sessions did not change how students viewed faculty interactions, which may ease concerns about remote instruction."
+ },
+ {
+  "id": "73b2ea5b19dd",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254922/",
+  "source": "J Dent Educ",
+  "published": "2026-12-30T17:45:03.353512+00:00",
+  "added": "2026-12-30T17:45:03.353512+00:00",
+  "category": "research",
+  "headline": "Study proposes hybrid engagement model blending attendance and LMS activity in dental education",
+  "summary": "A two-year longitudinal study at a dental education institution combined physical attendance records with about 3.21 million learning management system activity traces from 546 students. Lecture attendance and clinical attendance both showed positive correlations with success, and in a Random Forest model, how consistently students were active online (days active) outranked total clicks. The authors conclude that digital consistency adds complementary value to traditional attendance tracking, though the added explanatory power was modest and attendance growth did not correlate with mark growth.",
+  "why": "Tracking how regularly students log into online learning may help identify at-risk students earlier than attendance alone, though the modest effect sizes mean it should complement rather than replace existing monitoring."
+ },
+ {
+  "id": "0619d51c5352",
+  "url": "https://www.dentistrytoday.com/aseptico-portable-dental-equipment-selected-for-2027-everest-dental-expedition/",
+  "source": "Dentistry Today",
+  "published": "2026-12-30T06:12:57+00:00",
+  "added": "2026-12-30T17:45:03.353512+00:00",
+  "category": "products",
+  "headline": "Aseptico Named Portable Equipment Sponsor for 2027 Everest Dental Expedition",
+  "summary": "Aseptico, a family-owned dental equipment maker based in Washington State, has been chosen as exclusive portable dental equipment sponsor for the 2027 Everest Dental Expedition. The humanitarian effort, led by Dr. Aizhan Zhumabayeva and the Health & Development Society Nepal, will run a free dental clinic at Mount Everest Base Camp in April 2027. MK-Dent (Germany) and LM (Finland) are also supporting the project by donating handpieces and piezoelectric scalers for use with Aseptico's GO platform.",
+  "why": "It shows portable operatory equipment being used to deliver care in remote, low-access settings, and it highlights manufacturer donations and humanitarian partnerships as a growing part of the dental equipment field."
  }
 ]
