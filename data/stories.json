@@ -6070,5 +6070,104 @@
   "headline": "Deep learning predicts tooth crown positions from mandibular bone shape",
   "summary": "Researchers trained PointNet and a 3D convolutional neural network to predict where the crowns of 14 mandibular teeth sit, using only jawbone geometry from cone-beam CT scans of 185 dentate patients with teeth digitally removed. PointNet produced markedly smaller errors than the 3D CNN, with a mean 3D Euclidean error of 3.096 mm versus 7.359 mm, and the advantage held at every tooth position. The authors note the results suggest a link between bone geometry and natural tooth position, but say studies using truly edentulous anatomy are still needed before clinical use.",
   "why": "For prosthodontic planning, this early work hints that jawbone shape may help estimate denture or prosthetic tooth arrangement, but it was tested only on dentate jaws and is not yet ready for clinical use."
+ },
+ {
+  "id": "96dfe13f8e28",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254064/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-30T09:30:19.952478+00:00",
+  "added": "2026-12-30T09:30:19.952478+00:00",
+  "category": "research",
+  "headline": "Intra-alveolar hyaluronic acid gel lowers dry socket rates after third molar removal",
+  "summary": "A randomized controlled trial at two Egyptian dental faculties compared placing 0.8% hyaluronic acid gel in the socket after mandibular third molar extraction with leaving the socket untreated. Alveolar osteitis occurred in 1.8% of the gel group versus 7.1% of controls, and the gel group reported lower postoperative pain overall, though the authors describe the pain reduction as clinically modest. No adverse events related to the gel were reported.",
+  "why": "For clinicians who extract third molars, this suggests a simple, low-risk socket treatment may reduce dry socket and modestly ease early postoperative pain, though the trial is single-region and the pain benefit is small."
+ },
+ {
+  "id": "7f84e35db8da",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254065/",
+  "source": "J Oral Maxillofac Surg",
+  "published": "2026-12-30T09:30:19.952478+00:00",
+  "added": "2026-12-30T09:30:19.952478+00:00",
+  "category": "research",
+  "headline": "Alcohol, not helmet use, linked to craniomaxillofacial fractures in e-scooter crashes",
+  "summary": "A retrospective cohort study of 229 e-scooter injury cases at Harborview Medical Center's trauma registry (2022 to October 2024) found no statistically significant link between helmet use and craniomaxillofacial fractures. Most patients were unhelmeted, and nearly a third tested positive for alcohol. In the multivariable analysis, alcohol was the only factor significantly associated with these fractures.",
+  "why": "For dentists and oral surgeons treating scooter trauma, the findings point to alcohol intoxication as a key risk marker for facial fractures, and they suggest prevention messaging about sober riding may matter as much as helmet advice."
+ },
+ {
+  "id": "1d611bb98dbb",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254644/",
+  "source": "Dent Mater",
+  "published": "2026-12-30T09:30:19.952478+00:00",
+  "added": "2026-12-30T09:30:19.952478+00:00",
+  "category": "research",
+  "headline": "Radiation alters enamel crystal structure and weakens it, possibly raising caries risk",
+  "summary": "An in vitro and ex vivo study of extracted human third molars examined how radiotherapy (72 Gy in vitro) affects enamel hardness, toughness, acid solubility and crystal structure. Irradiated enamel was softer and, with lactic acid, showed deeper lesions, while ex vivo irradiated enamel showed the greatest mechanical and solubility deterioration. Synchrotron X-ray diffraction found changes in the hydroxyapatite unit cell after radiation, with non-uniform effects near the dentin-enamel junction.",
+  "why": "These findings suggest radiotherapy may cause lasting changes to enamel itself, which could help explain radiation-related caries in head and neck cancer patients and support closer preventive monitoring of them."
+ },
+ {
+  "id": "51e940e64189",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254296/",
+  "source": "J Dent",
+  "published": "2026-12-30T09:30:19.952478+00:00",
+  "added": "2026-12-30T09:30:19.952478+00:00",
+  "category": "research",
+  "headline": "AI-assisted, marker-free tooth registration reaches submillimeter accuracy in phantom study",
+  "summary": "Researchers tested an AI-assisted workflow that registers three adjacent teeth from RGB-D camera frames to a preoperative intraoral scan, without fiducial markers or patient-mounted optical frames, for dynamic dental navigation. In 3D-printed maxillary and mandibular phantoms, target registration error averaged about 0.37 mm across 280 observations, all under 1.0 mm, with no significant differences by arch or region. The authors describe the work as in vitro, with real-time instrument tracking and clinical validation still to come.",
+  "why": "If clinically validated, using the dentition itself as the reference could simplify navigated implant or surgical setup by removing fiducial markers and reference frames, though it remains untested in patients."
+ },
+ {
+  "id": "d888bcdbb106",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254295/",
+  "source": "J Dent",
+  "published": "2026-12-30T09:30:19.952478+00:00",
+  "added": "2026-12-30T09:30:19.952478+00:00",
+  "category": "research",
+  "headline": "Oral and general quality of life are linked in children and adolescents",
+  "summary": "A cross-sectional analysis of 950 German children and adolescents aged 10 to 18 from the LIFE Child study examined how oral health-related and general health-related quality of life relate. Oral quality of life was measured with the CPQ11-14 or OHIP-14 depending on age, and general quality of life with the KIDSCREEN-27. The researchers found moderate associations between the two measures, with psychological well-being showing the strongest link, and concluded they are related but distinct.",
+  "why": "Oral health problems appear to influence how young patients feel overall, so dentists may benefit from considering both oral and general well-being when assessing and discussing care with children and teens."
+ },
+ {
+  "id": "7dcec22d4b48",
+  "url": "https://www.dentistrytoday.com/usosm-practice-earns-oral-surgery-centers-of-excellence-designation/",
+  "source": "Dentistry Today",
+  "published": "2026-12-30T06:20:00+00:00",
+  "added": "2026-12-30T09:30:19.952478+00:00",
+  "category": "business",
+  "headline": "Lexington Oral Surgery Practice Earns AAAHC Accreditation and USOSM Excellence Designation",
+  "summary": "The AAAHC accredited Lexington Facial and Oral Surgery in Lexington, South Carolina, an oral and maxillofacial surgery practice partnered with U.S. Oral Surgery Management (USOSM). The accreditation also earned the practice USOSM's Oral and Maxillofacial Surgery Centers of Excellence designation, which six USOSM partner practices have now completed.",
+  "why": "It shows a new benchmark for clinical excellence and patient care in OMS practices, which may matter to surgeons weighing accreditation or partnership models."
+ },
+ {
+  "id": "4660ebc9e74c",
+  "url": "https://www.dentistrytoday.com/u-s-medical-and-dental-equipment-market-reaches-488-1-billion/",
+  "source": "Dentistry Today",
+  "published": "2026-12-30T06:06:00+00:00",
+  "added": "2026-12-30T09:30:19.952478+00:00",
+  "category": "business",
+  "headline": "U.S. medical and dental equipment wholesale market projected at $488.1B by 2033",
+  "summary": "A ResearchAndMarkets.com industry analysis projects U.S. wholesale distribution revenue for medical, dental, and hospital equipment and supplies to reach $488.1 billion by 2033. The report covers historical financials through 2025, forecasts through 2033, employment and firm-level metrics, and company benchmarks. Featured companies include Henry Schein, Patterson Companies (now part of Patient Square Capital), and Owens & Minor, among others.",
+  "why": "The projected growth and company-level benchmarks give dental practice owners and investors a broad view of the dental supply distribution sector, though the report is aimed at investment professionals rather than day-to-day practice decisions."
+ },
+ {
+  "id": "fec9bbbb36aa",
+  "url": "https://www.dentistrytoday.com/dental-software-market-forecast-shows-strong-growth/",
+  "source": "Dentistry Today",
+  "published": "2026-12-30T06:05:00+00:00",
+  "added": "2026-12-30T09:30:19.952478+00:00",
+  "category": "business",
+  "headline": "U.S. Dental Software Market Projected to Reach $4.42 Billion by 2031",
+  "summary": "A ResearchAndMarkets.com report projects the U.S. dental software market to grow from $2.86 billion in 2026 to $4.42 billion by 2031, a 9.12% compound annual growth rate. Growth is being driven by workflow automation, cloud platforms, AI, and demand for digital patient engagement. Cloud-based software held 58.31% of the market in 2025 and is forecast to grow faster than the overall market through 2031.",
+  "why": "Practices facing staffing shortages and administrative costs are increasingly turning to automation and cloud tools for scheduling, billing, and insurance tasks, which may shape technology decisions for the practice."
+ },
+ {
+  "id": "3226404049de",
+  "url": "https://www.dental-tribune.com/news/biofilm-removal-rethinking-dental-implant-decontamination/",
+  "source": "Articles – Dental Tribune",
+  "published": "2026-12-30T04:20:54+00:00",
+  "added": "2026-12-30T09:30:19.952478+00:00",
+  "category": "research",
+  "headline": "Cleaning method alters salivary pellicle on dental implants, study finds",
+  "summary": "Researchers at the University of Oslo studied how chemical and mechanical debridement affect the salivary pellicle that forms on implant surfaces. The pellicle's makeup may influence bacterial adhesion and tissue healing. Even when similar amounts of salivary protein remained on treated surfaces, the pellicle's composition differed depending on the cleaning method used.",
+  "why": "Implant decontamination may need to consider the protein layer left behind, not just biofilm removal, since the chosen cleaning method can change that layer and potentially affect healing."
  }
 ]
