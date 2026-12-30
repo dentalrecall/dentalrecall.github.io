@@ -6026,5 +6026,49 @@
   "headline": "DentiMax Flow Adds Voice-Driven Perio Charting to All Packages",
   "summary": "DentiMax has added voice perio charting to every package of its Flow cloud-based practice management platform. The feature was unveiled at the company's Dental Tech Summit and lets the hygienist start and stop a single voice-controlled recording across the perio exam. Flow also includes an AI chat engine that answers natural-language questions, a dashboard flagging visits missing clinical notes, and digital signatures usable from any login.",
   "why": "Hands-free perio charting could reduce manual data entry and improve documentation for hygiene visits, while the AI and compliance tools may help front and business staff manage charts and insurance codes."
+ },
+ {
+  "id": "a00724529284",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43253177/",
+  "source": "J Prosthodont",
+  "published": "2026-12-30T01:55:21.172719+00:00",
+  "added": "2026-12-30T01:55:21.172719+00:00",
+  "category": "research",
+  "headline": "Clinical report describes monolithic zirconia teeth for a maxillary complete denture",
+  "summary": "A clinical report in the Journal of Prosthodontics describes making a maxillary complete denture with individually CAD-CAM-milled multilayer monolithic zirconia artificial teeth. The authors note that most artificial teeth are resin-based, which wear relatively easily, while zirconia has been widely used in fixed prosthodontics but rarely reported for complete dentures.",
+  "why": "It presents a possible alternative to resin denture teeth, which may wear down over time, though the excerpt is a single case report and offers no outcome data on durability."
+ },
+ {
+  "id": "452284d95c9c",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43253176/",
+  "source": "J Prosthodont",
+  "published": "2026-12-30T01:55:21.172719+00:00",
+  "added": "2026-12-30T01:55:21.172719+00:00",
+  "category": "research",
+  "headline": "AI-designed zirconia crowns need similar chairside adjustment to those by human designers",
+  "summary": "An in vitro study compared single-unit monolithic zirconia crowns designed by three AI-powered CAD platforms with crowns designed by a human expert and a human novice, using 15 scans per group. Design time differed among groups, with one AI platform the fastest, but total adjustment time, material removed, and surface deviation did not differ significantly. Design time did not correlate with any adjustment outcome.",
+  "why": "Dentists using AI-based CAD design for crowns may expect adjustment needs comparable to those of human-designed crowns, but shorter design time should not be taken as a sign that less chairside adjustment will be needed."
+ },
+ {
+  "id": "c56c7412f60c",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43253160/",
+  "source": "J Prosthodont",
+  "published": "2026-12-30T01:55:21.172719+00:00",
+  "added": "2026-12-30T01:55:21.172719+00:00",
+  "category": "research",
+  "headline": "AI workflow combining neural networks and genetic algorithms improves custom implant abutment design",
+  "summary": "Researchers built an AI-assisted workflow to optimize custom implant abutment geometry and predict fatigue performance using finite element analysis. A neural network trained on 36 systematically varied abutment designs was paired with a genetic algorithm to propose new configurations, and the first two AI-generated designs were checked with FEA. The best custom design reached a fatigue limit 29% higher than a prefabricated abutment.",
+  "why": "This proof-of-concept suggests that custom abutments could be designed with computer-guided optimization and fewer test iterations, though it remains a laboratory modeling study and not yet clinical evidence."
+ },
+ {
+  "id": "20271eb2e4c0",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43253147/",
+  "source": "J Prosthodont",
+  "published": "2026-12-30T01:55:21.172719+00:00",
+  "added": "2026-12-30T01:55:21.172719+00:00",
+  "category": "research",
+  "headline": "Deep learning predicts tooth crown positions from mandibular bone shape",
+  "summary": "Researchers trained PointNet and a 3D convolutional neural network to predict where the crowns of 14 mandibular teeth sit, using only jawbone geometry from cone-beam CT scans of 185 dentate patients with teeth digitally removed. PointNet produced markedly smaller errors than the 3D CNN, with a mean 3D Euclidean error of 3.096 mm versus 7.359 mm, and the advantage held at every tooth position. The authors note the results suggest a link between bone geometry and natural tooth position, but say studies using truly edentulous anatomy are still needed before clinical use.",
+  "why": "For prosthodontic planning, this early work hints that jawbone shape may help estimate denture or prosthetic tooth arrangement, but it was tested only on dentate jaws and is not yet ready for clinical use."
  }
 ]
