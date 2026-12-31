@@ -1,142 +1,5 @@
 [
  {
-  "id": "ca8fe09162ed",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43112608/",
-  "source": "J Clin Periodontol",
-  "published": "2026-12-01T21:28:59.771489+00:00",
-  "added": "2026-12-01T21:28:59.771489+00:00",
-  "category": "research",
-  "headline": "Diabetes linked to age-dependent shift from caries to periodontal tooth extractions",
-  "summary": "A retrospective study of 8,418 patients in an integrated health system examined recorded reasons for permanent non-third-molar extractions from 2021 to 2026. Among patients with documented diabetes, the relative share of periodontal versus carious extraction indications varied by age, with the strongest association in younger adults. The link held after sex adjustment and when diabetes was timed to match extractions, though the findings describe recorded causes rather than tooth-loss incidence or causation.",
-  "why": "For clinicians, it suggests that diabetic patients, particularly younger ones, may more often lose teeth to periodontal disease than to caries, which supports prioritising periodontal assessment in this group."
- },
- {
-  "id": "5fa4dde0777e",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43113430/",
-  "source": "Oral Surg Oral Med Oral Pathol Oral Radiol",
-  "published": "2026-12-01T21:28:59.771489+00:00",
-  "added": "2026-12-01T21:28:59.771489+00:00",
-  "category": "research",
-  "headline": "Endodontic treatment and MRONJ risk in patients on antiresorptive drugs",
-  "summary": "This preliminary retrospective study of 70 patients, mostly women with a mean age of 65, examined links between endodontic treatment in patients on bone-modifying agents and medication-related osteonecrosis of the jaw (MRONJ). MRONJ was seen in 11.1% of patients before endodontic treatment and 4.9% after, with the highest rate in patients receiving intravenous agents for malignancy. All MRONJ cases after treatment involved mandibular molars with a preoperative apical radiolucency, and pulp canal obliteration was found in 57.4% of teeth.",
-  "why": "Dentists treating patients on bone-modifying agents may need to examine periapical lesions in mandibular molars carefully, since the authors report that a periapical lesion increases the risk of MRONJ after root canal treatment."
- },
- {
-  "id": "5a4779b71361",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43113341/",
-  "source": "J Dent Hyg",
-  "published": "2026-12-01T21:28:59.771489+00:00",
-  "added": "2026-12-01T21:28:59.771489+00:00",
-  "category": "research",
-  "headline": "Case Made for Self-Regulation of Dental Hygiene in the United States",
-  "summary": "An executive summary in the Journal of Dental Hygiene argues that dental hygiene in the U.S. should be self-regulated. It notes that most states currently place hygienists under boards dominated by dentists, which the authors say can create conflicts of interest and limit the profession's growth.",
-  "why": "If adopted, hygienist-led regulation could change how state dental boards are composed and how hygienists are licensed and allowed to expand services, including in underserved communities where a dental practice may partner with hygienists."
- },
- {
-  "id": "c8c7b7f5956d",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43113340/",
-  "source": "J Dent Hyg",
-  "published": "2026-12-01T21:28:59.771489+00:00",
-  "added": "2026-12-01T21:28:59.771489+00:00",
-  "category": "research",
-  "headline": "Paper argues dental hygiene should have self-governance over its scope and standards",
-  "summary": "A Journal of Dental Hygiene paper contends that dental hygienists should hold inherent authority to define their own scope, standards, and education, rather than operating under rules controlled outside the profession. It distinguishes self-governance from self-regulation, which it describes as oversight delegated within an existing framework. The authors frame this reform as being in the public interest and recommend independent hygiene boards, separate dental and hygiene practice acts, and expanded direct reimbursement.",
-  "why": "If adopted, these proposals could change how hygienists are supervised, paid, and allowed to practice in various settings, which may affect how practices staff and bill for preventive care."
- },
- {
-  "id": "ff7b750cdf34",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43113339/",
-  "source": "J Dent Hyg",
-  "published": "2026-12-01T21:28:59.771489+00:00",
-  "added": "2026-12-01T21:28:59.771489+00:00",
-  "category": "research",
-  "headline": "Review finds Lyme disease can first show up as oral and orofacial symptoms",
-  "summary": "A narrative review of 15 adult-focused studies examined how Lyme disease appears in the mouth and face, including facial palsy, headache, jaw joint (TMJ) pain, and altered taste. The authors found Lyme disease can mimic temporomandibular disorder and odontogenic pain, making it easy to misdiagnose.",
-  "why": ""
- },
- {
-  "id": "2b7a2a054d6e",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43113338/",
-  "source": "J Dent Hyg",
-  "published": "2026-12-01T21:28:59.771489+00:00",
-  "added": "2026-12-01T21:28:59.771489+00:00",
-  "category": "research",
-  "headline": "Regional differences, not long-term partisanship, track dental hygiene scope of practice",
-  "summary": "A cross-sectional study of all 50 states compared dental hygiene scope of practice autonomy with political context and geography, using ADHA scope data from 1984 to 2025. Long-term partisan intensity showed no significant link to autonomy, while contemporary political intensity (2010-2025) had a moderate positive association. Western states had the highest autonomy and southern states the lowest, a pattern that held across Census divisions.",
-  "why": ""
- },
- {
-  "id": "ad021f523e79",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43113337/",
-  "source": "J Dent Hyg",
-  "published": "2026-12-01T21:28:59.771489+00:00",
-  "added": "2026-12-01T21:28:59.771489+00:00",
-  "category": "research",
-  "headline": "Dental hygiene educators weigh in on dental therapists as a route to better access",
-  "summary": "An exploratory qualitative study interviewed 24 dental hygiene educators across the U.S., half from states that have passed dental therapy licensure laws and half from states that have not. Interviews were semi-structured and analyzed thematically, producing five themes for each group. Educators saw dental therapists as valuable mid-level providers for underserved communities, but flagged professional resistance and inconsistent educational standards as barriers.",
-  "why": "For practicing dentists, this suggests that dental therapy could expand access in underserved areas, but that workforce growth may depend on advocacy, standardized training, and collaboration across professions."
- },
- {
-  "id": "f69c8b6e9bb8",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43113333/",
-  "source": "J Dent Hyg",
-  "published": "2026-12-01T21:28:59.771489+00:00",
-  "added": "2026-12-01T21:28:59.771489+00:00",
-  "category": "research",
-  "headline": "Literature Review Assignment Aims to Build Nutrition Literacy in Hygiene Students",
-  "summary": "A graded literature review was added to a third-year dental hygiene course, Oral Biology II, to introduce students to recent nutrition research, including nutritional genomics. A follow-up survey gathered students' views on the assignment, and they responded to it positively and recognized its benefits. The authors suggest this kind of self-directed task can help improve nutritional literacy.",
-  "why": "Dental hygienists often feel unprepared to give dietary counseling, so this approach offers a possible model for schools to strengthen nutrition knowledge that hygienists can later use with patients."
- },
- {
-  "id": "f57c5b40370c",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43113332/",
-  "source": "J Dent Hyg",
-  "published": "2026-12-01T21:28:59.771489+00:00",
-  "added": "2026-12-01T21:28:59.771489+00:00",
-  "category": "research",
-  "headline": "Case study describes Eagle syndrome found during a dental hygiene visit",
-  "summary": "A case report describes a 22-year-old patient who attended a dental hygiene clinic for routine care and was found on radiographs to have elongated styloid processes on both sides. The patient had mild symptoms, including temporomandibular joint pain and crepitus, and a history of two prior neck fractures that may have contributed to ossification of the stylohyoid ligament.",
-  "why": "It shows why careful review of radiographs and thorough histories matter, since an incidental finding like this can lead to referral, monitoring, and patient education rather than unnecessary treatment."
- },
- {
-  "id": "b338455f2d39",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43113331/",
-  "source": "J Dent Hyg",
-  "published": "2026-12-01T21:28:59.771489+00:00",
-  "added": "2026-12-01T21:28:59.771489+00:00",
-  "category": "research",
-  "headline": "Dental hygienists show lower stigma toward substance use disorder patients",
-  "summary": "A survey of 201 clinical dental hygienists measured their emotions, beliefs, and behavior toward people with substance use disorder using a modified Attribution Questionnaire. Hygienists showed lower stigma on three of four subscales: negative emotions, assessment of responsibility, and lack of empathy. Personal connections to people with the disorder and viewing it as a medical condition were significant predictors of lower stigma.",
-  "why": "Dentists and their teams who see SUD as a medical condition and have personal connections with affected people may hold less stigma, which may support better access to oral care for these patients."
- },
- {
-  "id": "98a4021c74f7",
-  "url": "https://www.dental-tribune.com/news/new-study-compares-digital-and-analogue-techniques-for-full-arch-implant-impressions/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-12-01T14:41:04+00:00",
-  "added": "2026-12-01T21:28:59.771489+00:00",
-  "category": "research",
-  "headline": "In vitro study compares five methods for recording full-arch implant positions",
-  "summary": "Researchers at the University of Michigan School of Dentistry ran an in vitro study comparing five techniques for recording implant positions across an edentulous arch. The study addresses intra-oral photogrammetry, which is practical for full-arch capture but whose accuracy has not been firmly established. The authors found that judging an impression by its overall match to the whole arch can miss a discrepancy that affects prosthetic fit.",
-  "why": ""
- },
- {
-  "id": "54d8f65ac5b7",
-  "hidden": true,
-  "added": "2026-12-01T21:28:59.771489+00:00"
- },
- {
-  "id": "a2f8b71f913a",
-  "url": "https://www.dental-tribune.com/news/oral-manifestations-of-hiv-the-importance-of-dentistry-in-detection/",
-  "source": "Articles – Dental Tribune",
-  "published": "2026-12-01T08:18:29+00:00",
-  "added": "2026-12-01T21:28:59.771489+00:00",
-  "category": "research",
-  "headline": "Oral signs can reveal undiagnosed HIV, a case report shows",
-  "summary": "A case report from Hiroshima University Hospital describes a young adult whose persistent oral candidiasis and severe periodontal disease led to a previously undiagnosed HIV infection being identified. The authors note that oral manifestations can appear before other recognizable symptoms. The report was published around World AIDS Day, which the article ties to equitable access to care and the role of oral healthcare in the HIV response.",
-  "why": "Dentists may be among the first clinicians to see signs of HIV, such as persistent oral candidiasis or severe periodontal disease, so unexplained lesions may warrant consideration of systemic testing or referral."
- },
- {
   "id": "f020137b184a",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43104051/",
   "source": "Br Dent J",
@@ -6103,5 +5966,104 @@
   "headline": "Registration Opens for the 2027 Rocky Mountain Dental Convention",
   "summary": "The Rocky Mountain Dental Convention (RMDC) 2027 is scheduled for January 21 to 23, 2027, in Denver, Colorado. Registration is now open, and the education program is available to browse. The convention offers continuing education, networking, exhibits, and access to industry partners over three days.",
   "why": "Dental teams in the Rocky Mountain region can plan early to attend continuing education and see new products and services from exhibitors."
+ },
+ {
+  "id": "0199c803ec61",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43261709/",
+  "source": "J Periodontol",
+  "published": "2026-12-31T21:56:06.743864+00:00",
+  "added": "2026-12-31T21:56:06.743864+00:00",
+  "category": "research",
+  "headline": "Oral bacterium F. nucleatum may worsen kidney fibrosis via neutrophil mitochondrial dysfunction",
+  "summary": "Human data linked poorer periodontal health with declining renal function, and mouse studies found that periodontitis aggravated kidney fibrosis. The periodontal pathogen Fusobacterium nucleatum moved from the mouth to the kidneys, where its derivatives impaired neutrophil mitochondrial electron transport, increasing reactive oxygen species and sustained inflammation.",
+  "why": "This adds to evidence connecting periodontal disease with chronic kidney disease, suggesting periodontal health may matter to systemic outcomes, though the findings come from mouse models and database analyses rather than clinical trials."
+ },
+ {
+  "id": "79afa6c1c5a4",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43261688/",
+  "source": "J Periodontol",
+  "published": "2026-12-31T21:56:06.743864+00:00",
+  "added": "2026-12-31T21:56:06.743864+00:00",
+  "category": "research",
+  "headline": "Topical neovestitol-vestitol limits experimental periodontitis in rats",
+  "summary": "In a rat model of periodontitis induced with Porphyromonas gingivalis and ligatures, topical neovestitol-vestitol (CNV) preserved alveolar bone volume and reduced trabecular bone porosity more than the vehicle control. CNV also selectively reduced many periodontal bacterial species and shifted inflammatory markers and gut microbiota, with antibacterial effects described as broadly comparable to 0.12% chlorhexidine. The authors say clinical studies are needed to confirm efficacy and safety in humans.",
+  "why": "Early animal data suggest a plant-derived compound could be a future adjunctive topical option, but it has not been tested in people, so it does not change current periodontal treatment."
+ },
+ {
+  "id": "60f4108a18b0",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43261685/",
+  "source": "J Periodontol",
+  "published": "2026-12-31T21:56:06.743864+00:00",
+  "added": "2026-12-31T21:56:06.743864+00:00",
+  "category": "research",
+  "headline": "Adding bone allograft and L-PRF to NIPSA boosts bone fill but not attachment gain",
+  "summary": "A single-center randomized trial compared the non-incised papillae surgical approach (NIPSA) alone with NIPSA plus freeze-dried bone allograft and leukocyte- and platelet-rich fibrin in intrabony defects in Stage III periodontitis. Both groups improved significantly in clinical attachment and pocket depth, but the 12-month attachment difference between groups was not significant. The combined protocol produced greater radiographic defect resolution, though only 10 patients per group completed follow-up.",
+  "why": "For intrabony defects, adding graft material and L-PRF to NIPSA improved radiographic bone fill without a demonstrated extra clinical attachment benefit, so the added cost and complexity may not be justified for every case, though the small sample limits firm conclusions."
+ },
+ {
+  "id": "132e96ba119d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43262182/",
+  "source": "Am J Orthod Dentofacial Orthop",
+  "published": "2026-12-31T21:56:06.743864+00:00",
+  "added": "2026-12-31T21:56:06.743864+00:00",
+  "category": "research",
+  "headline": "Orthodontic camouflage gives limited gains in mandibular asymmetry for Class III patients",
+  "summary": "This three-dimensional study of 52 adults with skeletal Class III malocclusion examined how orthodontic camouflage treatment changed mandibular symmetry and chin deviation. Both the symmetry and deviation groups showed statistically significant but modest improvements in chin position and mandibular symmetry. Changes were largest in the mandibular body and angle and smallest in the condyle, and only corrective rotation about the vertical axis differed significantly between the two groups.",
+  "why": "The findings suggest camouflage treatment offers only limited correction of facial asymmetry in Class III patients, which can help clinicians set realistic expectations and choose appropriate candidates when discussing options with patients."
+ },
+ {
+  "id": "80a35f24e20c",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43261789/",
+  "source": "J Prosthodont",
+  "published": "2026-12-31T21:56:06.743864+00:00",
+  "added": "2026-12-31T21:56:06.743864+00:00",
+  "category": "research",
+  "headline": "Citric acid aging lowers hardness and alters color of TiO2-modified denture base resins",
+  "summary": "An in vitro study compared heat-polymerized and 3D-printed denture base resins containing 0, 0.1, or 0.5 wt% titanium dioxide after daily immersion in a citric acid solution over three months. Surface microhardness fell in all groups, and color change and mass loss increased over time. The unmodified 3D-printed resin showed the greatest color change and net mass loss, while 0.5 wt% TiO2 was associated with smaller changes in the printed resin.",
+  "why": "It suggests 3D-printed denture bases without filler may degrade faster under acidic exposure than conventional resins, which could matter when choosing materials for patients with acidic intake or for long-term denture durability."
+ },
+ {
+  "id": "9d3ad4f1c669",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43261788/",
+  "source": "J Prosthodont",
+  "published": "2026-12-31T21:56:06.743864+00:00",
+  "added": "2026-12-31T21:56:06.743864+00:00",
+  "category": "research",
+  "headline": "Scoping review maps evidence on digitally fabricated complete dentures",
+  "summary": "A scoping review of 37 sources found that digitally fabricated complete dentures achieve clinical and patient-reported outcomes comparable to conventional dentures. Milled dentures showed the most consistent evidence for base adaptation, dimensional stability and mechanical performance, while retention results were less consistent, with some reviews reporting better retention for conventional dentures. Digital workflows were linked to fewer appointments and shorter treatment times, but the authors call for long-term prospective studies on outcomes, printable materials and workflow standards.",
+  "why": "Suggests digital complete denture workflows can match conventional results and save chairside time, though retention concerns and limited long-term data mean practitioners should weigh material and printer choices carefully."
+ },
+ {
+  "id": "33567887be6b",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43261787/",
+  "source": "J Prosthodont",
+  "published": "2026-12-31T21:56:06.743864+00:00",
+  "added": "2026-12-31T21:56:06.743864+00:00",
+  "category": "research",
+  "headline": "Ridge shape affects accuracy of digital scans for edentulous mandibles",
+  "summary": "A retrospective study of 30 edentulous mandibular cases compared intraoral scans with conventional two-step impressions, grouping arches by ridge resorption from mild to severe. Overall deviations were measurable in all regions, with the peripheral border showing the largest differences regardless of ridge shape. In the denture-bearing area, well-developed ridges showed significantly smaller deviations than moderate or severely resorbed ridges.",
+  "why": "When scanning edentulous mandibles for dentures, the degree of ridge resorption may influence fit accuracy, and peripheral border capture deserves particular attention in digital workflows."
+ },
+ {
+  "id": "916a68698d28",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43261759/",
+  "source": "J Prosthodont",
+  "published": "2026-12-31T21:56:06.743864+00:00",
+  "added": "2026-12-31T21:56:06.743864+00:00",
+  "category": "research",
+  "headline": "Build angle affects fit of 3D-printed cobalt-chromium partial denture frameworks",
+  "summary": "An in vitro study compared mandibular removable partial denture frameworks made by conventional casting with cobalt-chromium frameworks made by selective laser melting at 0°, 45°, and 90° build orientations. Fit was measured as gap distance on silicone replicas, and separately as digital surface deviation from scanned frameworks and casts. The 45° orientation had the largest gaps at the denture-base minor connector, while the 0° orientation showed the closest digital conformity at the lingual plate among the printed groups.",
+  "why": "Printing angle may influence how well a printed RPD framework seats at certain components, so orientation matters for fit, but digital deviation values should not be read as clinical fit on their own."
+ },
+ {
+  "id": "810b85d08cf8",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43261743/",
+  "source": "J Prosthodont",
+  "published": "2026-12-31T21:56:06.743864+00:00",
+  "added": "2026-12-31T21:56:06.743864+00:00",
+  "category": "research",
+  "headline": "Implant layout and scan markers affect smartphone photogrammetry accuracy in vitro",
+  "summary": "An in vitro study on a maxillary edentulous cast compared four configurations of posterior implant placement and scan marker setups using smartphone-based photogrammetry against a desktop scanner reference. Four-implant layout with first-molar positions and four-implant layout with pterygoid positions were tested alongside six-implant versions. The configuration with four implants in first-molar positions showed the lowest mean center and distance deviations, and its center and distance deviations were significantly lower than those of the other groups.",
+  "why": "It suggests that where posterior implants are placed and how scan markers are arranged can change the accuracy of smartphone-based digital impressions, which matters when considering this method for full-arch implant cases, though the results come from a single manikin model."
  }
 ]
